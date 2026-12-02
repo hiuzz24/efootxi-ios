@@ -106,33 +106,116 @@ Dùng khi muốn thêm thẻ mới có ID, chỉ số, vị trí, skill, booster
 
 ---
 
-## Tự mod giao diện (UCL `pc7000`), BLV và nhạc nền
+## Cách mở & sửa chi tiết `pc7000`, `dt500`, `dt510` và `dt870`
 
-### 1. Giao diện game & gói UCL (`pc7000_mobile_ios.*`)
-Gói `pc7000_mobile_ios.pak/.ucas/.utoc` (mount `IDSPUCL27/Content/Assets/...`) chứa bộ giao diện UCL (menu, scoreboard, biển quảng cáo sân, kit) đồng thời giữ bảng **Package Store** (~4.967 package liên kết tới 124 video nền thẻ `/Content/Movies/PlayerCard`). Nếu đóng lại `pc7000` mà mất Package Store, thẻ Epic/Big Time sẽ bị **đen nền**.
+### 1. Giao diện UCL / biển quảng cáo / scoreboard (`pc7000_mobile_ios.*`)
+Gói `pc7000_mobile_ios.pak/.ucas/.utoc` (mount `IDSPUCL27/Content/Assets/...`) chứa giao diện UCL (menu, scoreboard, emblem, biển quảng cáo sân, kit) **đồng thời giữ bảng Package Store** (~4.967 package nối tới 124 video nền thẻ `/Content/Movies/PlayerCard`). Nếu đóng mới lại toàn bộ `pc7000` bằng tool đóng gói thường mà mất Package Store, thẻ Epic/Big Time sẽ bị **đen nền**.
 
-Để tự mod giao diện an toàn trên iOS:
-- **Không sửa đè thẳng vào `pc7000` theo kiểu đóng mới toàn bộ:** nếu muốn đổi ảnh ngay trong `pc7000` (như đổi biển quảng cáo sân), giữ nguyên Package Store và ghi đè trực tiếp block dữ liệu theo cách của [`tools/ipa/patch_pc7000.py`](tools/ipa/patch_pc7000.py).
-- **Đóng thành gói mod giao diện riêng:** dùng `modkit` (`find` → `extract` → `replace-image` → `pack --name pc9500`) rồi chép bộ 3 file `pc9500_mobile_ios.*` vào `Documents/Efootxi-China-Data/pak/`.
-- Xem thêm cấu trúc bộ `pc7000` đã sửa Package Store tại [`docs/guides/PC7000-VA-DONG-BO-SAVE.md`](docs/guides/PC7000-VA-DONG-BO-SAVE.md).
+**Cấu trúc bên trong `pc7000_mobile_ios.*`:**
+- `.utoc`: Mục lục IoStore (UE4.27), danh sách file (`DirectoryIndex`), bảng `ChunkOffsetLengths`, bảng `CompressionBlocks` (block 64 KB Zlib, có thể mã hóa AES trên bản gốc), SHA-1 metadata và chunk **Package Store** (type `10`).
+- `.ucas`: Dữ liệu nén của từng `.uasset` (header texture / UI layout / material) và `.ubulk` (pixel mipmap độ phân giải cao).
+- `.pak`: Gói phim nền/tài nguyên bổ sung đi kèm.
 
-### 2. Bình luận viên (`dt510_eng_mobile_all.cpk`)
-- **Dùng nhiều bộ BLV tự đổi khi mở game:** chép các file `.cpk` BLV vào `Documents/BinhLuan/` (đổi tên tuỳ ý, đuôi `.cpk`). Mỗi lần mở game, `efootxi_ios.py` tự chọn ngẫu nhiên 1 bộ khác lần trước và link ra `Download/dt510_eng_mobile_all.cpk`. Nếu chỉ dùng 1 bộ cố định thì chép thẳng vào `Efootxi-China-Data/Download/` và `cpk/`.
-- **Tự trộn 2 giọng BLV nói xen kẽ trong cùng 1 file `.cpk`:**
+**Cách mở xem, trích PNG và thay ảnh/asset trực tiếp mà giữ nguyên Package Store:**
+```bash
+# 1. Xem danh sách asset bên trong pc7000 (lọc theo từ khóa như ui, ucl, T_90sysAd, Emblem...)
+python tools/ipa/edit_pc7000.py list pc7000_mobile_ios.utoc --find T_90sysAd
+
+# 2. Trích xuất asset (.uasset/.ubulk) và xuất sẵn ảnh .png để chỉnh trong Photoshop
+python tools/ipa/edit_pc7000.py extract pc7000_mobile_ios.utoc pc7000_raw --find T_90sysAd --png
+
+# 3. Đưa ảnh PNG mới vào lại đúng asset trong pc7000 (xuất bản sạch sang thư mục pc7000_patched/)
+python tools/ipa/edit_pc7000.py replace-png pc7000_mobile_ios.utoc T_90sysAd_face_07_msk_alp_bsm banner_moi.png --out-dir pc7000_patched --fit cover
+```
+- Nếu asset nguồn là định dạng Android/PC (`ASTC`/`DXT`), thêm `--to-bgra8` để tự chuyển sang `PF_B8G8R8A8` chuẩn Metal của iPhone.
+- Nếu sửa file UI nhị phân khác (không phải texture), dùng `replace-raw`:
+  ```bash
+  python tools/ipa/edit_pc7000.py replace-raw pc7000_mobile_ios.utoc <duong_dan_asset.uasset> <file_da_sua.uasset> --out-dir pc7000_patched
+  ```
+- Sau khi kiểm tra xong, tắt hẳn game và chép cả 3 file `.pak`, `.ucas`, `.utoc` trong `pc7000_patched/` vào `Documents/Efootxi-China-Data/pak/` (và `Documents/pak/` nếu máy dùng thư mục song song).
+- **Nếu chỉ thêm vài màn/logo rời không đụng tới `pc7000`:** đóng thành gói mod riêng đặt tên trong dải `pc9500`–`pc9899` bằng `modkit`: `find` → `extract` → `replace-image` → `pack --name pc9500` (xem [`docs/guides/PC7000-VA-DONG-BO-SAVE.md`](docs/guides/PC7000-VA-DONG-BO-SAVE.md) để đối chiếu cấu trúc Package Store chuẩn).
+
+### 2. Nhạc nền menu (`dt500_mobile_all.cpk`) — thay từng bài hát
+File `dt500_mobile_all.cpk` là gói **CRI CPK**, bên trong chứa cặp bank chính `BGM_AM.acb` (bảng điều khiển cue, sequence, `WaveformTable` ghi sample rate / số sample / loop) và `BGM_AM.awb` (thùng chứa `AFS2` ghép 34 bài nhạc nền định dạng `.hca`).
+
+**Cách mở `dt500`, nghe thử và thay riêng 1 bài nhạc:**
+```bash
+# 1. Xem các bank âm thanh trong dt500
+python tools/music/edit_cpk_audio.py banks dt500_mobile_all.cpk
+
+# 2. Liệt kê toàn bộ 34 track nhạc kèm StreamAwbId, thời lượng (giây), Hz và tên Cue
+python tools/music/edit_cpk_audio.py list dt500_mobile_all.cpk --bank BGM_AM
+
+# 3. Trích 1 bài (ví dụ id 0) hoặc cả 34 bài ra file .hca để nghe thử / kiểm tra độ dài
+python tools/music/edit_cpk_audio.py extract dt500_mobile_all.cpk out_bgm --bank BGM_AM --id 0
+```
+4. Chuẩn bị file nhạc mới: đổi `.mp3` / `.wav` của bạn sang `.hca` 48000 Hz stereo bằng **VGAudioCli** / **CRI Atom Craft** (ví dụ: `VGAudioCli nhac_moi.wav nhac_moi.hca`).
+5. Thay đúng track `id 0` trong `dt500` (script [`tools/music/edit_cpk_audio.py`](tools/music/edit_cpk_audio.py) tự đọc chunk `fmt ` trong `.hca` mới để cập nhật `NumChannels`, `SamplingRate`, `NumSamples` trong `WaveformTable`, `CueTable.Length`, `StreamAwbAfs2Header` và `StreamAwbHash` — tránh lỗi bài mới bị cắt cụt theo độ dài bài cũ):
+   ```bash
+   python tools/music/edit_cpk_audio.py replace-hca dt500_mobile_all.cpk dt500_moi.cpk --bank BGM_AM --id 0 --hca nhac_moi.hca
+   ```
+6. Đổi tên thành `dt500_mobile_all.cpk` và chép vào `Documents/Efootxi-China-Data/cpk/`.
+- **Gộp nhiều gói `dt500` có sẵn thành playlist phát ngẫu nhiên (CRI Shuffle):**
+  ```bash
+  python tools/music/merge_dt500.py dt500_mobile_all.cpk GOI_GOC.cpk MOD1.cpk [MOD2.cpk ...]
+  ```
+
+### 3. Bình luận viên (`dt510_eng_mobile_all.cpk`) — thay câu thoại & trộn giọng
+`dt510_eng_mobile_all.cpk` cũng là **CRI CPK**, nhưng chia thành **nhiều cặp bank `.acb`/`.awb`** theo ngữ cảnh (như `00_TEAM` gọi tên CLB, `10_PLAYER` gọi tên cầu thủ, các bank còn lại là câu bình luận bàn thắng, thẻ phạt, sút xa…). Mỗi câu bình luận được gắn với một `CueName` và `StreamAwbId`.
+
+**Cách mở `dt510` và thay riêng 1 câu bình luận:**
+```bash
+# 1. Xem tất cả các bank .acb/.awb có trong dt510
+python tools/music/edit_cpk_audio.py banks dt510_eng_mobile_all.cpk
+
+# 2. Tìm kiếm tên Cue hoặc liệt kê câu thoại trong 1 bank cụ thể
+python tools/music/edit_cpk_audio.py list dt510_eng_mobile_all.cpk --bank <TEN_BANK> --find GOAL
+
+# 3. Trích câu bình luận cần nghe thử ra .hca
+python tools/music/edit_cpk_audio.py extract dt510_eng_mobile_all.cpk out_blv --bank <TEN_BANK> --cue <TEN_CUE>
+
+# 4. Thay câu bình luận đó bằng file .hca mới (thu âm / TTS đã chuyển sang .hca 48000 Hz)
+python tools/music/edit_cpk_audio.py replace-hca dt510_eng_mobile_all.cpk dt510_moi.cpk --bank <TEN_BANK> --cue <TEN_CUE> --hca cau_noi_moi.hca
+```
+- **Xoay vòng nhiều bộ BLV khi mở game:** Chép nhiều file `.cpk` BLV vào `Documents/BinhLuan/` — mỗi lần mở game `efootxi_ios.py` tự chọn ngẫu nhiên 1 bộ khác lần trước và link ra `Download/dt510_eng_mobile_all.cpk`.
+- **Trộn 2 giọng BLV nói xen kẽ trong cùng 1 file `.cpk`:**
   ```bash
   python tools/music/merge_dt510.py OUT.cpk MAIN.cpk OTHER.cpk --share=0.5
   ```
-  Tool giữ bank tên đội/tên cầu thủ (`00_TEAM`, `10_PLAYER`) ưu tiên theo bộ chính để khớp câu bình luận, còn các câu tình huống được chia theo tỉ lệ `--share`.
-- **Đảo giọng BLV theo từng trận:** khi dùng `dt510` hai giọng và binary `PESmobile` đã vá qua [`tools/ipa/apply_blv_theo_tran.py`](tools/ipa/apply_blv_theo_tran.py), [`efootxi_commentary.py`](efootxi/gateway-release/work/tools/efootxi_commentary.py) sẽ tự đảo giọng A/B sau mỗi trận `CMD_START_GAME`.
+  Script giữ `00_TEAM` và `10_PLAYER` theo bộ chính để khớp ngữ pháp gọi tên, còn các câu tình huống chia theo tỉ lệ `--share`. Nếu binary `PESmobile` đã vá qua [`tools/ipa/apply_blv_theo_tran.py`](tools/ipa/apply_blv_theo_tran.py), [`efootxi_commentary.py`](efootxi/gateway-release/work/tools/efootxi_commentary.py) tự đảo giọng A/B sau mỗi trận.
 
-### 3. Nhạc nền game (`dt500_mobile_all.cpk`)
-Nhạc nền menu (34 track) nằm trong cặp `BGM_AM.acb` + `BGM_AM.awb` (định dạng CRI ADX2 / `AFS2` chứa audio `.hca`) bên trong `Documents/Efootxi-China-Data/cpk/dt500_mobile_all.cpk`.
-- **Gộp nhiều gói nhạc mod thành playlist phát ngẫu nhiên (SHUFFLE):**
-  ```bash
-  python tools/music/merge_dt500.py OUT.cpk BASE.cpk OTHER1.cpk [OTHER2.cpk ...]
-  ```
-  Script giữ nguyên bố cục CPK gốc, lấy các track nhạc đã thay đổi ở những gói thêm vào và chuyển `SequenceTable` trong `BGM_AM.acb` sang kiểu phát ngẫu nhiên (CRI Shuffle) để bài hát luân phiên nhau.
-- **Tự làm gói nhạc/BLV từ file `.mp3`/`.wav`:** chuyển file âm thanh sang `.hca` chuẩn CRI ADX2, thay đúng slot track trong `.awb` và cập nhật bảng sample trong `.acb` giữ nguyên cấu trúc CPK; sau đó chép `dt500_mobile_all.cpk` vào `Efootxi-China-Data/cpk/` (hoặc gộp nhiều gói bằng `merge_dt500.py`).
+### 4. Database game (`dt870_mobile_ios.cpk`) — mở bảng `.bin`, sửa chỉ số, tuổi & tên phụ thẻ
+Khác với `dt500`/`dt510`, `dt870_mobile_ios.cpk` có **header/TOC CPK được mã hóa riêng cho iOS** và các bảng bên trong nén/XOR bằng header **`WESYS`**.
+
+**Các bảng quan trọng bên trong `dt870_mobile_ios.cpk`:**
+- `common/etc/pesdb/Player.bin`: mỗi cầu thủ là bản ghi nhị phân **400 byte** (147 tham số bit-packed: 26 chỉ số 40–103, vị trí, chân thuận, chiều cao, cân nặng, tuổi tại bit `536`, play style tại param `61`, booster `144`/`145`, các bit kỹ năng).
+- `common/etc/appearance/PlayerAppearance.bin`: bản ghi **64 byte** liên kết ID mặt 3D, dáng người, kiểu tóc, màu da.
+- `common/etc/pesdb/PlayerVariationDetail.bin`: bản ghi **168 byte** chứa dòng chữ phụ của thẻ (từ byte `12` đến `168`, ví dụ `Big Time ...` hoặc `POTW ...`).
+- `common/etc/pesdb/PlayerBooster.bin`, `PlayerVariationPrSkill.bin`, `BootsList.bin`, `GloveList.bin`, `Coach.bin`, `Team.bin`, `common/etc/playercard/filenameConvTable.csv` (bảng ánh xạ ID ảnh thẻ/mini-face).
+
+**Cách 1 — Xem và sửa nhanh 1 cầu thủ bằng [`tools/legends/edit_dt870.py`](tools/legends/edit_dt870.py):**
+```bash
+# 1. Tìm Card ID của cầu thủ muốn sửa
+python tools/legends/edit_dt870.py find-player dt870_mobile_ios.cpk Messi
+
+# 2. Xem toàn bộ chỉ số, tuổi, vị trí, skill và dòng label hiện tại của thẻ đó
+python tools/legends/edit_dt870.py get-player dt870_mobile_ios.cpk 105568417094999
+
+# 3. Sửa chỉ số / tuổi / style / skill / label và tự tạo sẵn gói Efootxi-Import để chép vào iPhone
+python tools/legends/edit_dt870.py set-player dt870_mobile_ios.cpk dt870_moi.cpk 105568417094999 --stat finishing=97 --stat speed=90 --age 24 --label "Barca 2011" --add-skill "double touch" --import-dir Efootxi-Import
+```
+
+**Cách 2 — Giải nén toàn bộ `.bin` trong `dt870` để tự chỉnh sửa sâu rồi đóng gói lại:**
+```bash
+# 1. Giải mã WESYS tất cả 101 file ra thư mục dt870_unpacked/ (lưu _manifest.json)
+python tools/legends/edit_dt870.py unpack dt870_mobile_ios.cpk dt870_unpacked
+
+# (Chỉnh sửa các file .bin / filenameConvTable.csv trong dt870_unpacked/)
+
+# 2. Nén lại WESYS, đóng CPK giữ nguyên header/TOC mã hóa iOS gốc + xuất thư mục Efootxi-Import
+python tools/legends/edit_dt870.py pack dt870_mobile_ios.cpk dt870_unpacked dt870_moi.cpk --import-dir Efootxi-Import
+```
+Chép cả thư mục `Efootxi-Import/` (gồm `dt870_mobile_ios.cpk` + `import.json`) vào `Documents/` trên iPhone qua 3uTools/Tệp rồi mở lại game để máy tự kiểm tra SHA-256 và cập nhật `version.bin`.
 
 ---
 
