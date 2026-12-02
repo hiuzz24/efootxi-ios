@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "status": "confirmed_trial",
+  "field": "goal_performance",
+  "parameter_index": 59,
+  "allowed_ids": [
+    0,
+    94
+  ],
+  "category_string_id": 2294037,
+  "category_labels": {
+    "ara": "احتفالات بالهدف",
+    "bra": "Comemorações",
+    "chi": "入球慶祝動作 ",
+    "eng": "Goal Celebrations",
+    "fra": "Célébrations buts",
+    "ger": "Torjubel",
+    "ind": "Selebrasi Gol",
+    "ita": "Esultanze",
+    "jpn": "ゴールパフォーマンス",
+    "kor": "골 세리머니",
+    "mex": "Celebraciones",
+    "por": "Celebrações de Golo",
+    "rus": "Празднование гола",
+    "spa": "Celebraciones de gol",
+    "tha": "ท่าฉลองทำประตู",
+    "tur": "Gol Sevinçleri",
+    "use": "Goal Celebrations",
+    "zha": "进球庆祝动作 "
+  },
+  "language_aliases": {
+    "ar": "ara",
+    "pt-BR": "bra",
+    "zh-TW": "chi",
+    "en": "eng",
+    "fr": "fra",
+    "de": "ger",
+    "id": "ind",
+    "it": "ita",
+    "ja": "jpn",
+    "ko": "kor",
+    "es-MX": "mex",
+    "pt-PT": "por",
+    "ru": "rus",
+    "es": "spa",
+    "th": "tha",
+    "tr": "tur",
+    "en-US": "use",
+    "zh-CN": "zha"
+  },
+  "provenance": {
+    "native_library_sha256": "a3cffe8f86d87ecb6407e22363079bd5dc983e955eda69910dbbb4cabf84cd60",
+    "native_enum": "DATA_PARAMETER_GOAL_PERFORMANCE",
+    "native_getter_va": "0x82a8994",
+    "storage_bits": 9,
+    "range_is_not_option_catalog": true,
+    "source_fixture": "build/gateway-fixture/outputs/reference/ziru-data/player_records.json",
+    "fixture_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f",
+    "observed_goal_values": {
+      "0": 1678,
+      "94": 1
+    },
+    "observed_94_instances": [
+      {
+        "id": 89136409091415,
+        "serial": 0
+      }
+    ],
+    "fixture_authority": "Retained third-party ZIRU package protocol fixture; no claim that a suffix or bit width proves further allowed animation IDs.",
+    "default_zero": "Native default confirmed for this limited trial; restore behavior is handled by the owning editor baseline.",
+    "localized_category_sources": [
+      {
+        "code": "ara",
+        "cpk_member": "assets/dt261_ara_mobile_all.cpk",
+        "cpk_sha256": "e5e6b2823fc55b2d6e6d55368fa46bb8cb5269b88c0f08a854a96505d36979b6",
+        "string_member": "ara/string/all.str"
+      },
+      {
+        "code": "bra",
+        "cpk_member": "assets/dt261_bra_mobile_all.cpk",
+        "cpk_sha256": "29ac86a6a31af195745074c0f5bb3b4744c613b7887acb6bd15d5254d1e2cc88",
+        "string_member": "bra/string/all.str"
+      },
+      {
+        "code": "chi",
+        "cpk_member": "assets/dt261_chi_mobile_all.cpk",
+        "cpk_sha256": "8b3e5f8556da423866b511c9aa9ca0ef376b354c9dfe82550c497420b0f434a7",
+        "string_member": "chi/string/all.str"
+      },
+      {
+        "code": "eng",
+        "cpk_member": "assets/dt261_eng_mobile_all.cpk",
+        "cpk_sha256": "d126bb78a560e1cf308e022ec012b62892fa1ad6961811773d31d6ef7051d776",
+        "string_member": "eng/string/all.str"
+      },
+      {
+        "code": "fra",
+        "cpk_member": "assets/dt261_fra_mobile_all.cpk",
+        "cpk_sha256": "82cd83db78aa347bb18e8d1505de586878be5f5972e3a583827685ff078136db",
+        "string_member": "fra/string/all.str"
+      },
+      {
+        "code": "ger",
+        "cpk_member": "assets/dt261_ger_mobile_all.cpk",
+        "cpk_sha256": "2f0da6006a0c7e12e60044641fee5763ae4f504d0cef0d0a45a3bb73c69b4df5",
+        "string_member": "ger/string/all.str"
+      },
+      {
+        "code": "ind",
+        "cpk_member": "assets/dt261_ind_mobile_all.cpk",
+        "cpk_sha256": "633b96ff9d94494bb759428e73fb0cb3b8e9ce1bf79a5bcb27749e64afc71a2c",
+        "string_member": "ind/string/all.str"
+      },
+      {
+        "code": "ita",
+        "cpk_member": "assets/dt261_ita_mobile_all.cpk",
+        "cpk_sha256": "e139218f0ede96cee2063297870f69ac512acf5cd2d107213cad4f96e4eeab0c",
+        "string_member": "ita/string/all.str"
+      },
+      {
+        "code": "jpn",
+        "cpk_member": "assets/dt261_jpn_mobile_all.cpk",
+        "cpk_sha256": "61d60cc6b09645056f33a57ab01bd1a478de5754d9cf9334a26033eba23a098b",
+        "string_member": "jpn/string/all.str"
+      },
+      {
+        "code": "kor",
+        "cpk_member": "assets/dt261_kor_mobile_all.cpk",
+        "cpk_sha256": "bac6de7cc80cba8af4f0684a93919f2ee103c347f2dc94d430ab94fd46eb828a",
+        "string_member": "kor/string/all.str"
+      },
+      {
+        "code": "mex",
+        "cpk_member": "assets/dt261_mex_mobile_all.cpk",
+        "cpk_sha256": "2ab155aaf90abe08d2920cc3c83556ad6263946ad392c0b7ef6b62c34744fceb",
+        "string_member": "mex/string/all.str"
+      },
+      {
+        "code": "por",
+        "cpk_member": "assets/dt261_por_mobile_all.cpk",
+        "cpk_sha256": "db8332f5f6287efc9d9925c8d84019f46393442db605de9ea5c7d1bb86757563",
+        "string_member": "por/string/all.str"
+      },
+      {
+        "code": "rus",
+        "cpk_member": "assets/dt261_rus_mobile_all.cpk",
+        "cpk_sha256": "d245e9fcef3185bff94800e450a720ea04f83b816be390029e0f7ff13b26be5e",
+        "string_member": "rus/string/all.str"
+      },
+      {
+        "code": "spa",
+        "cpk_member": "assets/dt261_spa_mobile_all.cpk",
+        "cpk_sha256": "146dbc02cd6d4f914a2fe960912bce9f9cfa2d63e965518ce3949ff38cde3416",
+        "string_member": "spa/string/all.str"
+      },
+      {
+        "code": "tha",
+        "cpk_member": "assets/dt261_tha_mobile_all.cpk",
+        "cpk_sha256": "392d63a61ea98135b61f08acb8b2b3970ce9f2b27cc200a0084d4f925de7498c",
+        "string_member": "tha/string/all.str"
+      },
+      {
+        "code": "tur",
+        "cpk_member": "assets/dt261_tur_mobile_all.cpk",
+        "cpk_sha256": "e24409165d64a0cf752922be65f4767026e6caaf329ecce52dae297117d63d48",
+        "string_member": "tur/string/all.str"
+      },
+      {
+        "code": "use",
+        "cpk_member": "assets/dt261_use_mobile_all.cpk",
+        "cpk_sha256": "393c54c5cdce9e52169b9ba422e080b676ce14ca4fbba9d4e9a37bfc3f510bda",
+        "string_member": "use/string/all.str"
+      },
+      {
+        "code": "zha",
+        "cpk_member": "assets/dt261_zha_mobile_all.cpk",
+        "cpk_sha256": "5dea9918c8aa9874bfbe68a803c3351850753f705d61ae8f9f71458051043fc8",
+        "string_member": "zha/string/all.str"
+      }
+    ],
+    "option_label_policy": "Compose the real localized category with the numeric native ID; individual dance names are not established.",
+    "android_animation_runtime_verified": false
+  },
+  "deferred": {
+    "memorial_celebration": "Parameter60 exists; only observed0, no selectable alternatives exposed.",
+    "shirt_socks_boots": "Native resources remain immutable; per-owned-instance consumer/override bridge is not yet established."
+  }
+}

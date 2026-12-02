@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "eula_version_info": {
+    "eula": "8.00",
+    "eula_privacy_notice": "4.00",
+    "eula_myclub": "6.00",
+    "eula_japan_version": "8.00",
+    "eula_myclub_japan": "7.00"
+  },
+  "server_eula_season": "2025",
+  "entries": {
+    "EULA_PES": {
+      "file": "efootxi-legal-pes-zh-cn.html",
+      "source_url": "https://legal.konami.com/games/efootball/terms/tou/202607/zh-cn.html",
+      "source_sha256": "ddd516cad07bc7c0b15f8e22db255ad7be542cd590a4b541a152f296dc8c6427",
+      "bytes": 35882,
+      "sha256": "729c950538369fac95f461c96e81c9ff150489f84c41d23a2f774697b5508cac"
+    },
+    "EULA_MYCLUB": {
+      "file": "efootxi-legal-myclub-zh-cn.html",
+      "source_url": "https://legal.konami.com/games/efootball/terms/vc/zh-cn.html",
+      "source_sha256": "8557ab066d9a0c27ea7309b49bff972065d9f9913860885603ec509cdd26dc8e",
+      "bytes": 8847,
+      "sha256": "1b7ae7f757c7b0e2bb25a7a0b6b6c0dc5d318ab4841284a7c829b942ddc32f16"
+    },
+    "EULA_PRIVACY_NOTICE": {
+      "file": "efootxi-legal-privacy-zh-cn.html",
+      "source_url": "https://legal.konami.com/kde/games/view/zh-cn/",
+      "source_sha256": "b673d1a4c7c04c4cdb11f49fb602fe19db40ea86626c1ee6e0fa3024498a4ed9",
+      "bytes": 85747,
+      "sha256": "d4ec1f96efde51c19930862f82e656ebce2b5fac082f34cf1856bb695e1120de"
+    },
+    "EULA_PES_JAPAN": {
+      "file": "efootxi-legal-pes-japan-zh-cn.html",
+      "source_url": "https://legal.konami.com/games/efootball/terms/tou/202607/zh-cn-jp.html",
+      "source_sha256": "6c3c9f4051991fae1a0094e0e8d36aed0858ad4b89523c553f7843431a5b40ae",
+      "bytes": 34365,
+      "sha256": "64731bf49453c508512f77de824761bb9c30a326942714f25f15aed0048ee1d2"
+    },
+    "EULA_MYCLUB_JAPAN": {
+      "file": "efootxi-legal-myclub-japan-zh-cn.html",
+      "source_url": "https://legal.konami.com/games/efootball/terms/vc/zh-cn-jp.html",
+      "source_sha256": "76c48dff06c4aee0ab3be26b59cec7e7e76b7a368f5d43694a04f5fa8febb60a",
+      "bytes": 8748,
+      "sha256": "70bc4ccbc2211d84e046d79cc75f008b73ba2568b718abebfeae88229b607630"
+    },
+    "EULA_FUND_LAW_JAPAN": {
+      "file": "efootxi-legal-fund-law-japan-zh-cn.html",
+      "source_url": "https://legal.konami.com/games/efootball/terms/psa/zh-cn/index_202602.html",
+      "source_sha256": "69e13f5dd2944a006e0a42999e90a842e0827dd1344e5f94f942aeb66e867dae",
+      "bytes": 5483,
+      "sha256": "701f71c79b9e3e7ff29c1dab033f2e43b80082d631246ee9d680dff623608be8",
+      "dependencies": [
+        {
+          "url": "https://legal.konami.com/games/efootball/terms/psa/lang_mb_202602.tsv",
+          "sha256": "10de7d20cdc600f63f723e4d6bcc1335a56e183ab1a81022de8666bd4befea9d"
+        }
+      ]
+    },
+    "EULA_COMMERCIAL_LAW_JAPAN": {
+      "file": "efootxi-legal-commercial-law-japan-zh-cn.html",
+      "source_url": "https://legal.konami.com/kde/notice/sct/zh-cn/",
+      "source_sha256": "d2ac390c0a77b7b9542db21d2b3820325620cec1e0ea2df69061aeb69e5d9807",
+      "bytes": 3134,
+      "sha256": "df224d1156557e77a0fbba1449d393d12955e641e2d3932ed25574eaf4a3449c"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "efootxi_sprint_cohesion_poisson_v2",
+  "authority": "project_original",
+  "calibrated": false,
+  "cohesion_difference_per_log_goal": 2000.0,
+  "maximum_log_gap": 1.5,
+  "home_log_advantage": 0.06,
+  "factors": "displayed match cohesion is the primary input; venue is a small adjustment; no second strength multiplier"
+}

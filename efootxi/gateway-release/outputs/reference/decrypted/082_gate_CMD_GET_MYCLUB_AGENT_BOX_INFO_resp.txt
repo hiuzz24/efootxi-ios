@@ -1,0 +1,1 @@
+†¥msgid½CMD_GET_MYCLUB_AGENT_BOX_INFO¤rqidÎ[Í¦result¥NOERR©can_reset¢NO¶remaining_player_count•<(±base_player_count•<(

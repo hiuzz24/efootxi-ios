@@ -1,0 +1,1088 @@
+{
+  "schema": 1,
+  "revision": "ziru-efhub-exact-47-v1",
+  "scope": "exact-card club/national pair only; inherited local sources, no online fetch",
+  "entries": {
+    "89071179308448": {
+      "expected_old": {
+        "club": 1254,
+        "national": 45
+      },
+      "proposed": {
+        "club": 108,
+        "national": 45
+      },
+      "sources": {
+        "efhub_card_id": "89071179308448",
+        "efhub_team_id": 108,
+        "ziru_card_id": "89071179308448",
+        "ziru_pair": {
+          "club": 108,
+          "national": 45
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "20519539401903789cf7710570b3ea0cfbb4ea8306e4573ee2094f18cbe674d1",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Neymar Jr"
+    },
+    "89129698205015": {
+      "expected_old": {
+        "club": 5738,
+        "national": 50
+      },
+      "proposed": {
+        "club": 0,
+        "national": 50
+      },
+      "sources": {
+        "efhub_card_id": "89129698205015",
+        "efhub_team_id": 50,
+        "ziru_card_id": "89129698205015",
+        "ziru_pair": {
+          "club": 0,
+          "national": 50
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "d656243029e8f12d0b3372cde06891b62bf96e89f5dbd69596690d4c0f6c9539",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Lionel Messi"
+    },
+    "106653433333573": {
+      "expected_old": {
+        "club": 109,
+        "national": 5
+      },
+      "proposed": {
+        "club": 0,
+        "national": 5
+      },
+      "sources": {
+        "efhub_card_id": "106653433333573",
+        "efhub_team_id": 5,
+        "ziru_card_id": "106653433333573",
+        "ziru_pair": {
+          "club": 0,
+          "national": 5
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "e13f654afe6aec8f248249c18613f9c8e7824bd96a6eff8dfcfd67c60cc875ba",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Jude Bellingham"
+    },
+    "106653970182270": {
+      "expected_old": {
+        "club": 109,
+        "national": 8
+      },
+      "proposed": {
+        "club": 114,
+        "national": 8
+      },
+      "sources": {
+        "efhub_card_id": "106653970182270",
+        "efhub_team_id": 114,
+        "ziru_card_id": "106653970182270",
+        "ziru_pair": {
+          "club": 114,
+          "national": 8
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "16c2816f9d180273d937be4eeeda8135c20ce8540898ffe5bbc4962a0dd750e1",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Kylian Mbappe"
+    },
+    "106654238617823": {
+      "expected_old": {
+        "club": 108,
+        "national": 7
+      },
+      "proposed": {
+        "club": 173,
+        "national": 7
+      },
+      "sources": {
+        "efhub_card_id": "106654238617823",
+        "efhub_team_id": 173,
+        "ziru_card_id": "106654238617823",
+        "ziru_pair": {
+          "club": 173,
+          "national": 7
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "5b3733185b3cb926e5a272ef6226b09c3aab2af5abb700677eda3798b5aac136",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Rodri"
+    },
+    "106654507071184": {
+      "expected_old": {
+        "club": 114,
+        "national": 0
+      },
+      "proposed": {
+        "club": 327,
+        "national": 0
+      },
+      "sources": {
+        "efhub_card_id": "106654507071184",
+        "efhub_team_id": 327,
+        "ziru_card_id": "106654507071184",
+        "ziru_pair": {
+          "club": 327,
+          "national": 0
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "13d37106b7b4eb445e7cf701e4c9e710d5203deaeaf3db2c18a02e46a762d1fe",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "K. Kvaratskhelia"
+    },
+    "106654775510464": {
+      "expected_old": {
+        "club": 103,
+        "national": 49
+      },
+      "proposed": {
+        "club": 108,
+        "national": 49
+      },
+      "sources": {
+        "efhub_card_id": "106654775510464",
+        "efhub_team_id": 108,
+        "ziru_card_id": "106654775510464",
+        "ziru_pair": {
+          "club": 108,
+          "national": 49
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "9d623c3b9988dbe8345d920b972b9cb9eaba90ba0daa73d934dec532293a638e",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Ronald Araujo"
+    },
+    "106655043870499": {
+      "expected_old": {
+        "club": 1945,
+        "national": 34
+      },
+      "proposed": {
+        "club": 103,
+        "national": 34
+      },
+      "sources": {
+        "efhub_card_id": "106655043870499",
+        "efhub_team_id": 103,
+        "ziru_card_id": "106655043870499",
+        "ziru_pair": {
+          "club": 103,
+          "national": 34
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "1b5bf2142fa6f9f49df084ff6c1906a0f34402f792a3e2c6b797935a8a20a1b6",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Mohamed Salah"
+    },
+    "106655312282930": {
+      "expected_old": {
+        "club": 121,
+        "national": 24
+      },
+      "proposed": {
+        "club": 109,
+        "national": 24
+      },
+      "sources": {
+        "efhub_card_id": "106655312282930",
+        "efhub_team_id": 109,
+        "ziru_card_id": "106655312282930",
+        "ziru_pair": {
+          "club": 109,
+          "national": 24
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "88df40bf66cc2d626d3c4c77344c086c6e425857261f780deb9ef914a7b02911",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Luka Modric"
+    },
+    "106655312293211": {
+      "expected_old": {
+        "club": 327,
+        "national": 9
+      },
+      "proposed": {
+        "club": 173,
+        "national": 9
+      },
+      "sources": {
+        "efhub_card_id": "106655312293211",
+        "efhub_team_id": 173,
+        "ziru_card_id": "106655312293211",
+        "ziru_pair": {
+          "club": 173,
+          "national": 9
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "2fd6625ac99f40343a74d933b30b2c593a19483a38368d0058cbf2030b7a64b2",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Kevin De Bruyne"
+    },
+    "106722421241113": {
+      "expected_old": {
+        "club": 173,
+        "national": 50
+      },
+      "proposed": {
+        "club": 0,
+        "national": 50
+      },
+      "sources": {
+        "efhub_card_id": "106722421241113",
+        "efhub_team_id": 50,
+        "ziru_card_id": "106722421241113",
+        "ziru_pair": {
+          "club": 0,
+          "national": 50
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "70833df64c11acb4ee1917ac5f13c050651ed7bc5caa78bdf0b20c2d3ccc9074",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Enzo Fernandez"
+    },
+    "106723494897719": {
+      "expected_old": {
+        "club": 5741,
+        "national": 53
+      },
+      "proposed": {
+        "club": 179,
+        "national": 53
+      },
+      "sources": {
+        "efhub_card_id": "106723494897719",
+        "efhub_team_id": 179,
+        "ziru_card_id": "106723494897719",
+        "ziru_pair": {
+          "club": 179,
+          "national": 53
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "c45d3b5b59310a208ef1717960bf0e4fbe8efbe9e92a546f852b2b7357da59d8",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Son Heung-Min"
+    },
+    "106723494911779": {
+      "expected_old": {
+        "club": 1945,
+        "national": 34
+      },
+      "proposed": {
+        "club": 103,
+        "national": 34
+      },
+      "sources": {
+        "efhub_card_id": "106723494911779",
+        "efhub_team_id": 103,
+        "ziru_card_id": "106723494911779",
+        "ziru_pair": {
+          "club": 103,
+          "national": 34
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "c782edc16051ebf3b8495e4ab6e486abd8ee3d00c840a3676ce0fbcd2b5f9b4a",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Mohamed Salah"
+    },
+    "106723780071850": {
+      "expected_old": {
+        "club": 5985,
+        "national": 6
+      },
+      "proposed": {
+        "club": 18961,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106723780071850",
+        "efhub_team_id": 18961,
+        "ziru_card_id": "106723780071850",
+        "ziru_pair": {
+          "club": 18961,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "c28c908b0e76b7aae0ee2ef6ca54b347e8e8d4e2a40d75f909dabf7a6b1df4ea",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Cristiano Ronaldo"
+    },
+    "106726447748898": {
+      "expected_old": {
+        "club": 109,
+        "national": 6
+      },
+      "proposed": {
+        "club": 0,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106726447748898",
+        "efhub_team_id": 6,
+        "ziru_card_id": "106726447748898",
+        "ziru_pair": {
+          "club": 0,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "6dc96f1fd753846c95a741a4290e5d5b2e096a88b19fdd9bc8bd0a0564dbe6d5",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Bernardo Silva"
+    },
+    "106726716084650": {
+      "expected_old": {
+        "club": 5985,
+        "national": 6
+      },
+      "proposed": {
+        "club": 0,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106726716084650",
+        "efhub_team_id": 6,
+        "ziru_card_id": "106726716084650",
+        "ziru_pair": {
+          "club": 0,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "f18ded93b75b57f0f17e57b5212d773930fdbaaa8993999f1b56574101c8d4a0",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Cristiano Ronaldo"
+    },
+    "106727789930231": {
+      "expected_old": {
+        "club": 173,
+        "national": 12
+      },
+      "proposed": {
+        "club": 114,
+        "national": 12
+      },
+      "sources": {
+        "efhub_card_id": "106727789930231",
+        "efhub_team_id": 114,
+        "ziru_card_id": "106727789930231",
+        "ziru_pair": {
+          "club": 114,
+          "national": 12
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "27ec586289ece91349e2e4cbc74dcae975256486d9c6b7bd11f5f9b4aa8b2adc",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Gianluigi Donnarumma"
+    },
+    "106727789932670": {
+      "expected_old": {
+        "club": 109,
+        "national": 8
+      },
+      "proposed": {
+        "club": 114,
+        "national": 8
+      },
+      "sources": {
+        "efhub_card_id": "106727789932670",
+        "efhub_team_id": 114,
+        "ziru_card_id": "106727789932670",
+        "ziru_pair": {
+          "club": 114,
+          "national": 8
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "13ee0120750f78bd42b41286d0a464500dad94712d10badee7b310954b9f20d8",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Kylian Mbappe"
+    },
+    "106734500820152": {
+      "expected_old": {
+        "club": 173,
+        "national": 6
+      },
+      "proposed": {
+        "club": 0,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106734500820152",
+        "efhub_team_id": 6,
+        "ziru_card_id": "106734500820152",
+        "ziru_pair": {
+          "club": 0,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "d3a0516a1b3c4c9e1362237ec287d03d5c9664bd32a0c2495562aa76fbe66dee",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Ruben Dias"
+    },
+    "106734785925546": {
+      "expected_old": {
+        "club": 5985,
+        "national": 6
+      },
+      "proposed": {
+        "club": 18961,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106734785925546",
+        "efhub_team_id": 18961,
+        "ziru_card_id": "106734785925546",
+        "ziru_pair": {
+          "club": 18961,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "deeeefd4fd8bf597777b2431e2bc14d38a518d8b069b097eee36622985fe2100",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Cristiano Ronaldo"
+    },
+    "106734785968811": {
+      "expected_old": {
+        "club": 108,
+        "national": 6
+      },
+      "proposed": {
+        "club": 17873,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106734785968811",
+        "efhub_team_id": 17873,
+        "ziru_card_id": "106734785968811",
+        "ziru_pair": {
+          "club": 17873,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "922bcbaf6f9de39f250de6b72c5958d1db738c98cec652b04cda2f7930150355",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Joao Cancelo"
+    },
+    "106735037705888": {
+      "expected_old": {
+        "club": 172,
+        "national": 50
+      },
+      "proposed": {
+        "club": 0,
+        "national": 50
+      },
+      "sources": {
+        "efhub_card_id": "106735037705888",
+        "efhub_team_id": 50,
+        "ziru_card_id": "106735037705888",
+        "ziru_pair": {
+          "club": 0,
+          "national": 50
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "c12a0be5389cc2662238bcd291133e2a9bf6d788a8a5a91f907fbf836b7a38d2",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Julian Alvarez"
+    },
+    "106735574598131": {
+      "expected_old": {
+        "club": 103,
+        "national": 8
+      },
+      "proposed": {
+        "club": 114,
+        "national": 8
+      },
+      "sources": {
+        "efhub_card_id": "106735574598131",
+        "efhub_team_id": 114,
+        "ziru_card_id": "106735574598131",
+        "ziru_pair": {
+          "club": 114,
+          "national": 8
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "78af94897a3a1ccf2002571eb485f9e1eae7be8865788a87f7a4e5e29974a57c",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Bradley Barcola"
+    },
+    "106737722037510": {
+      "expected_old": {
+        "club": 119,
+        "national": 12
+      },
+      "proposed": {
+        "club": 0,
+        "national": 12
+      },
+      "sources": {
+        "efhub_card_id": "106737722037510",
+        "efhub_team_id": 12,
+        "ziru_card_id": "106737722037510",
+        "ziru_pair": {
+          "club": 0,
+          "national": 12
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "81a2b965d9c1212a8d1a35216a22577d55f256a55520aa780e73a3c3bfff4c04",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Nicolo Barella"
+    },
+    "106737990509510": {
+      "expected_old": {
+        "club": 197,
+        "national": 29
+      },
+      "proposed": {
+        "club": 0,
+        "national": 29
+      },
+      "sources": {
+        "efhub_card_id": "106737990509510",
+        "efhub_team_id": 29,
+        "ziru_card_id": "106737990509510",
+        "ziru_pair": {
+          "club": 0,
+          "national": 29
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "04e4231e52bfa9923b39e651fc6db52e537c4dd2ca4224383c3d1e140f589c32",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Kerem Akturkoglu"
+    },
+    "106737990510858": {
+      "expected_old": {
+        "club": 109,
+        "national": 29
+      },
+      "proposed": {
+        "club": 0,
+        "national": 29
+      },
+      "sources": {
+        "efhub_card_id": "106737990510858",
+        "efhub_team_id": 29,
+        "ziru_card_id": "106737990510858",
+        "ziru_pair": {
+          "club": 0,
+          "national": 29
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "fbfc743b45934c5f68d9a330915ce624ab8b917cdcee8f0c1fedc965b18691e4",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Arda Guler"
+    },
+    "106738258921279": {
+      "expected_old": {
+        "club": 103,
+        "national": 50
+      },
+      "proposed": {
+        "club": 0,
+        "national": 50
+      },
+      "sources": {
+        "efhub_card_id": "106738258921279",
+        "efhub_team_id": 50,
+        "ziru_card_id": "106738258921279",
+        "ziru_pair": {
+          "club": 0,
+          "national": 50
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "f83c3b5da147b2665c8fd5b455265cd7ae8f6783f436bef9f7c10d703554d42f",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Alexis Mac Allister"
+    },
+    "106738258937280": {
+      "expected_old": {
+        "club": 103,
+        "national": 49
+      },
+      "proposed": {
+        "club": 0,
+        "national": 49
+      },
+      "sources": {
+        "efhub_card_id": "106738258937280",
+        "efhub_team_id": 49,
+        "ziru_card_id": "106738258937280",
+        "ziru_pair": {
+          "club": 0,
+          "national": 49
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "24e1ec644b14457aee94d7771bf7906d34cd17be6994b989b59342dcf7a10e16",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Ronald Araujo"
+    },
+    "106738795814310": {
+      "expected_old": {
+        "club": 179,
+        "national": 45
+      },
+      "proposed": {
+        "club": 173,
+        "national": 45
+      },
+      "sources": {
+        "efhub_card_id": "106738795814310",
+        "efhub_team_id": 173,
+        "ziru_card_id": "106738795814310",
+        "ziru_pair": {
+          "club": 173,
+          "national": 45
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "9681a72352a51d74fde3a4ee7a5b158b41e84b7aa36eb0b37d89f7de57de3370",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Savio"
+    },
+    "106741211703711": {
+      "expected_old": {
+        "club": 101,
+        "national": 5
+      },
+      "proposed": {
+        "club": 0,
+        "national": 5
+      },
+      "sources": {
+        "efhub_card_id": "106741211703711",
+        "efhub_team_id": 5,
+        "ziru_card_id": "106741211703711",
+        "ziru_pair": {
+          "club": 0,
+          "national": 5
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "fbf1b3c2a9007931f0269578f716b132ba53bc4198a22cbd3d0762c7ea814696",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Declan Rice"
+    },
+    "106741211713905": {
+      "expected_old": {
+        "club": 130,
+        "national": 6
+      },
+      "proposed": {
+        "club": 0,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106741211713905",
+        "efhub_team_id": 6,
+        "ziru_card_id": "106741211713905",
+        "ziru_pair": {
+          "club": 0,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "4d664ff85a0b2c8fe88510a0089344295acbf212c6994204106be63572befcef",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Rafael Leao"
+    },
+    "106743090687323": {
+      "expected_old": {
+        "club": 327,
+        "national": 9
+      },
+      "proposed": {
+        "club": 173,
+        "national": 9
+      },
+      "sources": {
+        "efhub_card_id": "106743090687323",
+        "efhub_team_id": 173,
+        "ziru_card_id": "106743090687323",
+        "ziru_pair": {
+          "club": 173,
+          "national": 9
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "37cc8a23912735fd6b3465f3e0320e62acdb104a67c3270165cb65397bfa480f",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Kevin De Bruyne"
+    },
+    "106743090758023": {
+      "expected_old": {
+        "club": 103,
+        "national": 17
+      },
+      "proposed": {
+        "club": 106,
+        "national": 17
+      },
+      "sources": {
+        "efhub_card_id": "106743090758023",
+        "efhub_team_id": 106,
+        "ziru_card_id": "106743090758023",
+        "ziru_pair": {
+          "club": 106,
+          "national": 17
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "bf2a310ac6f4c3cbc1968c6dc821fa9d92243cdcec2cc6c495f988ff80447fdc",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Alexander Isak"
+    },
+    "106744164503008": {
+      "expected_old": {
+        "club": 327,
+        "national": 0
+      },
+      "proposed": {
+        "club": 333,
+        "national": 0
+      },
+      "sources": {
+        "efhub_card_id": "106744164503008",
+        "efhub_team_id": 333,
+        "ziru_card_id": "106744164503008",
+        "ziru_pair": {
+          "club": 333,
+          "national": 0
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "f8afa5cb725b5a67a113e85060643366380405eb90ff142c78e68b2302c4d2ee",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "V. Milinkovic-Savic"
+    },
+    "106745238253510": {
+      "expected_old": {
+        "club": 101,
+        "national": 17
+      },
+      "proposed": {
+        "club": 193,
+        "national": 17
+      },
+      "sources": {
+        "efhub_card_id": "106745238253510",
+        "efhub_team_id": 193,
+        "ziru_card_id": "106745238253510",
+        "ziru_pair": {
+          "club": 193,
+          "national": 17
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "e2fee9ad2149d2c650d5acb2e804e3ecb7337294d821479a263a128309e2ad07",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Viktor Gyokeres"
+    },
+    "106745238268680": {
+      "expected_old": {
+        "club": 179,
+        "national": 34
+      },
+      "proposed": {
+        "club": 173,
+        "national": 34
+      },
+      "sources": {
+        "efhub_card_id": "106745238268680",
+        "efhub_team_id": 173,
+        "ziru_card_id": "106745238268680",
+        "ziru_pair": {
+          "club": 173,
+          "national": 34
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "bd2e5fe840ff4ec8d9703cb0bd6e12c21f8acc6194e2ed9b5dd84cedc66aac8c",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Omar Marmoush"
+    },
+    "106748459484820": {
+      "expected_old": {
+        "club": 114,
+        "national": 6
+      },
+      "proposed": {
+        "club": 0,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106748459484820",
+        "efhub_team_id": 6,
+        "ziru_card_id": "106748459484820",
+        "ziru_pair": {
+          "club": 0,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "e85ebc6a67498ae6608ae53f0f14c02039eb41e322ca15f23ab3b49ac0a4754b",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Nuno Mendes"
+    },
+    "106748459487131": {
+      "expected_old": {
+        "club": 114,
+        "national": 6
+      },
+      "proposed": {
+        "club": 0,
+        "national": 6
+      },
+      "sources": {
+        "efhub_card_id": "106748459487131",
+        "efhub_team_id": 6,
+        "ziru_card_id": "106748459487131",
+        "ziru_pair": {
+          "club": 0,
+          "national": 6
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "69fd4f04e338154c31f77f6767e240bf65d490aad2f7de808c38d4b943410a62",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Vitinha"
+    },
+    "106750875381983": {
+      "expected_old": {
+        "club": 108,
+        "national": 7
+      },
+      "proposed": {
+        "club": 173,
+        "national": 7
+      },
+      "sources": {
+        "efhub_card_id": "106750875381983",
+        "efhub_team_id": 173,
+        "ziru_card_id": "106750875381983",
+        "ziru_pair": {
+          "club": 173,
+          "national": 7
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "0d6f88701177ad494f5872bdf408b95f6ed10f8d6299a619d68f65353d104ce6",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Rodri"
+    },
+    "106752217570149": {
+      "expected_old": {
+        "club": 386,
+        "national": 52
+      },
+      "proposed": {
+        "club": 131,
+        "national": 52
+      },
+      "sources": {
+        "efhub_card_id": "106752217570149",
+        "efhub_team_id": 131,
+        "ziru_card_id": "106752217570149",
+        "ziru_pair": {
+          "club": 131,
+          "national": 52
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "cc9b5747495c8033ca8d217ca83f8bcc196b92ec7c8b7b2c0e60581e83296633",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Maeda Daizen"
+    },
+    "106752754353458": {
+      "expected_old": {
+        "club": 121,
+        "national": 24
+      },
+      "proposed": {
+        "club": 109,
+        "national": 24
+      },
+      "sources": {
+        "efhub_card_id": "106752754353458",
+        "efhub_team_id": 109,
+        "ziru_card_id": "106752754353458",
+        "ziru_pair": {
+          "club": 109,
+          "national": 24
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "d5eb00809927e0bf01c32edf7682fa391e24b4028b40244a0b82011e0d6bff15",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Luka Modric"
+    },
+    "106754901843130": {
+      "expected_old": {
+        "club": 197,
+        "national": 9
+      },
+      "proposed": {
+        "club": 327,
+        "national": 9
+      },
+      "sources": {
+        "efhub_card_id": "106754901843130",
+        "efhub_team_id": 327,
+        "ziru_card_id": "106754901843130",
+        "ziru_pair": {
+          "club": 327,
+          "national": 9
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "28398af2164fe920240f2828fe248947425152309d6243e5cc589a57812d6102",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Romelu Lukaku"
+    },
+    "106758928449823": {
+      "expected_old": {
+        "club": 109,
+        "national": 8
+      },
+      "proposed": {
+        "club": 103,
+        "national": 8
+      },
+      "sources": {
+        "efhub_card_id": "106758928449823",
+        "efhub_team_id": 103,
+        "ziru_card_id": "106758928449823",
+        "ziru_pair": {
+          "club": 103,
+          "national": 8
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "a4061a4d6514c4c79f6eb4728f1e9e49cf269a653b9cf39935a545ca51f84e95",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Ibrahima Konate"
+    },
+    "106762418128755": {
+      "expected_old": {
+        "club": 213,
+        "national": 52
+      },
+      "proposed": {
+        "club": 117,
+        "national": 52
+      },
+      "sources": {
+        "efhub_card_id": "106762418128755",
+        "efhub_team_id": 117,
+        "ziru_card_id": "106762418128755",
+        "ziru_pair": {
+          "club": 117,
+          "national": 52
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "456091520e9ab1001016495ffbc328545ea07ce068f10c47f01708faec60b075",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Ueda Ayase"
+    },
+    "106763223418719": {
+      "expected_old": {
+        "club": 109,
+        "national": 7
+      },
+      "proposed": {
+        "club": 102,
+        "national": 7
+      },
+      "sources": {
+        "efhub_card_id": "106763223418719",
+        "efhub_team_id": 102,
+        "ziru_card_id": "106763223418719",
+        "ziru_pair": {
+          "club": 102,
+          "national": 7
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "f692d4861e1bc48850e977cffefde511781ca3aea8a6f0c881433fc295ab3444",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Marc Cucurella"
+    },
+    "106763491879812": {
+      "expected_old": {
+        "club": 120,
+        "national": 14
+      },
+      "proposed": {
+        "club": 106,
+        "national": 14
+      },
+      "sources": {
+        "efhub_card_id": "106763491879812",
+        "efhub_team_id": 106,
+        "ziru_card_id": "106763491879812",
+        "ziru_pair": {
+          "club": 106,
+          "national": 14
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "170eaa2bd21e7c56e20d8e6f759afac183fc785a2d11485f4fe7dfe4953d621c",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Nick Woltemade"
+    },
+    "106784966581591": {
+      "expected_old": {
+        "club": 5738,
+        "national": 50
+      },
+      "proposed": {
+        "club": 0,
+        "national": 50
+      },
+      "sources": {
+        "efhub_card_id": "106784966581591",
+        "efhub_team_id": 50,
+        "ziru_card_id": "106784966581591",
+        "ziru_pair": {
+          "club": 0,
+          "national": 50
+        },
+        "native_team_namespace_verified": true,
+        "efhub_cache_sha256": "b9f1bf9501fbaeb536841b18e1fe72842d275fc3f06dc404ae31c05f94368f83",
+        "ziru_records_sha256": "42d21524ea627a6325f58def538977a8c2de9d45ee1866a59fc13e6f149f620f"
+      },
+      "name": "Lionel Messi"
+    }
+  }
+}

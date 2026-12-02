@@ -1,0 +1,9 @@
+{
+ "cards": [
+  {"key": "maradona-napoli", "player": "Diego Maradona", "kind": "bigtime", "label": "Big Time Napoli 1987",
+   "team": 327, "stats": {"all": 3, "Speed": 95}, "style": "Classic No. 10",
+   "skills": ["Double Touch", "Sombrero"], "level_cap": 40, "age": 26},
+  {"key": "kdb-cmf", "player": "Kevin De Bruyne", "kind": "legendary", "label": "DIY KDB",
+   "position": "CMF", "appearance_from": 34098, "team": 173}
+ ]
+}

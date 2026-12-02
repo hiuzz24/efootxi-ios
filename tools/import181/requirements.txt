@@ -1,0 +1,4 @@
+androguard>=4.1
+cryptography>=42
+texture2ddecoder>=1.0.4
+pillow>=10

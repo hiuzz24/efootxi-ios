@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "kind": "efootxi-card-visual-repairs",
+  "version": 2026101506,
+  "source_art_plan_sha256": "6ba84e9c4d73744f3fd59499fa0da921c427f337128b2d3ca25e1ff3959cf2cb",
+  "source_art_proof_sha256": "75b86c0f5001bcacbfff7ffaa9924859fed43f2b06fd6713f578f6d13cae2fb0",
+  "source_art_map_sha256": "e2bbb493dbd7d7a49b0c03714f574e64a946438e321637f3a468f9a26bc5b7bc",
+  "source_alias_sha256": "31545e4132778e4f3630da150ce4e9db7b1367cd3c557a0d17391c8bf94574b4",
+  "source_alias_catalog_sha256": "114fee133487971226ebe302af0002e2de3d85327c88d54498a31f5fe8875ddc",
+  "source_confirmed_diy_art_proof_sha256": "6743edfe6cfc8320cc5acde1fbc752a8c6ebf0bb6d6b11a43c12ad0c8e9d9f82",
+  "source_confirmed_diy_selection_sha256": "b4e0bfec2a7f4acdd7c52cb85263c8cb159334187b3c890e10f2fdbcdaec5dba",
+  "source_complete_resource_index_sha256": "c5757ba79f5570ee71262627aad608e3f34f77f924eb2d6f14fbc78700531ce9",
+  "cpk": {
+    "assets/gateway-release/livedata/dt870_mobile_and.cpk": {
+      "source_sha256": "fab9ed3bb9101e2433f0f366cce456bf4274ce5bb8ffe1c09e95ee5a7ed36076",
+      "output_sha256": "01173fbed15b3acde187565285b122c8a6dc2bb4aeaa9dfbf497f06385134e79",
+      "source_bytes": 19919738,
+      "output_bytes": 19957567,
+      "alias": {
+        "schema": 1,
+        "kind": "diy-exact-image-alias-candidate",
+        "card_ids": [
+          "89064468641700",
+          "89138019956641",
+          "89138019956642"
+        ],
+        "visual_ids": {
+          "89064468641700": "89328609130404",
+          "89138019956641": "89328340694945",
+          "89138019956642": "89328072259490"
+        },
+        "source_sha256": "31545e4132778e4f3630da150ce4e9db7b1367cd3c557a0d17391c8bf94574b4",
+        "candidate_sha256": "98d3b17be8bc96164344e2e0e423b9ab9022e814fc3ae3412a382956301314c6",
+        "candidate_bytes": 383901,
+        "image_aliases": {
+          "89064468641700_": "89328609130404_",
+          "89064468641700_l": "89328609130404_l",
+          "0501_15_f09_89064468641700_": "0501_f09_89328609130404_",
+          "0501_15_m01_89064468641700_": "0501_m01_89328609130404_",
+          "0501_15_m01_89064468641700_max": "0501_m01_89328609130404_",
+          "89138019956641_": "89328340694945_",
+          "89138019956641_l": "89328340694945_l",
+          "0501_f09_89138019956641_": "0501_f09_89328340694945_",
+          "0501_m01_89138019956641_": "0501_m01_89328340694945_",
+          "0501_f01_89138019956641_": "0501_f01_89328340694945_",
+          "89138019956642_": "89328072259490_",
+          "89138019956642_l": "89328072259490_l",
+          "0501_f09_89138019956642_": "0501_f09_89328072259490_",
+          "0501_m01_89138019956642_": "0501_m01_89328072259490_",
+          "0501_f01_89138019956642_": "0501_f01_89328072259490_"
+        },
+        "actions": [
+          {
+            "before": "89064468641700_",
+            "previous": "52780584775954_",
+            "after": "89328609130404_",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "89064468641700_l",
+            "previous": "52780584775954_l",
+            "after": "89328609130404_l",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "0501_15_m01_89064468641700_",
+            "previous": "0501_15_m01_89064468384045_",
+            "after": "0501_m01_89328609130404_",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "0501_15_m01_89064468641700_max",
+            "previous": "0501_15_m01_89064468384045_max",
+            "after": "0501_m01_89328609130404_",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "0501_15_f09_89064468641700_",
+            "after": "0501_f09_89328609130404_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956641_",
+            "after": "89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956641_l",
+            "after": "89328340694945_l",
+            "action": "add"
+          },
+          {
+            "before": "0501_f09_89138019956641_",
+            "after": "0501_f09_89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "0501_m01_89138019956641_",
+            "after": "0501_m01_89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "0501_f01_89138019956641_",
+            "after": "0501_f01_89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956642_",
+            "after": "89328072259490_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956642_l",
+            "after": "89328072259490_l",
+            "action": "add"
+          },
+          {
+            "before": "0501_f09_89138019956642_",
+            "after": "0501_f09_89328072259490_",
+            "action": "add"
+          },
+          {
+            "before": "0501_m01_89138019956642_",
+            "after": "0501_m01_89328072259490_",
+            "action": "add"
+          },
+          {
+            "before": "0501_f01_89138019956642_",
+            "after": "0501_f01_89328072259490_",
+            "action": "add"
+          }
+        ],
+        "unrelated_old_lines_bytewise_unchanged": true,
+        "source_images_unchanged": true,
+        "shared_frames_changed": false,
+        "full_source_visual_hook_reproduced": false,
+        "wired_to_builder": false,
+        "phone_verified": false,
+        "remaining": "Shared f02/f04/f05/b02 selection differs from the author visual-ID hook; no global 15/289 aliases are changed."
+      },
+      "all_other_members_bytewise_unchanged": true
+    },
+    "assets/dt200_mobile_all.cpk": {
+      "source_sha256": "9c4c17fb91690aed5db58da8c467401aecbafb82b28a035033cc30d3bccf4769",
+      "output_sha256": "905095f930e1c5cea17447c677849907c1f2e38544b752b5cf419b0a1792fcd2",
+      "source_bytes": 7841465,
+      "output_bytes": 7878413,
+      "alias": {
+        "schema": 1,
+        "kind": "diy-exact-image-alias-candidate",
+        "card_ids": [
+          "89064468641700",
+          "89138019956641",
+          "89138019956642"
+        ],
+        "visual_ids": {
+          "89064468641700": "89328609130404",
+          "89138019956641": "89328340694945",
+          "89138019956642": "89328072259490"
+        },
+        "source_sha256": "31545e4132778e4f3630da150ce4e9db7b1367cd3c557a0d17391c8bf94574b4",
+        "candidate_sha256": "67f6ccc5d82b6ebbd05a80ad76704d71f8e0dc7f105fa3826fb8ff0eb456573d",
+        "candidate_bytes": 383415,
+        "image_aliases": {
+          "89064468641700_": "89328609130404_",
+          "89064468641700_l": "89328609130404_l",
+          "0501_15_f09_89064468641700_": "0501_f09_89328609130404_",
+          "0501_15_m01_89064468641700_": "0501_m01_89328609130404_",
+          "0501_15_m01_89064468641700_max": "0501_m01_89328609130404_",
+          "89138019956641_": "89328340694945_",
+          "89138019956641_l": "89328340694945_l",
+          "0501_f09_89138019956641_": "0501_f09_89328340694945_",
+          "0501_m01_89138019956641_": "0501_m01_89328340694945_",
+          "0501_f01_89138019956641_": "0501_f01_89328340694945_",
+          "89138019956642_": "89328072259490_",
+          "89138019956642_l": "89328072259490_l",
+          "0501_f09_89138019956642_": "0501_f09_89328072259490_",
+          "0501_m01_89138019956642_": "0501_m01_89328072259490_",
+          "0501_f01_89138019956642_": "0501_f01_89328072259490_"
+        },
+        "actions": [
+          {
+            "before": "89064468641700_",
+            "previous": "52780584775954_",
+            "after": "89328609130404_",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "89064468641700_l",
+            "previous": "52780584775954_l",
+            "after": "89328609130404_l",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "0501_15_m01_89064468641700_",
+            "previous": "0501_15_m01_89064468384045_",
+            "after": "0501_m01_89328609130404_",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "0501_15_m01_89064468641700_max",
+            "previous": "0501_15_m01_89064468384045_max",
+            "after": "0501_m01_89328609130404_",
+            "action": "replace_reviewed_diy"
+          },
+          {
+            "before": "0501_15_f09_89064468641700_",
+            "after": "0501_f09_89328609130404_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956641_",
+            "after": "89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956641_l",
+            "after": "89328340694945_l",
+            "action": "add"
+          },
+          {
+            "before": "0501_f09_89138019956641_",
+            "after": "0501_f09_89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "0501_m01_89138019956641_",
+            "after": "0501_m01_89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "0501_f01_89138019956641_",
+            "after": "0501_f01_89328340694945_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956642_",
+            "after": "89328072259490_",
+            "action": "add"
+          },
+          {
+            "before": "89138019956642_l",
+            "after": "89328072259490_l",
+            "action": "add"
+          },
+          {
+            "before": "0501_f09_89138019956642_",
+            "after": "0501_f09_89328072259490_",
+            "action": "add"
+          },
+          {
+            "before": "0501_m01_89138019956642_",
+            "after": "0501_m01_89328072259490_",
+            "action": "add"
+          },
+          {
+            "before": "0501_f01_89138019956642_",
+            "after": "0501_f01_89328072259490_",
+            "action": "add"
+          }
+        ],
+        "unrelated_old_lines_bytewise_unchanged": true,
+        "source_images_unchanged": true,
+        "shared_frames_changed": false,
+        "full_source_visual_hook_reproduced": false,
+        "wired_to_builder": false,
+        "phone_verified": false,
+        "remaining": "Shared f02/f04/f05/b02 selection differs from the author visual-ID hook; no global 15/289 aliases are changed."
+      },
+      "all_other_members_bytewise_unchanged": true
+    }
+  },
+  "containers": [
+    {
+      "name": "pc9267_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9267_mobile_and.ucas",
+      "bytes": 1422173,
+      "sha256": "fd98e843244ff37654cfe396cf9dfee2bdd71e9c9fe2ff94b98445dcb81c88ad"
+    },
+    {
+      "name": "pc9267_mobile_and.utoc",
+      "bytes": 2295,
+      "sha256": "268e97df286786b85c447697d9c33a458a06e58d096ffcf79cae41dd28178540"
+    },
+    {
+      "name": "pc9271_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9271_mobile_and.ucas",
+      "bytes": 474087,
+      "sha256": "286f01a4e7463244c8d265535aad7c74d430fcc8a43a0deb5390f384a31748cd"
+    },
+    {
+      "name": "pc9271_mobile_and.utoc",
+      "bytes": 1083,
+      "sha256": "926f925cbe50c48300ac902ef792cfb97bc9f76971c35f30feea17f7a71384fb"
+    },
+    {
+      "name": "pc9273_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9273_mobile_and.ucas",
+      "bytes": 474087,
+      "sha256": "cd6bdae1ee65b8d31cd4ca242b69c024261c3c39f9b81f033476adaecaa080ce"
+    },
+    {
+      "name": "pc9273_mobile_and.utoc",
+      "bytes": 1083,
+      "sha256": "21a6a91bad396bb3085ecbbb0489ed44ff9e32e00af0cc128d5baae425dd2ec4"
+    },
+    {
+      "name": "pc9275_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9275_mobile_and.ucas",
+      "bytes": 474087,
+      "sha256": "acf28091afa289d4dee47d3fe438250fa26f3fa10d0cadc3c29ea90e510cfc89"
+    },
+    {
+      "name": "pc9275_mobile_and.utoc",
+      "bytes": 1083,
+      "sha256": "ec5bd757bc17dd306a06a7ca6f55a15579f8e3f69a05e7186fd8fd82fd66c818"
+    },
+    {
+      "name": "pc9277_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9277_mobile_and.ucas",
+      "bytes": 474087,
+      "sha256": "ac5c98a53dcb08ec982095ad87f177ef31d62d0482e8dd9907e3a166b02a5efe"
+    },
+    {
+      "name": "pc9277_mobile_and.utoc",
+      "bytes": 1083,
+      "sha256": "6299a8e4e05af4c3503fe2b7a4dfb70818f0f65c9daa24a55361a48c7b0ff42c"
+    },
+    {
+      "name": "pc9279_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9279_mobile_and.ucas",
+      "bytes": 474087,
+      "sha256": "172290af72077d4c7e17791946f18930407bed040bb5958c813d8e4995e53283"
+    },
+    {
+      "name": "pc9279_mobile_and.utoc",
+      "bytes": 1083,
+      "sha256": "87912b2ea0519ca6d017eadc02b23bf7552fb9fcfe2ce25462fff40f7f3afc3f"
+    },
+    {
+      "name": "pc9294_mobile_and.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "pc9294_mobile_and.ucas",
+      "bytes": 4356224,
+      "sha256": "90efa3cd0ed044509235cbea9804e163b0c32f6e04c0417383b4a6ed65d86291"
+    },
+    {
+      "name": "pc9294_mobile_and.utoc",
+      "bytes": 4103,
+      "sha256": "b9e1939c2590a1ed9fd5147954317b8d3ec62642bd4a554c4280f19d213cccd2"
+    }
+  ],
+  "diy_pixel_replacements": {
+    "banks": [
+      "pc9267",
+      "pc9271",
+      "pc9273",
+      "pc9275",
+      "pc9277",
+      "pc9279"
+    ],
+    "textures": 12,
+    "replaced_files": 12,
+    "unchanged_small_paks": 6,
+    "unchanged_raw_chunks": 34,
+    "native_ids_and_non_pixel_bytes_preserved": true,
+    "cue4_objects_verified": 12,
+    "proof_sha256": "6743edfe6cfc8320cc5acde1fbc752a8c6ebf0bb6d6b11a43c12ad0c8e9d9f82",
+    "phone_verified": false
+  },
+  "art_routes": {
+    "base_person_textures": 150,
+    "base_shared_layers": 2,
+    "new_shared_layers": 30,
+    "required_resources": 182,
+    "host_dependency_closure_verified": true,
+    "host_texture_and_pixel_readbacks_verified": true,
+    "original_pc9293_bytes_preserved": true,
+    "native_formatter_evidence_sha256": "173acacf312d689e48b4a8c1e6c4c2042f0f7fae220e71f67d44345113541310",
+    "phone_verified": false,
+    "final_unreal_request_chain_verified": false,
+    "diy_exact_image_aliases": 15,
+    "diy_target_bank": "pc9281",
+    "diy_shared_frames_verified": false,
+    "diy_remaining": "Shared f02/f04/f05/b02 selection remains unverified; no global 0501_15/289 aliases changed."
+  },
+  "download": {
+    "complete_manifest": true,
+    "base_entries": 246,
+    "entries": 249,
+    "changed_paths": [
+      "Download/dt870_mobile_and.cpk",
+      "Download/pc9267_mobile_and.ucas",
+      "Download/pc9267_mobile_and.utoc",
+      "Download/pc9271_mobile_and.ucas",
+      "Download/pc9271_mobile_and.utoc",
+      "Download/pc9273_mobile_and.ucas",
+      "Download/pc9273_mobile_and.utoc",
+      "Download/pc9275_mobile_and.ucas",
+      "Download/pc9275_mobile_and.utoc",
+      "Download/pc9277_mobile_and.ucas",
+      "Download/pc9277_mobile_and.utoc",
+      "Download/pc9279_mobile_and.ucas",
+      "Download/pc9279_mobile_and.utoc",
+      "Download/pc9294_mobile_and.pak",
+      "Download/pc9294_mobile_and.ucas",
+      "Download/pc9294_mobile_and.utoc",
+      "Download/version.bin"
+    ],
+    "resourceVersion": "card-visual-repair-24897a8683e809485d8b",
+    "publication_required": false,
+    "unpublished_archives": [],
+    "receipt_bound_archives": [
+      {
+        "name": "card-visual-repair-3128647ea0188442-01.zip",
+        "bytes": 21296850,
+        "sha256": "730efaca07ee0c5b55ac866da3178d25288b856bc2a62a39f260ea235fd7e69d",
+        "url": "https://github.com/maxlzyver/efootxi-test-v14/releases/download/resources-v14-test1-art-730efaca07ee0c5b/card-visual-repair-3128647ea0188442-01.zip"
+      }
+    ],
+    "receipt_scope": "Local ZIP identity and immutable independent test URL; remote existence not probed"
+  },
+  "writes_owned": false,
+  "writes_sql": false,
+  "writes_player_tables": false,
+  "writes_selected_parameters": false,
+  "writes_diy_definitions": false,
+  "existing_media_bytewise_unchanged": false,
+  "existing_media_except_confirmed_twelve_unchanged": true,
+  "preceding_references_unchanged": true
+}

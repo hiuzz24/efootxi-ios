@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "efootxi_sprint_synergy_v1",
+  "source": "project_original",
+  "official_formula_verified": false,
+  "calibrated": false,
+  "provenance_display": "code_and_internal_configuration_only",
+  "minimum": 0,
+  "maximum": 100,
+  "initial": 70,
+  "unknown_opponent": 70,
+  "opponent_lineup_model": {
+    "familiarity_neutral": 0.75,
+    "familiarity_scale": 24.0,
+    "coach_neutral": 75.0,
+    "coach_scale": 0.15
+  },
+  "result_delta": {
+    "WIN": 2,
+    "DRAW": 1,
+    "LOSE": -2
+  },
+  "forfeit_delta": -2,
+  "changes": {
+    "new_starter": 2,
+    "changed_role": 1,
+    "changed_coach": 6,
+    "maximum_penalty": 20
+  },
+  "restart": "preserve cohesion for the retained squad, never reset it to farm the initial value",
+  "legacy": "preserve internal normalized morale and receipts; derive displayed match cohesion from the current squad",
+  "match_cohesion": {
+    "id": "efootxi_sprint_cohesion_v2",
+    "source": "project_original",
+    "native_basis": "0x82b5784 individual rating; 0x7b6f330 subtracts 40, sums squad contributions and scales by 10",
+    "official_formula_verified": false,
+    "rating_floor": 40.0,
+    "scale": 10.0,
+    "familiarity_weights": [
+      0.5,
+      0.85,
+      1.0
+    ],
+    "bench_weight": 0.1,
+    "maximum_bench": 12,
+    "morale_neutral": 70,
+    "morale_slope": 0.003,
+    "inputs": "actual ordered XI, selected bench, role familiarity, coach, weekly form, fatigue and saved morale"
+  }
+}

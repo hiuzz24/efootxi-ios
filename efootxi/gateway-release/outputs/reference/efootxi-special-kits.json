@@ -1,0 +1,817 @@
+{
+  "schema": 1,
+  "policy": "resource-verified-special-uniforms-v1",
+  "sources": {
+    "reference_login_sha256": "7cce4342b47fc9d5c68697218e219c139446caea0cab81bed673a91262e6435b",
+    "native_kit_table_sha256": "8227ba54f2848a30922198a7ec5cfc820626446fa9f4c20deee52476b1740d2d",
+    "base_apk_member": "assets/pc0000_mobile_and.pak",
+    "base_apk_member_crc32": "3e37962a",
+    "base_containers": {
+      "global.ucas": {
+        "sha256": "2c55cea9232b37f2b5a523c826a48264d2164379039d71cd0313452eb8418ba9",
+        "bytes": 1869248,
+        "crc32": "f7ef5db9"
+      },
+      "global.utoc": {
+        "sha256": "a8912ac9cf7c9b414a937feeea39ae6d01a3827898d43809b461ff80ea882373",
+        "bytes": 669,
+        "crc32": "28407072"
+      },
+      "Idsphone.pak": {
+        "sha256": "39b2d16151814f0ce2b04446785969b59c6f5e8e84ca5815a5c793df27c113d5",
+        "bytes": 233594123,
+        "crc32": "ccdff917"
+      },
+      "Idsphone.ucas": {
+        "sha256": "139d4505a98aebceb71b821d50398f0dc6c534454bdd79042e1bace480bd51b4",
+        "bytes": 186800,
+        "crc32": "8ab8ad07"
+      },
+      "Idsphone.utoc": {
+        "sha256": "32cc978a97a8396de72d22fc0f6a653aee746610c4f727dc2bb26de676edeadb",
+        "bytes": 24732,
+        "crc32": "12f8ccc7"
+      },
+      "pakchunk0-Android_ETC2.pak": {
+        "sha256": "492a066cb7e18542e935a1523d6ab2e98e7f9d928e4a4e908b51f5cdb4d70b09",
+        "bytes": 77448016,
+        "crc32": "986cbbfd"
+      },
+      "pakchunk0-Android_ETC2.ucas": {
+        "sha256": "ef855425a56164535fc318e99739ccd75cdd99d6825ca2617d9189e7d2c5e8ec",
+        "bytes": 24798560,
+        "crc32": "8caefd74"
+      },
+      "pakchunk0-Android_ETC2.utoc": {
+        "sha256": "9e16349cf293ea97983442060c721236b3a8f70a4c601b7d44b58c8d117344c5",
+        "bytes": 187454,
+        "crc32": "0adac2af"
+      },
+      "pc0101_mobile_and.pak": {
+        "sha256": "0c9d79129f5ca913335ca2f864ae40d39818a16a12805c9ab55fa1329c7f9424",
+        "bytes": 365,
+        "crc32": "f8522134"
+      },
+      "pc0101_mobile_and.ucas": {
+        "sha256": "62f835c2cf6634ed9b9cee5fa2bf06af8b883095e7c680f4ccd77cf4c03b53c6",
+        "bytes": 51851936,
+        "crc32": "bb7dbdf6"
+      },
+      "pc0101_mobile_and.utoc": {
+        "sha256": "2afacf240fdde88f8a9232129af15f82351e050c5a6ccb771966ac0f36e33f76",
+        "bytes": 243294,
+        "crc32": "d8a62d42"
+      },
+      "pc7000_mobile_and.pak": {
+        "sha256": "c1ad273a5adfcc958779cfd76ebd2ecc22155b0eccd6517d893d9165c56441f7",
+        "bytes": 132725571,
+        "crc32": "8b164285"
+      },
+      "pc7000_mobile_and.ucas": {
+        "sha256": "547b53ac11089976831add8d1ef0e40d751f3c40d33d9507b1345dccc7226b18",
+        "bytes": 266384,
+        "crc32": "d186661a"
+      },
+      "pc7000_mobile_and.utoc": {
+        "sha256": "f5d53ef163c1776eef13333eb4659a0e1743854f6c382b1863d547b42779c79a",
+        "bytes": 35622,
+        "crc32": "cf42acd5"
+      }
+    }
+  },
+  "uniforms": [
+    {
+      "id": 83083264,
+      "team": 5071,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5071p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "47972d5fdd86daedc265fd5816f23465943d5f0f2b46551a9d036ec010acdba9"
+    },
+    {
+      "id": 83230721,
+      "team": 5080,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5080p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "e668cfe263290821628f32318fa7d30c071f47315b57192ce9aa2f3f3688a720"
+    },
+    {
+      "id": 91815938,
+      "team": 5604,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 91815939,
+      "team": 5604,
+      "slot": 3,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p4_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 83017728,
+      "team": 5067,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5067p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "1e0616c6aa62ea2eb9dead377e51cd6dfe469341543f936eba6bc497ade26900"
+    },
+    {
+      "id": 83066880,
+      "team": 5070,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5070p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "85d9cef72dde9eae8840a5a15f052e64316aa3a585152fe5162474801135e727"
+    },
+    {
+      "id": 83148800,
+      "team": 5075,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5075p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "6bf74c972154e9138e7ed8be58a52359a8771c591e75dcde901007afe2fa387e"
+    },
+    {
+      "id": 83116032,
+      "team": 5073,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5073p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "db3fcb7877359313f4acac77831671ec8f4f345e37d7f72db537184c52194c06"
+    },
+    {
+      "id": 83099648,
+      "team": 5072,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5072p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ada82b940660118a300e2a84ab1b8a5ab5d220bb05a6fa1cde05dc3af0103c41"
+    },
+    {
+      "id": 83132416,
+      "team": 5074,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5074p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ae1ccefcd0502b7964526b30620e558cb66513280333ef0ce72b8840d247e3f3"
+    },
+    {
+      "id": 83214336,
+      "team": 5079,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5079p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "f58d75b161fc0510bfc7276d9738ef5940cd5efe2223f93e28cff20f18f4172e"
+    },
+    {
+      "id": 83230720,
+      "team": 5080,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5080p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "e668cfe263290821628f32318fa7d30c071f47315b57192ce9aa2f3f3688a720"
+    },
+    {
+      "id": 83247105,
+      "team": 5081,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 83247104,
+      "team": 5081,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 91832320,
+      "team": 5605,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5605p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ef470ca498702eae778de07314e3e08f6de7c65a5317a379f31dbec28043ff12"
+    },
+    {
+      "id": 91832321,
+      "team": 5605,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5605p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ef470ca498702eae778de07314e3e08f6de7c65a5317a379f31dbec28043ff12"
+    },
+    {
+      "id": 83263488,
+      "team": 5082,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5082p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "67b1a0ff6a4d9862b72d3cd8b45209ac64366d83021fa0e2fa0270a6cfc0b001"
+    },
+    {
+      "id": 91848704,
+      "team": 5606,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5606p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ea16701c381489fb9c08bb0a766aa85cabc5af6db4d4bbd395a81ec6db5278d0"
+    },
+    {
+      "id": 91848705,
+      "team": 5606,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5606p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ea16701c381489fb9c08bb0a766aa85cabc5af6db4d4bbd395a81ec6db5278d0"
+    },
+    {
+      "id": 91865088,
+      "team": 5607,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5607p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "0666b67664d992d364260d195fe8c56d9b9c951535e61f1e4437ca90b6407e7c"
+    },
+    {
+      "id": 91815936,
+      "team": 5604,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 91815937,
+      "team": 5604,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 91881472,
+      "team": 5608,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5608p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "09d5fc7e9d7c1212e4385a8066da03eb24b40b506685e126556da6f915a76dc2"
+    },
+    {
+      "id": 91881473,
+      "team": 5608,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5608p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "09d5fc7e9d7c1212e4385a8066da03eb24b40b506685e126556da6f915a76dc2"
+    },
+    {
+      "id": 91897856,
+      "team": 5609,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5609p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "67f0527de2873bcf8acea79977a61033f9aa345280ce57fc36ef0fa709dfd26f"
+    },
+    {
+      "id": 91897857,
+      "team": 5609,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5609p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "67f0527de2873bcf8acea79977a61033f9aa345280ce57fc36ef0fa709dfd26f"
+    },
+    {
+      "id": 91914240,
+      "team": 5610,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5610p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "20a23cde45dc0931a43b2c4cfc1387ef7897d21c71d644d7e929dc04c45e604a"
+    },
+    {
+      "id": 91930624,
+      "team": 5611,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5611p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "46b2f92a5d92a4afcbfd860c736e68081dddfc3c18e898f23972f45035d909ab"
+    },
+    {
+      "id": 91947008,
+      "team": 5612,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5612p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "2843aae6c9ad1bf353d0085356500a6620cf6dfd3857d081f8c69cb3335015a3"
+    },
+    {
+      "id": 91963392,
+      "team": 5613,
+      "slot": 0,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p1_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 91963393,
+      "team": 5613,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 91947009,
+      "team": 5612,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5612p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "2843aae6c9ad1bf353d0085356500a6620cf6dfd3857d081f8c69cb3335015a3"
+    },
+    {
+      "id": 91947010,
+      "team": 5612,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5612p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "2843aae6c9ad1bf353d0085356500a6620cf6dfd3857d081f8c69cb3335015a3"
+    },
+    {
+      "id": 83247106,
+      "team": 5081,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 83247107,
+      "team": 5081,
+      "slot": 3,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p4_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 83247108,
+      "team": 5081,
+      "slot": 4,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p5_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 91815940,
+      "team": 5604,
+      "slot": 4,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p5_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 91815941,
+      "team": 5604,
+      "slot": 5,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p6_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 91865090,
+      "team": 5607,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5607p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "0666b67664d992d364260d195fe8c56d9b9c951535e61f1e4437ca90b6407e7c"
+    },
+    {
+      "id": 83247109,
+      "team": 5081,
+      "slot": 5,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p6_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 91848706,
+      "team": 5606,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5606p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ea16701c381489fb9c08bb0a766aa85cabc5af6db4d4bbd395a81ec6db5278d0"
+    },
+    {
+      "id": 91947011,
+      "team": 5612,
+      "slot": 3,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5612p4_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "2843aae6c9ad1bf353d0085356500a6620cf6dfd3857d081f8c69cb3335015a3"
+    },
+    {
+      "id": 91947012,
+      "team": 5612,
+      "slot": 4,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5612p5_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "2843aae6c9ad1bf353d0085356500a6620cf6dfd3857d081f8c69cb3335015a3"
+    },
+    {
+      "id": 91947013,
+      "team": 5612,
+      "slot": 5,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5612p6_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "2843aae6c9ad1bf353d0085356500a6620cf6dfd3857d081f8c69cb3335015a3"
+    },
+    {
+      "id": 83247110,
+      "team": 5081,
+      "slot": 6,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p7_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 83247111,
+      "team": 5081,
+      "slot": 7,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p8_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 91832322,
+      "team": 5605,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5605p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ef470ca498702eae778de07314e3e08f6de7c65a5317a379f31dbec28043ff12"
+    },
+    {
+      "id": 91963394,
+      "team": 5613,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 83263489,
+      "team": 5082,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5082p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "67b1a0ff6a4d9862b72d3cd8b45209ac64366d83021fa0e2fa0270a6cfc0b001"
+    },
+    {
+      "id": 91832323,
+      "team": 5605,
+      "slot": 3,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5605p4_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ef470ca498702eae778de07314e3e08f6de7c65a5317a379f31dbec28043ff12"
+    },
+    {
+      "id": 91832324,
+      "team": 5605,
+      "slot": 4,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5605p5_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "ef470ca498702eae778de07314e3e08f6de7c65a5317a379f31dbec28043ff12"
+    },
+    {
+      "id": 91963395,
+      "team": 5613,
+      "slot": 3,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p4_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 91963396,
+      "team": 5613,
+      "slot": 4,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p5_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 91914241,
+      "team": 5610,
+      "slot": 1,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5610p2_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "20a23cde45dc0931a43b2c4cfc1387ef7897d21c71d644d7e929dc04c45e604a"
+    },
+    {
+      "id": 83247112,
+      "team": 5081,
+      "slot": 8,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5081p9_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGBA",
+      "evidence_sha256": "c837d90a2f5b20883227096da708e7b9a58278c087ea876ca76fc6b39e63b543"
+    },
+    {
+      "id": 91914242,
+      "team": 5610,
+      "slot": 2,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5610p3_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "20a23cde45dc0931a43b2c4cfc1387ef7897d21c71d644d7e929dc04c45e604a"
+    },
+    {
+      "id": 91914243,
+      "team": 5610,
+      "slot": 3,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5610p4_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "20a23cde45dc0931a43b2c4cfc1387ef7897d21c71d644d7e929dc04c45e604a"
+    },
+    {
+      "id": 91963397,
+      "team": 5613,
+      "slot": 5,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p6_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 91963398,
+      "team": 5613,
+      "slot": 6,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5613p7_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "742889794f1e2412a6d79e44358c3d4496a97f1c8f07fcded247cffd6d4faa44"
+    },
+    {
+      "id": 91815942,
+      "team": 5604,
+      "slot": 6,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p7_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    },
+    {
+      "id": 91815943,
+      "team": 5604,
+      "slot": 7,
+      "texture": "PesMobile/Content/Assets/character/Uniform/LowTextures/T_u5604p8_Uni_D.uasset",
+      "size": [
+        512,
+        512
+      ],
+      "pixel_format": "PF_ETC2_RGB",
+      "evidence_sha256": "7c9354ba36e835e15ac78f98c934afcf57f931556d94f81145fd156def4cebd9"
+    }
+  ],
+  "revision": "eebd5ab4142df90385f1c08207ddbcba9a0081725a01591e086925a1cc851170"
+}

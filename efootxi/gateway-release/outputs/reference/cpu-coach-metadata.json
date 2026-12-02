@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "scope": "cpu_default_metadata_only",
+  "source": {
+    "cpk_sha256": "cd60c12f98dea47d3cad22aa02ae4a40e4aadebe887652d0522229c04b2e3187",
+    "coach_table_sha256": "695f38accde0dc8f5cf59656234d75ae4237d22acbd49f04c28dd73c9f3b5e3c",
+    "team_table_sha256": "7a863d1a87fabc35d557c9effbe9134961b825887cb55aba996641ddd10a33cf",
+    "rosters_sha256": "71ef356560348a5a56acf973e1ee5514c73add11eac319960c74eb8ebacb424e",
+    "shop_sha256": "27f46242506b6605b72706e2b8190cbc90984db2a8eadadfc925ee7dc949aa37"
+  },
+  "corrections": {
+    "8491815": {
+      "before": {
+        "age": 37,
+        "possession": 19,
+        "short_counter": 62,
+        "long_counter": 56,
+        "side_attack": 8,
+        "long_ball": 38,
+        "overload": 0,
+        "compability": "TRAINING_SKILL_YOUNG",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after": {
+        "age": 37,
+        "possession": 19,
+        "short_counter": 62,
+        "long_counter": 54,
+        "side_attack": 8,
+        "long_ball": 38,
+        "overload": 20,
+        "compability": "TRAINING_SKILL_YOUNG",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "teams": [
+        235
+      ],
+      "native_record_offset": 165088,
+      "native_record_sha256": "bad69eb88ce8c72633d3e5eec5628a6625514c0204cb668578a19d538cfc3e81",
+      "team_record_sha256": "0fe9bc713e5eb1c203fe7c27a5298ac1bca6f95f500bf27fa92723a58f8b2eba"
+    },
+    "8388845": {
+      "before": {
+        "age": 48,
+        "possession": 28,
+        "short_counter": 50,
+        "long_counter": 38,
+        "side_attack": 57,
+        "long_ball": 70,
+        "overload": 0,
+        "compability": "TRAINING_SKILL_YOUNG",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after": {
+        "age": 48,
+        "possession": 28,
+        "short_counter": 50,
+        "long_counter": 38,
+        "side_attack": 57,
+        "long_ball": 70,
+        "overload": 24,
+        "compability": "TRAINING_SKILL_YOUNG",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "teams": [
+        263
+      ],
+      "native_record_offset": 64416,
+      "native_record_sha256": "0052cbee4bdbf1ef9be90b600f206697bd4b6ed2b26d7a4f5e4d87748686a587",
+      "team_record_sha256": "fe87f43e6857a4e8b0c522ff2d03a435b7d21b0e9333fb10de8f9142d9b8d642"
+    },
+    "8388716": {
+      "before": {
+        "age": 53,
+        "possession": 21,
+        "short_counter": 60,
+        "long_counter": 55,
+        "side_attack": 69,
+        "long_ball": 63,
+        "overload": 0,
+        "compability": "TRAINING_SKILL_DF",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after": {
+        "age": 53,
+        "possession": 33,
+        "short_counter": 60,
+        "long_counter": 55,
+        "side_attack": 69,
+        "long_ball": 63,
+        "overload": 22,
+        "compability": "TRAINING_SKILL_DF",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "teams": [
+        4229
+      ],
+      "native_record_offset": 60720,
+      "native_record_sha256": "2bcde9e3b47c172f0f2d043e2f05ef04a44d97653fa2fc5cb7ffe9df2ef5bf50",
+      "team_record_sha256": "09ca608edc6654fc7ffffedf401cc49aa647ddd031420a364ad953f994bbb468"
+    },
+    "8490957": {
+      "before": {
+        "age": 50,
+        "possession": 43,
+        "short_counter": 48,
+        "long_counter": 60,
+        "side_attack": 50,
+        "long_ball": 44,
+        "overload": 0,
+        "compability": "TRAINING_SKILL_YOUNG",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after": {
+        "age": 50,
+        "possession": 43,
+        "short_counter": 48,
+        "long_counter": 60,
+        "side_attack": 50,
+        "long_ball": 44,
+        "overload": 23,
+        "compability": "TRAINING_SKILL_YOUNG",
+        "ability_id": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "teams": [
+        5370
+      ],
+      "native_record_offset": 148016,
+      "native_record_sha256": "631de93976ac816081aaa35a17b912ccc5ba5d6e90a184a3bebaea0e32fcf55f",
+      "team_record_sha256": "1b545278612a6fc572d16fb51436b04d8afde0e56b77888c6055f504f2a3cef7"
+    }
+  },
+  "verification": {
+    "default_teams": 834,
+    "club_teams": 675,
+    "national_teams": 159,
+    "static_table_lookup_proved": false,
+    "owned_or_shop_written": false
+  },
+  "revision": "7f84e355cf6a8d12dcc65f97ea8c8c22390cbd1cf142de2d515064593360c3cc"
+}

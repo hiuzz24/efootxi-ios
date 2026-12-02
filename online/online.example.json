@@ -1,0 +1,8 @@
+{
+  "server": "https://<YOUR_SERVER_IP>:8443",
+  "enabled": true,
+  "token": "<YOUR_ACCESS_TOKEN>",
+  "cert_sha256": "<YOUR_CERT_SHA256>",
+  "stun_host": "<YOUR_SERVER_IP>",
+  "stun_port": 3478
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "source": {
+    "member": "assets/gateway-release/outputs/reference/decrypted/004_gate_CMD_LOGIN_resp.txt",
+    "member_sha256": "9d5ae511fd6f38a2d950ca3aa7ae1163614840296731c31c4ecdc5ed83366f58",
+    "request_serializer": "0x790246c",
+    "response_deserializer": "0x7903e10"
+  },
+  "presets": [
+    {
+      "stadium_id": 101,
+      "custom_stadium_name": "",
+      "stadium_color1": 37,
+      "stadium_color2": 30,
+      "stadium_color3": 40,
+      "stadium_color4": 40,
+      "goalnet_pattern": 1,
+      "goalnet_color1": 40,
+      "goalnet_color2": 40,
+      "pitch_pattern": 1,
+      "entrance_set": 1,
+      "bill_set": 1,
+      "pitchside_objects": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goal_effect1": 0,
+      "goal_effect2": 0,
+      "kickoff_effect": 0,
+      "has_invalid_assets": "NO"
+    },
+    {
+      "stadium_id": 102,
+      "custom_stadium_name": "",
+      "stadium_color1": 38,
+      "stadium_color2": 30,
+      "stadium_color3": 40,
+      "stadium_color4": 40,
+      "goalnet_pattern": 1,
+      "goalnet_color1": 40,
+      "goalnet_color2": 40,
+      "pitch_pattern": 1,
+      "entrance_set": 1,
+      "bill_set": 1,
+      "pitchside_objects": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goal_effect1": 0,
+      "goal_effect2": 0,
+      "kickoff_effect": 0,
+      "has_invalid_assets": "NO"
+    },
+    {
+      "stadium_id": 103,
+      "custom_stadium_name": "",
+      "stadium_color1": 39,
+      "stadium_color2": 30,
+      "stadium_color3": 40,
+      "stadium_color4": 40,
+      "goalnet_pattern": 1,
+      "goalnet_color1": 40,
+      "goalnet_color2": 40,
+      "pitch_pattern": 1,
+      "entrance_set": 1,
+      "bill_set": 1,
+      "pitchside_objects": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goal_effect1": 0,
+      "goal_effect2": 0,
+      "kickoff_effect": 0,
+      "has_invalid_assets": "NO"
+    }
+  ]
+}

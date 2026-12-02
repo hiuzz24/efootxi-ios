@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "efootxi_sprint_economy_v2",
+  "source": "project_original",
+  "official_formula_verified": false,
+  "calibrated": false,
+  "provenance_display": "code_and_internal_configuration_only",
+  "currency": "ML_EVENT_POINT",
+  "win_points": {
+    "VERYEASY": 108,
+    "EASY": 156,
+    "NORMAL": 216,
+    "HARD": 300,
+    "VERYHARD": 408,
+    "HARDEST": 540,
+    "LEGEND": 696
+  },
+  "result_factors": {
+    "WIN": 1.0,
+    "DRAW": 0.45,
+    "LOSE": 0.2
+  },
+  "forfeit_points": 0,
+  "season_end_points": {
+    "champion": 5000,
+    "top_three": 3000,
+    "completed": 1500
+  },
+  "strength_bonus": {
+    "scale": 35.0,
+    "minimum": 0.75,
+    "maximum": 1.4
+  },
+  "player": {
+    "base": 250.0,
+    "neutral_overall": 70.0,
+    "scale": 10.0,
+    "round_to": 50,
+    "minimum": 100,
+    "maximum": 8000,
+    "card_type_multipliers": {
+      "STANDARD": 1.0,
+      "FEATURED": 1.05,
+      "POTW": 1.08,
+      "TRENDING": 1.08,
+      "LEGENDARY": 1.1,
+      "HIGHLIGHT": 1.1,
+      "BIG_TIME": 1.15,
+      "EPIC": 1.2,
+      "SHOW_TIME": 1.2
+    }
+  },
+  "coach": {
+    "base": 600.0,
+    "neutral_rating": 70.0,
+    "scale": 12.0,
+    "nonzero_ability_slot_factor": 0.08,
+    "round_to": 50,
+    "minimum": 200,
+    "maximum": 8000
+  },
+  "legacy_balance_policy": "keep all historical balances and purchased/sell prices",
+  "official_evidence_boundary": {
+    "native_sha256": "2cea0c85344d7d7f295aea1c2353621f02db78dbccd888a0a21a0508ac330659",
+    "ml_proceed_request": "0x783e894..0x783ed08 is_skip_match",
+    "ml_proceed_response": "0x783ee64..0x783f104 auto_match_result_list / skip_match_result",
+    "interpretation": "Response readers establish server data transport, not a recovered pricing or reward formula.",
+    "no_exhaustive_absence_claim": true
+  }
+}

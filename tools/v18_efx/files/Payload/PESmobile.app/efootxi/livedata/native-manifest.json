@@ -1,0 +1,782 @@
+[
+  {
+    "name": "pc9257_mobile_ios.pak",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9257_mobile_ios.pak",
+    "size": 365,
+    "sha256": "ed8e0773bcc940e3e27bc1f3d723e2cbb8bcd454b43a4ec7306cf7385621b1a9"
+  },
+  {
+    "name": "pc9257_mobile_ios.ucas",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9257_mobile_ios.ucas",
+    "size": 2457280,
+    "sha256": "1ea2be29cb047e92c5a1f45dc3a21532afe78284dc86975e252c6cd363b6b078"
+  },
+  {
+    "name": "pc9257_mobile_ios.utoc",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9257_mobile_ios.utoc",
+    "size": 26826,
+    "sha256": "e4537e4d1ebd13e5d42c7a3bfe323fa7106150e1ebacebef225315b43c1bf3a6"
+  },
+  {
+    "name": "pc9258_mobile_ios.pak",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9258_mobile_ios.pak",
+    "size": 591602,
+    "sha256": "ca0cef4bbc03d23738a9ee68bf9d49cbcdc97aa3cc2d56dadb22214077ecd976"
+  },
+  {
+    "name": "pc9258_mobile_ios.ucas",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9258_mobile_ios.ucas",
+    "size": 5471312,
+    "sha256": "436a4625ac466de52c425dfcd0da7dbb397fb94e60cc125a2a89ed85d31e9c54"
+  },
+  {
+    "name": "pc9258_mobile_ios.utoc",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9258_mobile_ios.utoc",
+    "size": 48729,
+    "sha256": "d43db1c97ac1ed662d3c8875195b7d4f25315bf425ed664c85a3ac11d4dbfb49"
+  },
+  {
+    "name": "pc9259_mobile_ios.pak",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9259_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17"
+  },
+  {
+    "name": "pc9259_mobile_ios.ucas",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9259_mobile_ios.ucas",
+    "size": 378144,
+    "sha256": "b9bf7f8ea71faca8aa24452e87f06bf426e57b9ea38c511f0fce68b928558f80"
+  },
+  {
+    "name": "pc9259_mobile_ios.utoc",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9259_mobile_ios.utoc",
+    "size": 5046,
+    "sha256": "64cf11a0065ebbef529503a2f7d956db4f0b293623cd58e410fad007252a8296"
+  },
+  {
+    "name": "pc9260_mobile_ios.pak",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9260_mobile_ios.pak",
+    "size": 365,
+    "sha256": "b1997cb289498907cc3f1bf10db5b5756c3cb765ba71cd5bd1ed0e615e0f7919"
+  },
+  {
+    "name": "pc9260_mobile_ios.ucas",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9260_mobile_ios.ucas",
+    "size": 1991264,
+    "sha256": "232da8ad50d8cf3d1e05224fb410830811c06264d4d252fedaf29243b1479c03"
+  },
+  {
+    "name": "pc9260_mobile_ios.utoc",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9260_mobile_ios.utoc",
+    "size": 25828,
+    "sha256": "1ee4c0fbdc8dd7cfd87a37bc1dbac1750fcbe513bb31f4139bf86649c44f94d7"
+  },
+  {
+    "name": "pc9261_mobile_ios.pak",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9261_mobile_ios.pak",
+    "size": 365,
+    "sha256": "c9db4009d029e0660ef13332a5f96689567a3a2f411a3f3bd012d56fb6bf17f2"
+  },
+  {
+    "name": "pc9261_mobile_ios.ucas",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9261_mobile_ios.ucas",
+    "size": 10013680,
+    "sha256": "323390c49f4d23e7575575d5e104fcdf841e341a5f20bcc9f1be5ab795b50239"
+  },
+  {
+    "name": "pc9261_mobile_ios.utoc",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9261_mobile_ios.utoc",
+    "size": 40924,
+    "sha256": "314c8b1ff7ed7dee6f272e85dd7d1f2f2ce3bbed983126e070ecf7a1ec515afe"
+  },
+  {
+    "name": "pc9262_mobile_ios.pak",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9262_mobile_ios.pak",
+    "size": 365,
+    "sha256": "316f61133ffd53fff6c407fd02e7ae2286850b61a5a7d51a7a30b573949a6934"
+  },
+  {
+    "name": "pc9262_mobile_ios.ucas",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9262_mobile_ios.ucas",
+    "size": 8411536,
+    "sha256": "5bf7119c3914b677d09b831477b01690688179f16c97d4cbc79fc98946a63bc6"
+  },
+  {
+    "name": "pc9262_mobile_ios.utoc",
+    "source_url": "https://d1ln4m3c7n87ju.cloudfront.net/livedata/202610/14626155129fa09e81247dc069a398f1b96716a288a3ad7a8ee4f8106b25d723/r147889/pc9262_mobile_ios.utoc",
+    "size": 45515,
+    "sha256": "cab0be2a7eebe118f51c0e6d8f93c05eeb4fd3866d6436ef2bb3989ef063159a"
+  },
+  {
+    "name": "dt870_mobile_ios.cpk",
+    "size": 23674252,
+    "sha256": "cd5ad0868c2b6876b053f803a02d58729b3a7d7dbba8a9d589218a428265719d",
+    "source": "V18 additive port (+9 cards) + EFX R2 booster 777 (+10 all stats), 28 Oct"
+  },
+  {
+    "name": "pc9290_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios supplemental (R9/Zidane legends-v10, Android-only UI art)"
+  },
+  {
+    "name": "pc9290_mobile_ios.ucas",
+    "size": 26586,
+    "sha256": "18f91a939c6fefcd3f92d95ab236f90ec4b2946590fccbed039bb9b232c97695",
+    "source": "efootxi-ios supplemental (R9/Zidane legends-v10, Android-only UI art)"
+  },
+  {
+    "name": "pc9290_mobile_ios.utoc",
+    "size": 635,
+    "sha256": "e6117349a55897ad41d21e39e7ce6820de08188b13b3e491095cc26835fb5136",
+    "source": "efootxi-ios supplemental (R9/Zidane legends-v10, Android-only UI art)"
+  },
+  {
+    "name": "pc9291_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios R9/Zidane 3D faces (BGRA8 port, fixes white face)"
+  },
+  {
+    "name": "pc9291_mobile_ios.ucas",
+    "size": 2687233,
+    "sha256": "6d493ee873ee13a2c4bfb5c511d54c3c6443755cf28a58f9ff89ef69c587dee4",
+    "source": "efootxi-ios R9/Zidane 3D faces (BGRA8 port, fixes white face)"
+  },
+  {
+    "name": "pc9291_mobile_ios.utoc",
+    "size": 5286,
+    "sha256": "9c6dcd8d97339b62447c0a2c8f947735407175660206035b88c9eb2c2ab09e23",
+    "source": "efootxi-ios R9/Zidane 3D faces (BGRA8 port, fixes white face)"
+  },
+  {
+    "name": "pc9292_mobile_ios.pak",
+    "size": 365,
+    "sha256": "19b52841e7da94ff9d62dcefb1f23a649dbfb05e9384fd6c2dee26878f80b4a4",
+    "source": "efootxi-ios supplemental (R9/Zidane legends-v10, Android-only UI art)"
+  },
+  {
+    "name": "pc9292_mobile_ios.ucas",
+    "size": 9008176,
+    "sha256": "d002945d719dcc7c5084f7f8a01681559a83f482cc05643178fa497923828efd",
+    "source": "efootxi-ios supplemental (R9/Zidane legends-v10, Android-only UI art)"
+  },
+  {
+    "name": "pc9292_mobile_ios.utoc",
+    "size": 42323,
+    "sha256": "4c789b92ed6e6d326fa432606adeb3a17a8f62d7abc38ce5e802d254f505e072",
+    "source": "efootxi-ios supplemental (R9/Zidane legends-v10, Android-only UI art)"
+  },
+  {
+    "name": "pc9293_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios card-art aliases (base player thumbnail for variation cards without own art)"
+  },
+  {
+    "name": "pc9293_mobile_ios.utoc",
+    "size": 26812,
+    "sha256": "d22834aaa0733089eb58e3c6a7dd7a8d501b39834e4072af3770680ddadff48c",
+    "source": "efootxi-ios card-art aliases (base player thumbnail for variation cards without own art)"
+  },
+  {
+    "name": "pc9293_mobile_ios.ucas",
+    "size": 1007597,
+    "sha256": "889cffaf3d98fc2b274b09f740259c887126e149820c475020a7a18a87af494b",
+    "source": "efootxi-ios card-art aliases (base player thumbnail for variation cards without own art)"
+  },
+  {
+    "name": "pc9294_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios R9/Zidane Big Time card art (Gemini, BGRA8)"
+  },
+  {
+    "name": "pc9294_mobile_ios.ucas",
+    "size": 841792,
+    "sha256": "9a649db82cbee95cce6236e027981f7b08c5a822949ab8326fb0e840c445aa02",
+    "source": "efootxi-ios R9/Zidane Big Time card art (Gemini, BGRA8)"
+  },
+  {
+    "name": "pc9294_mobile_ios.utoc",
+    "size": 2093,
+    "sha256": "c116d78bda2acb8f0fcc04d1cb5aa060934e8a2fd1f192d48b952d022fd783c6",
+    "source": "efootxi-ios R9/Zidane Big Time card art (Gemini, BGRA8)"
+  },
+  {
+    "name": "pc9295_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios R9 Epic + Henry Epic card art and Henry face (BGRA8)"
+  },
+  {
+    "name": "pc9295_mobile_ios.ucas",
+    "size": 3604245,
+    "sha256": "50df3ade20a4a99a2a1920c11c68e71405158ef32f8c032cf593cc19a135880b",
+    "source": "efootxi-ios R9 Epic + Henry Epic card art and Henry face (BGRA8)"
+  },
+  {
+    "name": "pc9295_mobile_ios.utoc",
+    "size": 4021,
+    "sha256": "a81c137030482ea0d66a92e67d5508d822e02267533393c8f9aa86504aae7fd4",
+    "source": "efootxi-ios R9 Epic + Henry Epic card art and Henry face (BGRA8)"
+  },
+  {
+    "name": "pc9296_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios Android 11.0.1 assetpacks: 42 faces, portraits, emblems, kit thumbnails, 0601_493 (BGRA8)"
+  },
+  {
+    "name": "pc9296_mobile_ios.ucas",
+    "size": 10527807,
+    "sha256": "74e95afb62965a0730a043e2d039e538fc8f399ad97261629f1b5aa2818240ff",
+    "source": "efootxi-ios Android 11.0.1 assetpacks: 42 faces, portraits, emblems, kit thumbnails, 0601_493 (BGRA8)"
+  },
+  {
+    "name": "pc9296_mobile_ios.utoc",
+    "size": 67147,
+    "sha256": "82d3205265ef49be84abca029580b6e0d750597cc7e3f85559d7bd395e503033",
+    "source": "efootxi-ios Android 11.0.1 assetpacks: 42 faces, portraits, emblems, kit thumbnails, 0601_493 (BGRA8)"
+  },
+  {
+    "name": "pc9297_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios 73efootball V16 legends-v10: 54 new packages only (4 faces, 18 portraits; BGRA8, faces 1024)"
+  },
+  {
+    "name": "pc9297_mobile_ios.ucas",
+    "size": 18314982,
+    "sha256": "edda96d618c9494efbcffc33e32ea940d75798b5a0ebb8cb2358a7bce19148d6",
+    "source": "efootxi-ios 73efootball V16 legends-v10: 54 new packages only (4 faces, 18 portraits; BGRA8, faces 1024)"
+  },
+  {
+    "name": "pc9297_mobile_ios.utoc",
+    "size": 33854,
+    "sha256": "afabdf339b8a77136916b3dc63483fbda8c4a6ebd8134fec519768699cbf987a",
+    "source": "efootxi-ios 73efootball V16 legends-v10: 54 new packages only (4 faces, 18 portraits; BGRA8, faces 1024)"
+  },
+  {
+    "name": "pc9264_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9264"
+  },
+  {
+    "name": "pc9264_mobile_ios.ucas",
+    "size": 106856,
+    "sha256": "dfdba8bf4dfc699d00a69038904ceeae8bc708c5b1c06c0fa453cac226d5be0e",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9264"
+  },
+  {
+    "name": "pc9264_mobile_ios.utoc",
+    "size": 758,
+    "sha256": "23f03cdce2e81871b2dc5474c13627ef406474d6591a4b99d67ae1703f9e2156",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9264"
+  },
+  {
+    "name": "pc9265_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9265"
+  },
+  {
+    "name": "pc9265_mobile_ios.ucas",
+    "size": 266641,
+    "sha256": "9de06eddcf0d7d842cf7f4bc0e61d8964696671ce3ec372012957f8e47d6553d",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9265"
+  },
+  {
+    "name": "pc9265_mobile_ios.utoc",
+    "size": 1814,
+    "sha256": "28c660ea7f09776d4e1be9a399cc53b96d15e7df06db72112f7a4972ddb98d01",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9265"
+  },
+  {
+    "name": "pc9266_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9266"
+  },
+  {
+    "name": "pc9266_mobile_ios.ucas",
+    "size": 1186951,
+    "sha256": "a623f531cea3fc094b2ca415d49becdace51969fa649cbf5df8861150f9d7996",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9266"
+  },
+  {
+    "name": "pc9266_mobile_ios.utoc",
+    "size": 2875,
+    "sha256": "093a63a1189557230560c25b881394fdae3d440c655c5d35cb100b46e1d7b538",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9266"
+  },
+  {
+    "name": "pc9267_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9267"
+  },
+  {
+    "name": "pc9267_mobile_ios.ucas",
+    "size": 1056061,
+    "sha256": "a91ef1dc4dccfb027aa615fbe073e06f0032711d8b75c82ae49b692d83b8e6ef",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9267"
+  },
+  {
+    "name": "pc9267_mobile_ios.utoc",
+    "size": 2747,
+    "sha256": "74b50ccdc622478c6e9d012b00a2ca7c9bf83c93f198833aac5315caf45724b3",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9267"
+  },
+  {
+    "name": "pc9268_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9268"
+  },
+  {
+    "name": "pc9268_mobile_ios.ucas",
+    "size": 580224,
+    "sha256": "56105c3925f2b3d1b6917e34b7b959ddfb5592821dd7cece4acf2ab6a4c3b7f5",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9268"
+  },
+  {
+    "name": "pc9268_mobile_ios.utoc",
+    "size": 1604,
+    "sha256": "584a47ddb5a8a81e9ff582675c3802dd01b1483f9ef0d9877fc036a0748dc0a7",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9268"
+  },
+  {
+    "name": "pc9271_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9271"
+  },
+  {
+    "name": "pc9271_mobile_ios.ucas",
+    "size": 806795,
+    "sha256": "adb5bb06929b4244f11672eefb9b5194271e049fccd9a78e97921066e61685d1",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9271"
+  },
+  {
+    "name": "pc9271_mobile_ios.utoc",
+    "size": 1439,
+    "sha256": "277914e1fa5a4b98dd6a2fe8f6e38a55e27d6bd9f2b5879d03c54f966878925d",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9271"
+  },
+  {
+    "name": "pc9272_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9272"
+  },
+  {
+    "name": "pc9272_mobile_ios.ucas",
+    "size": 488813,
+    "sha256": "7927b744e81d7e9d65d47396e0d8ea06e77f14140bab17dd1d9eafea9f0616ee",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9272"
+  },
+  {
+    "name": "pc9272_mobile_ios.utoc",
+    "size": 1604,
+    "sha256": "19ecf5211be1b15ddb9fa349251c4a1be7f9bc07d11062c44a15032eb367fadc",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9272"
+  },
+  {
+    "name": "pc9273_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9273"
+  },
+  {
+    "name": "pc9273_mobile_ios.ucas",
+    "size": 682760,
+    "sha256": "1d883f1844a6771facc7a4f7287ebac536e06c3313a2108a7236933241b36f20",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9273"
+  },
+  {
+    "name": "pc9273_mobile_ios.utoc",
+    "size": 1439,
+    "sha256": "a4b143a35b6be3b294a2470df3b370ba237525d6c268c38ba8a00e5d2390dad9",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9273"
+  },
+  {
+    "name": "pc9274_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9274"
+  },
+  {
+    "name": "pc9274_mobile_ios.ucas",
+    "size": 1733720,
+    "sha256": "ee968ac57b49fcc9743a739b5579c1cb649e47ed1addec7d58ecd6a5febcfff5",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9274"
+  },
+  {
+    "name": "pc9274_mobile_ios.utoc",
+    "size": 2576,
+    "sha256": "349363c9a1126aec9e5729d0dee4cd91ed5f075cd8d9d257ab76f25398a4cbae",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9274"
+  },
+  {
+    "name": "pc9275_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9275"
+  },
+  {
+    "name": "pc9275_mobile_ios.ucas",
+    "size": 805229,
+    "sha256": "8a66ecb8d43b959fb3ad4f55558efb223a1499c6208fe1d0aa10acd46204aa20",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9275"
+  },
+  {
+    "name": "pc9275_mobile_ios.utoc",
+    "size": 1439,
+    "sha256": "08294d77d7ce6b13bf1cde47e42eb296b4df5698b867e1f266f06ec6f1cf7f4d",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9275"
+  },
+  {
+    "name": "pc9276_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9276"
+  },
+  {
+    "name": "pc9276_mobile_ios.ucas",
+    "size": 744557,
+    "sha256": "ceb9bd3bca167478fb456410f496821754b2159c03620c67e6a369c155db79ac",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9276"
+  },
+  {
+    "name": "pc9276_mobile_ios.utoc",
+    "size": 1792,
+    "sha256": "259d9817d7eaa34576e544a78eb651dd39dbf3c4a65cff29cb08e544b7560f17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9276"
+  },
+  {
+    "name": "pc9277_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9277"
+  },
+  {
+    "name": "pc9277_mobile_ios.ucas",
+    "size": 801738,
+    "sha256": "97adb5b53ebe99780da187d7e3b857acf7247a8652d770ec5c734fedef6b093d",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9277"
+  },
+  {
+    "name": "pc9277_mobile_ios.utoc",
+    "size": 1439,
+    "sha256": "a1ed74a54a110848146919a8c15f34971416f3a1eb5752c886eb6902fc20b571",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9277"
+  },
+  {
+    "name": "pc9278_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9278"
+  },
+  {
+    "name": "pc9278_mobile_ios.ucas",
+    "size": 532161,
+    "sha256": "4948d1c8173c587322c5f04ab0099633460bf1a576d6ff40628e01fdb6659878",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9278"
+  },
+  {
+    "name": "pc9278_mobile_ios.utoc",
+    "size": 1616,
+    "sha256": "196ea03f6aed7b1d446b571b291f7648fa3222486726118efccce9f554cce786",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9278"
+  },
+  {
+    "name": "pc9279_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9279"
+  },
+  {
+    "name": "pc9279_mobile_ios.ucas",
+    "size": 683014,
+    "sha256": "3ce66d141c8afa7f76729e498f74d8e271b4a2d1df0dd347e53661d8a5d39668",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9279"
+  },
+  {
+    "name": "pc9279_mobile_ios.utoc",
+    "size": 1439,
+    "sha256": "bf679d56cef3d80448a0a7d78be534e18e83a12906cc43b62267c8380603f21d",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9279"
+  },
+  {
+    "name": "pc9280_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9280"
+  },
+  {
+    "name": "pc9280_mobile_ios.ucas",
+    "size": 311041,
+    "sha256": "fe0bd925e9c30a1b00bad8cdd1d8d3a3a9574b97956704e6f276e9cd2284896e",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9280"
+  },
+  {
+    "name": "pc9280_mobile_ios.utoc",
+    "size": 1938,
+    "sha256": "d372c5cc2598581e578086e565fcaa2f8a6ca1ae0506cd04194cd520db5b81c7",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9280"
+  },
+  {
+    "name": "pc9281_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9281"
+  },
+  {
+    "name": "pc9281_mobile_ios.ucas",
+    "size": 3703138,
+    "sha256": "5ec0753e56cf133532ffa3b4e74b74baa79539f8e359dd1cda81bba40d896e7e",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9281"
+  },
+  {
+    "name": "pc9281_mobile_ios.utoc",
+    "size": 5341,
+    "sha256": "228ecc351f5333980f448d19e791bcd4f68331eedd939a2fda47f442bc55e949",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9281"
+  },
+  {
+    "name": "pc9282_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9282"
+  },
+  {
+    "name": "pc9282_mobile_ios.ucas",
+    "size": 206306,
+    "sha256": "ce20e972d72000d7c89ada7f5f611443d8a5ceb286c5768f2c626a2507bbe61b",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9282"
+  },
+  {
+    "name": "pc9282_mobile_ios.utoc",
+    "size": 1563,
+    "sha256": "c4a4dfcc7d454a605a3a2abf0e7ff1c3ed5b32749a55b76a24a07b4150e11347",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9282"
+  },
+  {
+    "name": "pc9283_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9283"
+  },
+  {
+    "name": "pc9283_mobile_ios.ucas",
+    "size": 7073,
+    "sha256": "48cec3ccaa12f8efec04107164471fae55220363c877b4597f5a7984657dbce7",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9283"
+  },
+  {
+    "name": "pc9283_mobile_ios.utoc",
+    "size": 1303,
+    "sha256": "7b945ac419666249a293e47b6e50639aa090dfdd67ac90fab2a6b88e572886d9",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9283"
+  },
+  {
+    "name": "pc9284_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9284"
+  },
+  {
+    "name": "pc9284_mobile_ios.ucas",
+    "size": 790490,
+    "sha256": "cc0ff1348b121bb2a255bd66cd0168d8ea6fd63279271c2daf8960815eafe1c6",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9284"
+  },
+  {
+    "name": "pc9284_mobile_ios.utoc",
+    "size": 1578,
+    "sha256": "98b677fd1247051746e6a521b714e7fb070892020a2d20991d9f394c05b4ef33",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9284"
+  },
+  {
+    "name": "pc9285_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9285"
+  },
+  {
+    "name": "pc9285_mobile_ios.ucas",
+    "size": 1367830,
+    "sha256": "7d81abd07cfb6201e54ee3049ce04cddbe52b3f1d947d4fc6f2c5971ba0d610a",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9285"
+  },
+  {
+    "name": "pc9285_mobile_ios.utoc",
+    "size": 2600,
+    "sha256": "6fd43c5d67c3b8baa1c30b33656baf1776c1849010a902654957ed94e3f93096",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9285"
+  },
+  {
+    "name": "pc9286_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9286"
+  },
+  {
+    "name": "pc9286_mobile_ios.ucas",
+    "size": 5104988,
+    "sha256": "0e5381f1d9c082a71512110e9a4edc7283dc8d16954a82a3a32a2355bff2d224",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9286"
+  },
+  {
+    "name": "pc9286_mobile_ios.utoc",
+    "size": 19713,
+    "sha256": "0ecbda24775f74611b70d5f263d04ea9963339aa50e7309bf6dcbae611958e6c",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9286"
+  },
+  {
+    "name": "pc9287_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9287"
+  },
+  {
+    "name": "pc9287_mobile_ios.ucas",
+    "size": 1346101,
+    "sha256": "f5668f38bd35180c749b3d120f9bc545a3b5c0eb1452101b4d6075cf570816db",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9287"
+  },
+  {
+    "name": "pc9287_mobile_ios.utoc",
+    "size": 4231,
+    "sha256": "913711b79db119b84f19a65091b765f6253bfa5871e915b1839cd711f6360bd5",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9287"
+  },
+  {
+    "name": "pc9288_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9288"
+  },
+  {
+    "name": "pc9288_mobile_ios.ucas",
+    "size": 254410,
+    "sha256": "ba21d0da486604f5951b67ecb0911686b65c6d8561a25e861800b501e22ef07c",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9288"
+  },
+  {
+    "name": "pc9288_mobile_ios.utoc",
+    "size": 1129,
+    "sha256": "99bf8a6e21502459bb9c2b761de8909d0bc6a322acc0aaf44ea43d4259cc07b9",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9288"
+  },
+  {
+    "name": "pc9289_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9289"
+  },
+  {
+    "name": "pc9289_mobile_ios.ucas",
+    "size": 1803,
+    "sha256": "72d92cfb5507386aab857ae061f9a3cadc8c6069dfa5e2c17649bc8cb2cfe66f",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9289"
+  },
+  {
+    "name": "pc9289_mobile_ios.utoc",
+    "size": 751,
+    "sha256": "fdfc375bb491cce2286802cfcb365fbc88cf70294624896e768378b7b9a61e9e",
+    "source": "efootxi-ios v1.4.0 card/face pack pc9289"
+  },
+  {
+    "name": "pc9298_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios 73efootball V17 legends-v10: 6 Big Time cards (KDB, Van Dijk, Modric, Di Maria, Maradona, Materazzi) card art + BT backgrounds (BGRA8)"
+  },
+  {
+    "name": "pc9298_mobile_ios.ucas",
+    "size": 2984292,
+    "sha256": "2963d1288c0e32a098f9847978b0b503d7d1b60741d2ba07e8e2553720f623ca",
+    "source": "efootxi-ios 73efootball V17 legends-v10: 6 Big Time cards (KDB, Van Dijk, Modric, Di Maria, Maradona, Materazzi) card art + BT backgrounds (BGRA8)"
+  },
+  {
+    "name": "pc9298_mobile_ios.utoc",
+    "size": 5391,
+    "sha256": "258a6ce9717bac01814df09d36374ed535551beb28a4fb95c0e974f1da58628d",
+    "source": "efootxi-ios 73efootball V17 legends-v10: 6 Big Time cards (KDB, Van Dijk, Modric, Di Maria, Maradona, Materazzi) card art + BT backgrounds (BGRA8)"
+  },
+  {
+    "name": "pc9299_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios V17 cards without iOS art: Codex card art + backgrounds (BGRA8)"
+  },
+  {
+    "name": "pc9299_mobile_ios.ucas",
+    "size": 4319187,
+    "sha256": "b6a6b1c72be6ede017e27aa1b7b07d9945936f38a596005c52caa6c73b7275cc",
+    "source": "efootxi-ios V17 cards without iOS art: Codex card art + backgrounds (BGRA8)"
+  },
+  {
+    "name": "pc9299_mobile_ios.utoc",
+    "size": 7847,
+    "sha256": "a9baed65756b3e34a7082bc2c6261dce394958f1807a6123b83880ddc2e186fe",
+    "source": "efootxi-ios V17 cards without iOS art: Codex card art + backgrounds (BGRA8)"
+  },
+  {
+    "name": "pc9300_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios: backgrounds for cards still black (0400/0500/0600/0100/0301 variants) + optional card art (BGRA8)"
+  },
+  {
+    "name": "pc9300_mobile_ios.ucas",
+    "size": 5266555,
+    "sha256": "680ef3e0980b24f8ce55203eb1cd6949ea54f193cd273a6e17f412c71ef0200b",
+    "source": "efootxi-ios: backgrounds for cards still black (0400/0500/0600/0100/0301 variants) + optional card art (BGRA8)"
+  },
+  {
+    "name": "pc9300_mobile_ios.utoc",
+    "size": 13068,
+    "sha256": "eb4bd35de5528bf3bff9335804ee0037d8624c2456666d5739e0f45c0fce95cf",
+    "source": "efootxi-ios: backgrounds for cards still black (0400/0500/0600/0100/0301 variants) + optional card art (BGRA8)"
+  },
+  {
+    "name": "pc9301_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "efootxi-ios: stadium LED boards without crypto/betting ads (bitpanda -> eFootball), BGRA8"
+  },
+  {
+    "name": "pc9301_mobile_ios.ucas",
+    "size": 855082,
+    "sha256": "5362bb5c4d7d8e355a69a3f34f3389ad042dada8aadbbda1832d74355f099a50",
+    "source": "efootxi-ios: stadium LED boards without crypto/betting ads (bitpanda -> eFootball), BGRA8"
+  },
+  {
+    "name": "pc9301_mobile_ios.utoc",
+    "size": 1768,
+    "sha256": "18489bffa3d187f18a218331c0fbb306c39bb14bf7292710cb55b6950834417d",
+    "source": "efootxi-ios: stadium LED boards without crypto/betting ads (bitpanda -> eFootball), BGRA8"
+  },
+  {
+    "name": "pc9302_mobile_ios.pak",
+    "size": 365,
+    "sha256": "48b11fa419ae6a69c244afd993688438487ae379db70c0f6ee993421396bfa17",
+    "source": "V18: 9 cards, 6 new faces, exact variation meshes, BGRA8 portraits/backgrounds"
+  },
+  {
+    "name": "pc9302_mobile_ios.ucas",
+    "size": 18693313,
+    "sha256": "759bc5c815d59ee72f07e05ce2b7baa5c601b70059a7e3e03b8755e8728d1a15",
+    "source": "V18: 9 cards, 6 new faces, exact variation meshes, BGRA8 portraits/backgrounds"
+  },
+  {
+    "name": "pc9302_mobile_ios.utoc",
+    "size": 39042,
+    "sha256": "116f593ecf8e76b3869a444f92105b1928030c9239afa80c6a52dac9e32c86a9",
+    "source": "V18: 9 cards, 6 new faces, exact variation meshes, BGRA8 portraits/backgrounds"
+  }
+]

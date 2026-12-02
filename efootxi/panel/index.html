@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>Efootxi</title>
+  <style>
+    :root {
+      --bg: #0a0e15; --side: #0e131c; --card: #141b26; --card2: #1a2331; --line: #232d3c;
+      --txt: #e9eef5; --mut: #8592a6; --acc: #a6e22e; --acc2: #c8f56a; --ink: #0b1205; --bad: #ff6b6b; --r: 12px
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--txt);
+      font: 14px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+    body { display: flex; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left) }
+    /* sidebar */
+    aside { width: 150px; flex: none; background: var(--side); border-right: 1px solid var(--line); display: flex; flex-direction: column; padding: 10px 8px }
+    .brand { display: flex; align-items: center; gap: 8px; padding: 2px 8px 10px; font-weight: 800; letter-spacing: .3px; font-size: 15px }
+    .brand i { width: 30px; height: 24px; border-radius: 7px; background: var(--acc); color: var(--ink); display: grid; place-items: center; font-style: normal; font-size: 10px; font-weight: 900 }
+    nav { display: flex; flex-direction: column; gap: 2px; flex: 1; overflow-y: auto }
+    nav button { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: none; color: var(--mut);
+      border: 0; border-radius: 9px; padding: 7px 9px; font: 500 13.5px/1.2 inherit; font-family: inherit; white-space: nowrap }
+    nav button svg { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+    nav button.on { background: var(--card2); color: var(--txt) }
+    nav button.on svg { stroke: var(--acc) }
+    #close { margin-left: auto; background: var(--card2); color: var(--txt); border: 1px solid var(--line); border-radius: 10px; padding: 6px 14px; font: inherit; font-family: inherit; align-self: center }
+    /* content */
+    .wrap { flex: 1; min-width: 0; display: flex; flex-direction: column }
+    .top { padding: 12px 20px 4px; display: flex; align-items: baseline; gap: 10px }
+    .top h1 { margin: 0; font-size: 20px; font-weight: 700 }
+    .top span { color: var(--mut); font-size: 13px }
+    main { flex: 1; overflow: auto; padding: 8px 20px 60px }
+    @media (max-width: 620px) {
+      body { flex-direction: column } aside { width: auto; flex-direction: row; align-items: center; padding: 6px 8px; border-right: 0; border-bottom: 1px solid var(--line) }
+      .brand { padding: 0 8px 0 2px } .brand b { display: none } nav { flex-direction: row; overflow-x: auto } nav button { width: auto; white-space: nowrap }
+      .top { padding: 12px 14px 2px } main { padding: 8px 14px 60px }
+    }
+    /* controls */
+    .btn { background: var(--card2); color: var(--txt); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px;
+      font: 500 14px/1.2 inherit; font-family: inherit; white-space: nowrap; min-height: 36px }
+    .btn:active { transform: scale(.98) }
+    .btn:disabled { opacity: .45 }
+    .btn.pri, .btn.primary { background: var(--acc); color: var(--ink); border-color: var(--acc); font-weight: 700 }
+    .btn.sm { padding: 5px 11px; font-size: 13px; min-height: 30px }
+    .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px }
+    .row label { color: var(--mut); font-size: 13px }
+    input, select, textarea { background: #0c111a; color: var(--txt); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font: inherit; min-height: 36px }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--acc) }
+    input[type=search] { flex: 1; min-width: 180px; padding-left: 12px }
+    input[type=checkbox] { min-height: 0; width: 17px; height: 17px; accent-color: var(--acc) }
+    /* lists */
+    .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px }
+    .item { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; display: flex; align-items: center; gap: 10px }
+    .item .n { flex: 1; min-width: 0 }
+    .item .n div:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600 }
+    .mut { color: var(--mut); font-size: 12.5px }
+    .ovr { font-weight: 800; color: var(--ink); background: var(--acc); min-width: 40px; height: 32px; border-radius: 9px; display: grid; place-items: center; font-size: 15px }
+    /* sections */
+    h3 { margin: 22px 0 10px; font-size: 12px; font-weight: 700; color: var(--mut); text-transform: uppercase; letter-spacing: .8px }
+    main > h3:first-child, main > div > h3:first-child { margin-top: 6px }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; margin-bottom: 12px }
+    .card > h3:first-child { margin-top: 0 }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 22px }
+    .stat { display: flex; align-items: center; gap: 8px }
+    .stat label { flex: 1; font-size: 13px; color: var(--txt) }
+    .stat input { width: 64px; text-align: center; padding: 6px }
+    .skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 12px }
+    .skills label { font-size: 13px; display: flex; gap: 8px; align-items: center }
+    .skills .own { color: var(--mut) }
+    table th { font-weight: 600 }
+    table tr + tr td { border-top: 1px solid var(--line) }
+    .savebar { position: sticky; bottom: -60px; margin: 16px -20px -60px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom));
+      background: linear-gradient(transparent, var(--bg) 30%); display: flex; gap: 10px; align-items: center }
+    #toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: #1d2633; border: 1px solid var(--line);
+      padding: 10px 16px; border-radius: 12px; max-width: 86%; display: none; box-shadow: 0 8px 30px #0008; z-index: 9 }
+    #toast.err { border-color: var(--bad); color: #ffd0d0 }
+    .back { margin-bottom: 12px }
+    pre, textarea { font-size: 12px }
+    /* x20: nhận biết cầu thủ */
+    .seg button { background: var(--card); color: var(--mut); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; font: 500 13px/1.2 inherit; font-family: inherit }
+    .seg button.on { background: var(--acc); color: var(--ink); border-color: var(--acc); font-weight: 700 }
+    .seg .only { display: flex; gap: 6px; align-items: center; margin-left: 4px }
+    button.item { width: 100%; text-align: left; color: var(--txt); font: inherit; font-family: inherit }
+    button.item:active { background: var(--card2) }
+    .item .t { white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+    .t i { font-style: normal; opacity: .5; margin: 0 5px }
+    .t .tag { color: var(--acc2); font-weight: 600 }
+    .t .main { color: var(--acc) } .t .sub { color: #7cc7ff }
+    .chev { width: 18px; height: 18px; flex: none; stroke: var(--mut); fill: none; stroke-width: 2 }
+    .pb { width: 46px; height: 46px; flex: none; border-radius: 11px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; color: #fff; background: #3a4558 }
+    .pb b { font-size: 17px; font-weight: 800 } .pb span { font-size: 10.5px; font-weight: 700; opacity: .9; letter-spacing: .3px }
+    .pb.gk { background: #c9831a } .pb.df { background: #2f6fd1 } .pb.mf { background: #2e9a4f } .pb.fw { background: #d0423f }
+    .pb.big { width: 54px; height: 54px; border-radius: 13px } .pb.big b { font-size: 21px } .pb.big span { font-size: 12px }
+    .hero { position: sticky; top: -8px; z-index: 3; margin: -8px -20px 12px; padding: 8px 20px; display: flex; align-items: center; gap: 12px;
+      background: rgba(10, 14, 21, .94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line) }
+    .hero .n { flex: 1; min-width: 0 } .hero .nm { font-size: 17px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+    @media (max-width: 620px) { .hero { margin: -8px -14px 12px; padding: 10px 14px } }
+  </style>
+</head>
+
+<body>
+  <aside><div class="brand"><i>EFX</i><b>Efootxi</b></div><nav id="tabs"></nav></aside>
+  <div class="wrap"><div class="top"><h1 id="ttl"></h1><span id="sub-ttl"></span><button id="close">Đóng ✕</button></div><main id="main"></main></div>
+  <div id="toast"></div>
+  <script>
+    const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    async function call(cmd, req = {}) {
+      if (!(window.webkit && webkit.messageHandlers && webkit.messageHandlers.efx)) throw new Error('Chỉ mở được trong game');
+      const raw = await webkit.messageHandlers.efx.postMessage({ cmd, req: JSON.stringify(req) });
+      const r = typeof raw === 'string' ? JSON.parse(raw) : raw; if (!r.ok) throw new Error(r.error || 'Lỗi'); return r.data;
+    }
+    function toast(t, err) { const e = $('#toast'); e.textContent = t; e.className = err ? 'err' : ''; e.style.display = 'block'; clearTimeout(e._t); e._t = setTimeout(() => e.style.display = 'none', 3500) }
+    async function safe(f) { try { return await f() } catch (e) { toast(e.message, 1) } }
+    const ICON = {
+      players: '<path d="M16 19v-1a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v1"/><circle cx="10" cy="7" r="3.5"/><path d="M20 19v-1a4 4 0 0 0-3-3.9M15.5 3.6a3.5 3.5 0 0 1 0 6.8"/>',
+      search: '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>',
+      ebase: '<path d="M4 7l8-4 8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/>',
+      ml: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"/>',
+      mln: '<circle cx="12" cy="12" r="8.5"/><path d="m12 7.5 3 2.2-1.1 3.6h-3.8L9 9.7z"/>',
+      coaches: '<rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M12 17v4M8 9h8M8 12h5"/>',
+      kits: '<path d="M8 3 4 5.5 2.5 10l3 1.2V21h13V11.2l3-1.2L20 5.5 16 3a4 4 0 0 1-8 0z"/>',
+      lan: '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.2" r="1"/>',
+      settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/>'
+    };
+    const TABS = [['players', 'Cầu thủ'], ['search', 'Nhận thẻ'], ['ebase', 'eFootbase'], ['ml', 'My League'], ['mln', 'Master League'], ['coaches', 'HLV'], ['kits', 'Áo đấu'], ['lan', 'Wi-Fi'], ['settings', 'Cài đặt']];
+    const SUBT = { players: 'Sửa chỉ số, skill, booster, style', search: 'Nhận bản sao thẻ miễn phí vào CLB', ebase: 'Nạp mod từ eFootbase Editor', ml: 'Chế độ My League mở rộng', mln: 'Master League trong game', coaches: 'Thêm HLV vào CLB', kits: 'Chọn áo đấu cho đội', lan: 'Phòng 2 máy cùng Wi-Fi (thử nghiệm)', settings: 'Phong độ, FPS, thông tin bản cài' };
+    let tab = 'players';
+    function tabs() {
+      $('#tabs').innerHTML = TABS.map(([k, l]) => `<button class="${k == tab ? 'on' : ''}" data-t="${k}"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${l}</button>`).join('');
+      const cur = TABS.find(x => x[0] == tab); $('#ttl').textContent = cur ? cur[1] : ''; $('#sub-ttl').textContent = SUBT[tab] || '';
+    }
+    $('#tabs').onclick = e => { const b = e.target.closest('button[data-t]'); if (b) { tab = b.dataset.t; tabs(); show() } };
+    $('#close').onclick = () => call('close').catch(() => { });
+    function show() { ({ ebase: pEbase, players: pPlayers, search: pSearch, ml: pML, mln: pNativeML, coaches: pCoaches, kits: pKits, lan: pLAN, settings: pSettings })[tab]() }
+
+    // ---------------- my players + editor
+    let pq = '', psort = 'squad', ponly = false;
+    const POSG = { GK: 'gk', CB: 'df', LB: 'df', RB: 'df', DMF: 'mf', CMF: 'mf', LMF: 'mf', RMF: 'mf', AMF: 'mf', LWF: 'fw', RWF: 'fw', SS: 'fw', CF: 'fw' };
+    const ROLE = { main: 'Đá chính', sub: 'Dự bị' };
+    const dmy = t => { if (!t) return ''; const d = new Date(t * 1000); return ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) };
+    const badge = (p, big) => `<div class="pb ${POSG[p.position] || ''}${big ? ' big' : ''}"><b>${p.overall ?? ''}</b><span>${esc(p.position)}</span></div>`;
+    const tags = p => [p.kind ? `<span class="tag">${esc(p.kind)}</span>` : '', p.team ? `<span>${esc(p.team)}</span>` : '', p.nation ? `<span>${esc(p.nation)}</span>` : ''].filter(Boolean).join('<i>·</i>');
+    const facts = p => [p.role ? `<span class="${p.role}">${ROLE[p.role]}${p.number ? ' · số ' + p.number : ''}</span>` : '', `Lv ${p.level}/${p.level_limit}`, p.acquired ? 'nhận ' + dmy(p.acquired) : ''].filter(Boolean).join('<i>·</i>');
+    const pItem = p => `<button class="item pl" data-id="${p.id}" data-s="${p.serial}">${badge(p)}<div class="n"><div>${esc(p.name)}</div><div class="mut t">${tags(p)}</div><div class="mut t">${facts(p)}</div></div><svg class="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>`;
+    async function pPlayers() {
+      const SORTS = [['squad', 'Đội hình'], ['new', 'Mới nhận'], ['ovr', 'Chỉ số cao'], ['name', 'Tên A–Z']];
+      $('#main').innerHTML = `<div class="row"><input type="search" id="q" placeholder="Tìm tên cầu thủ trong CLB…" value="${esc(pq)}"><button class="btn" id="go">Tìm</button></div>
+  <div class="row seg" id="srt">${SORTS.map(([k, l]) => `<button class="${k == psort ? 'on' : ''}" data-k="${k}">${l}</button>`).join('')}<label class="only"><input type="checkbox" id="only" ${ponly ? 'checked' : ''}> Chỉ cầu thủ trong đội hình</label></div>
+  <div id="rec"></div><div id="l"></div><div class="row"><button class="btn" id="more" style="display:none">Xem thêm</button><span class="mut" id="cnt"></span></div>`;
+      let off = 0, rows = []; const load = async (reset) => {
+        if (reset) { off = 0; rows = [] }
+        const d = await safe(() => call('my_players', { query: pq, offset: off, sort: psort, only: ponly ? 'squad' : '' })); if (!d) return;
+        if (reset) $('#rec').innerHTML = d.recent && d.recent.length ? `<h3>Vừa sửa bằng EFX</h3><div class="list">${d.recent.map(pItem).join('')}</div>` : '';
+        rows = rows.concat(d.players);
+        let html = '', group = null;
+        rows.forEach(p => {
+          const g = psort == 'squad' && !pq ? (p.role || 'x') : 'all';
+          if (g !== group) { html += (group === null ? '' : '</div>') + (g == 'all' ? '' : `<h3>${ROLE[g] || 'Cầu thủ khác'}</h3>`) + '<div class="list">'; group = g }
+          html += pItem(p);
+        });
+        $('#l').innerHTML = rows.length ? html + '</div>' : '<div class="mut">Không có cầu thủ nào.</div>';
+        off = d.next_offset; $('#more').style.display = d.more ? '' : 'none'; $('#cnt').textContent = d.total != null ? `${rows.length}/${d.total} cầu thủ` : ''
+      };
+      $('#go').onclick = () => { pq = $('#q').value; load(1) }; $('#q').onkeydown = e => { if (e.key === 'Enter') { pq = $('#q').value; load(1) } };
+      $('#srt').onclick = e => { const b = e.target.closest('button[data-k]'); if (!b) return; psort = b.dataset.k; $('#srt').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); load(1) };
+      $('#only').onchange = () => { ponly = $('#only').checked; load(1) };
+      $('#more').onclick = () => load(0);
+      $('#main').onclick = e => { const b = e.target.closest('button.pl[data-id]'); if (b) editor(+b.dataset.id, +b.dataset.s) };
+      load(1);
+    }
+    function stylePairError(styles, rules) {
+      // 28 Oct: [main, secondary] rules from official cards (see efootxi_panel_ios.STYLE_RULES)
+      let [main, second] = styles;
+      const R = rules && rules.main ? rules : { main: [], second: [], solo: [7, 8] };
+      if (main === 0 && R.main.includes(second)) { main = second; second = 0 }
+      if (main && !R.main.includes(main)) return 'Style chính này không có trong game. Hãy chọn lại.';
+      if (second && !R.second.includes(second)) return 'Style phụ này không có trong game. Hãy chọn lại.';
+      if (main && main === second) return 'Style chính và phụ phải khác nhau.';
+      if (R.solo.includes(main) && second) return 'Box-to-Box và Anchor Man đứng một mình: để ô style phụ là "-".';
+      return '';
+    }
+
+    async function editor(id, serial) {
+      const d = await safe(() => call('player', { id, serial })); if (!d) return;
+      const p = d.player, st = d.stats.filter(s => d.gk ? true : ![16, 29, 30, 31, 32].includes(s.index));
+      const toOpts = (listOrObj, sel) => {
+        if (Array.isArray(listOrObj)) {
+          const current = listOrObj.some(s => +s.id === sel) ? '' : `<option value="${esc(sel)}" selected>Style hiện tại (ID ${esc(sel)})</option>`;
+          return current + listOrObj.map(s => `<option value="${s.id}" ${+s.id === sel ? 'selected' : ''}>${esc(s.name)}</option>`).join('');
+        }
+        return Object.entries(listOrObj || {}).map(([k, v]) => `<option value="${k}" ${+k === sel ? 'selected' : ''}>${esc(v)}</option>`).join('');
+      };
+      const DEF_DESC = {
+        0: 'Không kích hoạt lối chơi phòng ngự bổ sung.',
+        24: 'Tiền đạo chủ động dâng cao, liên tục chạy áp sát và gây áp lực lên hậu vệ đối phương ngay khi họ vừa có bóng.',
+        25: 'Ưu tiên rình rập, cắt các đường chuyền ngắn giữa các hậu vệ đội bạn để cướp bóng và tổ chức phản công chớp nhoáng.',
+        26: 'Giữ vị trí cao nhất trên hàng công, làm điểm tựa nhận bóng giải tỏa áp lực và chờ đồng đội dâng lên phản công.',
+        23: 'Style này dành cho cầu thủ hàng công hoặc tiền vệ dâng cao. Khi mất bóng, cầu thủ ngay lập tức chạy giật lùi về phía sau để đuổi theo quả bóng hoặc áp sát đối phương từ sau lưng.',
+        8: 'Tiền vệ phòng ngự lùi sâu, chốt chặn ngay trước vòng cấm để bảo vệ bộ đôi trung vệ và không bao giờ dâng quá cao.',
+        7: 'Tiền vệ cơ động, hoạt động bền bỉ không mệt mỏi từ vòng cấm đội nhà đến vòng cấm đối phương trong cả phòng ngự lẫn tấn công.',
+        28: 'Đọc tình huống và phán đoán hướng chuyền của đối thủ cực nhanh để thực hiện các pha can thiệp, cắt bóng sớm.',
+        27: 'Cầu thủ phòng ngự năng nổ, sẵn sàng dâng cao cản phá, bọc lót mọi vị trí và tham gia luân chuyển bóng khi cần.',
+        9: 'Lối chơi quyết liệt, chủ động lao vào áp sát, va chạm tranh chấp tay đôi mạnh mẽ để dập tắt các đợt tấn công của đối thủ ngay từ đầu.',
+        29: 'Luôn giữ khoảng cách hợp lý, phán đoán khoảng trống phía sau đồng đội để kịp thời lao về lót sàn và giải nguy khi tuyến trên bị vượt qua.',
+        30: 'Hậu vệ chỉ huy toàn bộ hàng phòng ngự dâng lên đồng bộ để thu hẹp không gian chơi bóng của đối phương và giăng bẫy việt vị chính xác.',
+        32: 'Lối chơi an toàn, chống chọc khe bổng (meta). Hậu vệ luôn chủ động lùi vị trí xuống rất thấp, giữ khoảng cách an toàn với tiền đạo đối phương và ôm chặt lấy vòng cấm đội nhà.',
+        31: 'Bám dính lấy mũi nhọn tấn công nguy hiểm nhất của đối thủ như hình với bóng, hạn chế tối đa không gian nhận bóng của họ.',
+        16: 'Thủ môn chủ động dâng cao quét bóng bên ngoài vòng cấm và đóng vai trò như một hậu vệ hỗ trợ phát động lối chơi từ tuyến dưới.',
+        17: 'Thủ môn chọn giải pháp an toàn tuyệt đối, luôn làm chủ khu vực khung thành và vòng cấm địa với khả năng phản xạ xuất sắc trên vạch vôi.',
+        33: 'Phiên bản nâng cấp cực kỳ chủ động của thủ môn quét, đóng vai trò như hậu vệ thòng (Sweeper). Sẵn sàng băng lên rất cao ngoài vòng 16m50 để phá bóng, cắt đường chuyền dài hoặc phát động tấn công.'
+      };
+      const bList = d.booster_options || [], curB = d.boosters || [0, 0, 0];
+      let curForm = d.form || null;
+      const bOpts = sel => (bList.some(b => b.id === sel) ? '' : `<option value="${sel}" selected>${sel}: Booster hiện tại</option>`) + bList.map(b => `<option value="${b.id}" ${b.id === sel ? 'selected' : ''}>${esc(b.name)}</option>`).join('');
+      $('#main').onclick = null;
+      $('#sub-ttl').textContent = 'Đang sửa: ' + p.name;
+      $('#main').innerHTML = `<div class="hero">${badge(p, 1)}<div class="n"><div class="nm">${esc(p.name)}</div><div class="mut t">${tags(p)}</div><div class="mut t">${facts(p)}<i>·</i><span title="Mã thẻ">#${p.serial}</span></div></div><button class="btn sm" id="bk">← Đổi cầu thủ</button></div>
+  <div class="card"><h3>Chỉ số <span style="text-transform:none;letter-spacing:0">(${d.stat_range[0]}–${d.stat_range[1]})</span></h3><div class="grid">${st.map(s => `<div class="stat"><label>${esc(s.label)}</label><input type="number" inputmode="numeric" min="${d.stat_range[0]}" max="${d.stat_range[1]}" data-i="${s.index}" value="${s.value}"></div>`).join('')}</div>
+  <div class="row" style="margin:12px 0 0"><button class="btn sm" id="p1">Tất cả +1</button><button class="btn sm" id="p5">Tất cả +5</button><button class="btn sm" id="m1">Tất cả −1</button></div></div>
+  <div class="card"><h3>Phong độ Live Update</h3>
+  <div class="mut">${d.form ? 'Hiện tại: ' + esc(d.form) + '.' : 'Chưa có xếp hạng A–E.'} Áp dụng chung cho các bản sao cùng ID thẻ. Mũi tên trước trận do game tính.</div>
+  <div class="row" id="f-sel">
+    <button class="btn sm fbtn ${curForm === 'A' ? 'pri' : ''}" data-f="A">Form A</button>
+    <button class="btn sm fbtn ${curForm === 'B' ? 'pri' : ''}" data-f="B">Form B</button>
+    <button class="btn sm fbtn ${curForm === 'C' ? 'pri' : ''}" data-f="C">Form C</button>
+    <button class="btn sm fbtn ${curForm === 'D' ? 'pri' : ''}" data-f="D">Form D</button>
+    <button class="btn sm fbtn ${curForm === 'E' ? 'pri' : ''}" data-f="E">Form E</button>
+  </div></div>
+  <div class="card"><h3>Level & style</h3><div class="row"><label>Giới hạn level (tối đa ${d.level_cap_max})</label><input type="number" id="cap" min="${p.level}" max="${d.level_cap_max}" value="${p.level_limit}" style="width:70px">
+  <label>Style chính (tấn công)</label><select id="s1">${toOpts(d.attack_styles, d.style[0])}</select><label>Style phụ (phòng ngự)</label><select id="s2">${toOpts(d.defensive_styles || d.attack_styles, d.style[1])}</select></div>
+  <div id="style-note" class="mut" role="status" aria-live="polite"></div>
+  <div id="s2-desc" class="mut" style="margin-top:-4px;margin-bottom:8px;font-size:12px;color:var(--acc);line-height:1.4"></div>
+  </div><div class="card"><h3>Booster</h3><div class="row"><label>Booster 1</label><select id="b1" style="max-width:200px">${bOpts(curB[0])}</select><label>Booster 2</label><select id="b2" style="max-width:200px">${bOpts(curB[1])}</select><label>Booster 3</label><select id="b3" style="max-width:200px">${bOpts(curB[2])}</select></div>
+  <div class="row"><button class="btn sm" id="b777">Gắn booster +10 mọi chỉ số (777) vào Booster 3</button><span class="mut">+10 cho cả 26 chỉ số</span></div></div>
+  <div class="card"><h3>Skill thêm · <span id="cnt"></span></h3><div class="mut">Thẻ hiện tối đa 10 skill; phần dư được đưa vào 5 ô luyện skill của game.</div>
+  <div class="skills">${d.skills.map(s => `<label class="${s.base ? 'own' : ''}"><input type="checkbox" data-k="${s.id}" ${s.base || s.extra ? 'checked' : ''} ${s.base ? 'disabled' : ''}>${esc(s.name)}${s.base ? ' (sẵn có)' : ''}${s.slot ? ' ★' : ''}</label>`).join('')}</div>
+  </div><div class="savebar"><button class="btn pri" id="save" style="min-width:120px">Lưu cho ${esc(p.name.split(' (')[0])}</button><span class="mut">Mở lại trang cầu thủ trong game để thấy thay đổi.</span></div>`;
+      const updateS2Desc = () => { const val = +$('#s2').value; const txt = DEF_DESC[val]; $('#s2-desc').textContent = txt || '' };
+      const updateStyles = () => {
+        const selectors = [$('#s1'), $('#s2')], values = selectors.map(select => +select.value);
+        const attributes = d.style_rules || {};
+        const issue = stylePairError(values, attributes);
+        selectors.forEach((select, index) => {
+          [...select.options].forEach(option => {
+            const candidate = [...values]; candidate[index] = +option.value;
+            option.disabled = +option.value !== 0 && +option.value !== values[index] && !!stylePairError(candidate, attributes);
+          });
+        });
+        $('#style-note').textContent = issue || '';
+        $('#style-note').style.color = issue ? 'var(--bad)' : 'var(--mut)';
+        $('#save').disabled = !!issue;
+      };
+      $('#s1').onchange = updateStyles;
+      $('#s2').onchange = () => { updateS2Desc(); updateStyles(); };
+      updateS2Desc(); updateStyles();
+      document.querySelectorAll('.fbtn').forEach(b => b.onclick = () => { document.querySelectorAll('.fbtn').forEach(x => x.classList.remove('pri')); b.classList.add('pri'); curForm = b.dataset.f });
+      const cnt = () => { const n = [...document.querySelectorAll('input[data-k]:checked:not(:disabled)')].length; $('#cnt').textContent = n + '/' + d.extra_max; return n }; cnt();
+      document.querySelectorAll('input[data-k]').forEach(c => c.onchange = () => { if (cnt() > d.extra_max) { c.checked = false; cnt(); toast('Cầu thủ này chỉ thêm được ' + d.extra_max + ' skill', 1) } });
+      const bump = k => document.querySelectorAll('input[data-i]').forEach(i => i.value = Math.max(d.stat_range[0], Math.min(d.stat_range[1], +i.value + k)));
+      $('#b777').onclick = () => { $('#b3').value = '777'; toast('Đã chọn 777 cho Booster 3 – bấm Lưu để áp dụng') };
+      $('#p1').onclick = () => bump(1); $('#p5').onclick = () => bump(5); $('#m1').onclick = () => bump(-1);
+      $('#bk').onclick = () => { $('#sub-ttl').textContent = SUBT.players; pPlayers() };
+      $('#save').onclick = () => safe(async () => {
+        const styleIssue = stylePairError([+$('#s1').value, +$('#s2').value], d.style_rules || {});
+        if (styleIssue) throw new Error(styleIssue);
+        const stats = {}; document.querySelectorAll('input[data-i]').forEach(i => stats[i.dataset.i] = +i.value);
+        const extra = [...document.querySelectorAll('input[data-k]:checked:not(:disabled)')].map(c => +c.dataset.k);
+        const r = await call('save_player', { id, serial, stats, level_limit: +$('#cap').value, style: [+$('#s1').value, +$('#s2').value], boosters: [+$('#b1').value, +$('#b2').value, +$('#b3').value], form: curForm, extra_skills: extra });
+        toast('Đã lưu: ' + p.name.split(' (')[0] + (p.kind ? ' · ' + p.kind : '') + (p.team ? ' · ' + p.team : '') + '. Mở lại trang cầu thủ trong game để thấy thay đổi.');
+      });
+    }
+
+    // ---------------- search all cards
+    let sq = '', sk = '';
+    function pSearch() {
+      $('#main').innerHTML = `<div class="row"><input type="search" id="q" placeholder="Tên cầu thủ (vd: messi, bruyne)…" value="${esc(sq)}"><select id="k"><option value="">Mọi loại thẻ</option>${['Epic', 'Legendary', 'BigTime', 'Highlight', 'Trending', 'Featured', 'Standard'].map(k => `<option ${k == sk ? 'selected' : ''}>${k}</option>`).join('')}</select><button class="btn" id="go">Tìm</button></div><div class="mut" id="info">Nhận một bản sao thẻ vào CLB (miễn phí).</div><div class="list" id="l"></div>`;
+      const run = () => safe(async () => {
+        sq = $('#q').value; sk = $('#k').value; const d = await call('search_cards', { query: sq, kind: sk });
+        $('#info').textContent = d.cards.length ? `${d.cards.length}${d.truncated ? '+' : ''} thẻ` : 'Không tìm thấy';
+        $('#l').innerHTML = d.cards.map(c => `<div class="item"><div class="ovr">${c.overall ?? ''}</div><div class="n"><div>${esc(c.name)}</div><div class="mut">${c.kind} · ${c.position} · Lv max ${c.level_limit}${c.owned ? ` · đã có ${c.owned}` : ''}</div></div><button class="btn sm" data-c="${c.card_id}">Nhận</button></div>`).join('')
+      });
+      $('#go').onclick = run; $('#q').onkeydown = e => { if (e.key === 'Enter') run() };
+      $('#l').onclick = e => { const b = e.target.closest('button[data-c]'); if (b) safe(async () => { b.disabled = true; const r = await call('grant_card', { card_id: b.dataset.c }); toast(r.message) }) };
+      if (sq || sk) run();
+    }
+
+// ---------------- eFootbase: nạp mod từ app eFootbase Editor (29 Oct 2026)
+async function pEbase(){
+  const d=await safe(()=>call('ebase_info')); if(!d) return;
+  const files=d.files.length?d.files.map(f=>`<div class="item"><div class="n"><div>${esc(f)}</div><div class="mut">Tệp > eFootball > eFootbase</div></div><button class="btn sm pri" data-f="${esc(f)}">Áp dụng</button></div>`).join(''):'<div class="mut">Chưa có file nào. Trong eFootbase bấm "Lưu file mod" rồi chọn Lưu vào Tệp > Trên iPhone > eFootball > eFootbase.</div>';
+  const last=d.last_backup?`Lần gần nhất: <b>${esc(d.last_backup.note)}</b> · ${new Date(d.last_backup.created*1000).toLocaleString('vi-VN')}`:'Chưa áp dụng mod nào.';
+  $('#main').innerHTML=`<div class="mut" style="margin-bottom:8px">Nhận mod tạo bằng app <b>eFootbase Editor</b>: đổi gói thẻ, thêm thẻ vào gói, tạo gói mới, tặng thẻ vào CLB. Áp dụng ngay vào save, không cần cài lại game.</div>
+  <h3>1. Dán mã mod</h3><textarea id="code" rows="4" style="width:100%;background:#0b0f14;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:8px;font:12px ui-monospace,monospace" placeholder="Dán mã bắt đầu bằng EFB1: (eFootbase > Xuất mod > Sao chép mã)"></textarea>
+  <div class="row"><button class="btn pri" id="apply-code">Áp dụng mã</button><label class="btn">Chọn file…<input type="file" id="pick" accept=".json,.txt,.efb,application/json,text/plain" hidden></label></div>
+  <h3>2. File mod trong thư mục eFootbase</h3><div class="list" id="files">${files}</div>
+  <div id="res"></div>
+  <h3>Hoàn tác</h3><div class="row"><span class="mut" style="flex:1">${last}</span><button class="btn" id="undo" ${d.last_backup?'':'disabled'}>Hoàn tác lần gần nhất</button></div>
+  <h3>Đồng bộ danh sách thẻ sang eFootbase</h3><div class="row"><span class="mut" style="flex:1">Lưu ${d.cards} thẻ và ${d.packs.length} gói đang có trong máy ra file để eFootbase dùng đúng dữ liệu của bạn.</span><button class="btn" id="cat">Xuất cho eFootbase</button></div>
+  <h3>Gói thẻ hiện tại</h3><div class="list">${d.packs.map(p=>`<div class="item"><div class="ovr" style="font-size:13px">${p.agent_id}</div><div class="n"><div>${esc(p.title)}</div><div class="mut">${p.members} thẻ · ${p.enabled?'đang bật':'đang tắt'}</div></div></div>`).join('')}</div>`;
+  const show=r=>{$('#res').innerHTML=`<h3>Kết quả</h3><div class="item" style="display:block"><div>${esc(r.message)}</div>${r.unknown_cards&&r.unknown_cards.length?`<div class="mut">Bỏ qua ${r.unknown_cards.length} thẻ không có trong máy: ${esc(r.unknown_cards.slice(0,12).join(', '))}</div>`:''}${r.grant_errors&&r.grant_errors.length?`<div class="mut" style="color:var(--bad)">${r.grant_errors.map(esc).join('<br>')}</div>`:''}</div>`;toast(r.message)};
+  const apply=req=>safe(async()=>{const r=await call('ebase_apply',req);show(r);setTimeout(pEbase,1800)});
+  $('#apply-code').onclick=()=>{const v=$('#code').value.trim();if(!v)return toast('Chưa dán mã',1);apply({code:v})};
+  $('#pick').onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>apply({code:String(rd.result)});rd.readAsText(f)};
+  $('#files').onclick=e=>{const b=e.target.closest('button[data-f]');if(b){b.disabled=true;apply({file:b.dataset.f})}};
+  $('#undo').onclick=()=>safe(async()=>{if(!confirm('Hoàn tác lần áp dụng mod gần nhất?'))return;const r=await call('ebase_undo');toast(r.message);pEbase()});
+  $('#cat').onclick=()=>safe(async()=>{const r=await call('ebase_catalog');toast(r.message)});
+}
+
+    // ---------------- My League+ (Master League)
+    let mq = '', mlSub = 'home';
+    const POS = ['GK', 'CB', 'LB', 'RB', 'DMF', 'CMF', 'LMF', 'RMF', 'AMF', 'LWF', 'RWF', 'SS', 'CF'];
+    const eur = n => { n = +n || 0; const s = n < 0 ? '-' : ''; n = Math.abs(n); return s + (n >= 1e6 ? '€' + (n / 1e6).toFixed(1) + 'M' : '€' + Math.round(n / 1e3) + 'K') };
+    const tbl = (heads, rows) => `<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:13px"><tr>${heads.map(h => `<th style="text-align:left;color:var(--mut);padding:3px 5px;white-space:nowrap">${h}</th>`).join('')}</tr>${rows.join('')}</table></div>`;
+    const td = (v, st = '') => `<td style="padding:3px 5px;white-space:nowrap;${st}">${v}</td>`;
+    async function pML() {
+      const d = await safe(() => call('ml_info')); if (!d) return; const s = d.season, c = d.settings;
+      const SUB = [['home', 'Tổng quan'], ['squad', 'Đội & hợp đồng'], ['market', 'Chuyển nhượng'], ['academy', 'Học viện'], ['cups', 'Cúp'], ['news', 'Tin chuyển nhượng'], ['cfg', 'Cài đặt']];
+      const own = s ? ((s.table.find(r => r.team === s.team) || {}).name || s.team) : 'My League';
+      $('#main').innerHTML = `<div class="row"><b style="font-size:16px">${esc(own)}</b>${s ? `<span class="mut">Mùa ${s.season} · ${esc(s.competition_name)}${s.super_league ? ' (SIÊU GIẢI)' : ''} · trận ${Math.min(s.fixture, s.fixtures)}/${s.fixtures} · ${esc(s.cpu_level)}</span>` : ''}<span>Ngân sách <b id="money" style="color:${d.money < 0 ? 'var(--bad)' : 'var(--acc)'}">${eur(d.money)}</b></span></div>
+  <div class="row" id="sub">${SUB.map(([k, l]) => `<button class="btn sm ${k == mlSub ? 'pri' : ''}" data-s="${k}">${l}</button>`).join('')}</div><div id="mlb"></div>`;
+      $('#sub').onclick = e => { const k = e.target.dataset.s; if (k) { mlSub = k; pML() } };
+      const B = $('#mlb'), money = v => { if (v !== undefined) { $('#money').textContent = eur(v) } };
+      if (!s && !['cfg', 'market'].includes(mlSub)) { B.innerHTML = '<div class="mut">Chưa chọn đội My League. Vào chế độ My League trong game, chọn đội rồi mở lại bảng.</div>'; return }
+      if (mlSub === 'home') {
+        const t = s.table.map(r => `<tr style="${r.team === s.team ? 'color:var(--acc);font-weight:700' : ''}">${td(r.rank)}${td(esc(r.name))}${td(r.pts)}${td(r.w + '-' + r.d + '-' + r.l)}${td(r.gd)}${td(r.strength)}</tr>`);
+        const cups = Object.values(s.cups || {}).map(k => `<div class="mut">${esc(k.name)}: ${k.status === 'champion' ? '🏆 VÔ ĐỊCH' : k.status === 'out' ? 'đã bị loại' : 'đang tham dự'}</div>`).join('') || '<div class="mut">Mùa này không có cúp (bật trong Cài đặt, áp dụng mùa sau).</div>';
+        const hist = s.history.length ? s.history.slice().reverse().map(h => `<div class="mut">Mùa ${h.season}: ${esc(h.competition_name)}${h.super_league ? ' (Siêu giải)' : ''} – hạng ${h.rank}/${h.teams}${h.promoted ? ' ⬆ lên hạng' : ''}${h.relegated ? ' ⬇ xuống hạng' : ''} · vô địch ${esc(h.champion_name)}${h.cups ? Object.entries(h.cups).map(([k, v]) => ` · ${k === 'cl' ? 'C1' : 'Cúp'}: ${esc(v)}`).join('') : ''} · thưởng ${eur(h.bonus)}</div>`).join('') : '<div class="mut">Chưa có mùa nào kết thúc.</div>';
+        B.innerHTML = `<h3>Cúp</h3>${cups}${s.cl_next ? '<div class="mut">Đã giành vé Champions League mùa sau.</div>' : ''}
+    <h3>Thu chi gần đây</h3>${d.ledger.slice(0, 12).map(e => `<div class="row" style="margin:0"><span class="mut" style="flex:1">M${e.season} · ${esc(e.text)}</span><b style="color:${e.amount < 0 ? 'var(--bad)' : 'var(--acc)'}">${e.amount ? eur(e.amount) : ''}</b></div>`).join('') || '<div class="mut">Chưa có.</div>'}
+    <div class="mut" style="margin-top:4px">Quỹ lương đội hình: ${eur(d.wage_bill)}/mùa (trừ dần sau mỗi trận giải).</div>
+    <h3>Bảng xếp hạng</h3>${tbl(['#', 'Đội', 'Đ', 'T-H-B', 'HS', 'Sức mạnh'], t)}<h3>Lịch sử</h3>${hist}`;
+      }
+      if (mlSub === 'squad') {
+        const offers = d.offers.length ? d.offers.map(o => `<div class="item"><div class="n"><div>${esc(o.team_name)} hỏi mua ${esc(o.name)}</div><div class="mut">Giá ${eur(o.fee)}</div></div><button class="btn sm pri" data-o="${o.id}" data-a="1">Bán</button><button class="btn sm" data-o="${o.id}" data-a="0">Từ chối</button></div>`).join('') : '<div class="mut">Chưa có đề nghị. CLB khác hỏi mua ở kỳ chuyển nhượng giữa mùa và đầu mùa.</div>';
+        const rows = d.contracts.map(p => `<tr>${td(`<b style="color:var(--acc)">${p.rating}</b>`)}${td(esc(p.name))}${td(POS[p.position] || '?')}${td(p.age)}${td(eur(p.value))}${td(eur(p.wage))}${td(p.until < s.season ? '<span style="color:var(--bad)">hết hạn</span>' : 'M' + p.until)}${td((p.growth > 0 ? '+' : '') + (p.growth || '') + (p.potential ? ' / tiềm năng ' + p.potential : ''))}${td(`<select data-y="${p.id}:${p.serial}" style="padding:3px">${[1, 2, 3, 4, 5].map(y => `<option>${y}</option>`).join('')}</select> <button class="btn sm" data-r="${p.id}:${p.serial}">Gia hạn</button> <button class="btn sm" data-x="${p.id}:${p.serial}" ${p.locked ? 'disabled' : ''}>Bán</button>`)}</tr>`);
+        const gr = d.growth.length ? d.growth.map(g => `<span class="mut">${esc(g.name)} (${g.age}t) ${g.before}→<b style="color:${g.after >= g.before ? 'var(--acc)' : 'var(--bad)'}">${g.after}</b></span>`).join(' · ') : '';
+        B.innerHTML = `<h3>Đề nghị mua cầu thủ</h3><div class="list" id="ofs">${offers}</div>
+    <h3>Đội hình My League (${d.contracts.length} người · lương ${eur(d.wage_bill)}/mùa)</h3><div class="mut">Hợp đồng tính cho các cầu thủ trong đội hình My League. Bán ngay được 85% giá trị. Hết hạn thì tự gia hạn (tắt trong Cài đặt thì cầu thủ rời CLB).</div>
+    ${tbl(['', 'Cầu thủ', 'VT', 'Tuổi', 'Giá trị', 'Lương/mùa', 'Hết hạn', 'Phát triển', ''], rows)}${gr ? `<h3>Phát triển mùa trước</h3><div>${gr}</div>` : ''}`;
+        B.onclick = e => {
+          const o = e.target.closest('button[data-o]'), r = e.target.closest('button[data-r]'), x = e.target.closest('button[data-x]');
+          if (o) safe(async () => { const q = await call('ml_offer', { offer: o.dataset.o, accept: o.dataset.a === '1' }); toast(q.message); pML() });
+          if (r) safe(async () => { const [id, serial] = r.dataset.r.split(':').map(Number); const y = +document.querySelector(`select[data-y="${r.dataset.r}"]`).value; const q = await call('ml_renew', { id, serial, years: y }); toast(q.message); pML() });
+          if (x && !x.dataset.c) { x.dataset.c = 1; x.textContent = 'Chắc chắn?'; x.classList.add('pri'); setTimeout(() => { delete x.dataset.c; x.textContent = 'Bán'; x.classList.remove('pri') }, 3000) }
+          else if (x) safe(async () => { const [id, serial] = x.dataset.x.split(':').map(Number); const q = await call('ml_sell', { id, serial }); toast(q.message); pML() })
+        };
+      }
+      if (mlSub === 'market') {
+        B.innerHTML = `<div class="row"><input type="search" id="q" placeholder="Tên cầu thủ…" value="${esc(mq)}"><label>Hợp đồng</label><select id="yr">${[1, 2, 3, 4, 5].map(y => `<option ${y == 3 ? 'selected' : ''}>${y}</option>`).join('')}</select><span class="mut">mùa</span><button class="btn" id="go">Tìm</button></div><div class="mut">Giá theo chỉ số và tuổi; lương/mùa = 12% giá trị.</div><div class="list" id="l"></div>`;
+        const run = () => safe(async () => {
+          mq = $('#q').value; const r = await call('ml_market', { query: mq }); money(r.money);
+          $('#l').innerHTML = r.cards.map(x => `<div class="item"><div class="ovr">${x.overall ?? ''}</div><div class="n"><div>${esc(x.name)}</div><div class="mut">${x.kind} · ${x.position} · ${x.age}t · ${eur(x.ml_price)} · lương ${eur(x.ml_wage)}</div></div><button class="btn sm" data-c="${x.card_id}">Mua</button></div>`).join('') || '<div class="mut">Không thấy</div>'
+        });
+        $('#go').onclick = run; $('#q').onkeydown = e => { if (e.key === 'Enter') run() };
+        $('#l').onclick = e => { const b = e.target.closest('button[data-c]'); if (b) safe(async () => { const r = await call('ml_buy', { card_id: b.dataset.c, years: +$('#yr').value }); money(r.money); toast(r.message) }) };
+        if (mq) run();
+      }
+      if (mlSub === 'academy') {
+        B.innerHTML = `<div class="mut">Mỗi mùa học viện giới thiệu ${d.academy.length || 3} cầu thủ trẻ (≤19 tuổi). Ký hợp đồng 3 mùa; cầu thủ trẻ tăng chỉ số mỗi mùa đến khi chạm tiềm năng.</div><div class="list">${d.academy.map(p => `<div class="item"><div class="ovr">${p.rating}</div><div class="n"><div>${esc(p.name)}</div><div class="mut">${POS[p.position] || '?'} · ${p.age} tuổi · tiềm năng ${p.potential} · ${eur(p.fee)}</div></div><button class="btn sm" data-p="${p.pid}">Ký</button></div>`).join('') || '<div class="mut">Hết cầu thủ trẻ mùa này.</div>'}</div>`;
+        B.onclick = e => { const b = e.target.closest('button[data-p]'); if (b) safe(async () => { const r = await call('ml_sign', { pid: +b.dataset.p }); toast(r.message); pML() }) };
+      }
+      if (mlSub === 'cups') {
+        const cups = Object.values(s.cups || {});
+        B.innerHTML = cups.length ? cups.map(k => `<h3>${esc(k.name)} · ${k.teams} đội · ${k.status === 'champion' ? '🏆 vô địch' : k.status === 'out' ? 'đã bị loại' : 'đang tham dự'}</h3>${k.rounds.map(r => `<div style="margin:6px 0"><b>${esc(r.name)}</b> <span class="mut">(trận ${r.fixture} của mùa)</span>${r.matches.length ? r.matches.map(m => { const me = m.home === s.team || m.away === s.team; return `<div class="mut" style="${me ? 'color:var(--acc)' : ''}">${m.winner === m.home ? '<b>' : ''}${esc(m.home_name)}${m.winner === m.home ? '</b>' : ''} ${m.score ? m.score.join(' - ') : 'vs'} ${m.winner === m.away ? '<b>' : ''}${esc(m.away_name)}${m.winner === m.away ? '</b>' : ''}${m.pens ? ' (luân lưu)' : ''}</div>` }).join('') : '<div class="mut">Chờ vòng trước</div>'}</div>`).join('')}`).join('') : '<div class="mut">Mùa này không có cúp. Bật "Cúp quốc gia & Champions League" trong Cài đặt, áp dụng từ mùa sau.</div>';
+        B.insertAdjacentHTML('beforeend', '<div class="mut" style="margin-top:8px">Các vòng cúp xen vào lịch thi đấu, đá như trận thường trong game, không tính vào bảng xếp hạng. Hòa thì phân định bằng luân lưu.</div>');
+      }
+      if (mlSub === 'news') {
+        B.innerHTML = d.news.length ? d.news.map(m => `<div class="mut">M${m.season}${m.tag === 'mid' ? ' (giữa mùa)' : ''}: <b style="color:var(--txt)">${esc(m.name)}</b> ${esc(m.frm_name)} → ${esc(m.to_name)} · ${eur(m.fee)}${m.back_name ? ` · ${esc(m.back_name)} đi theo chiều ngược lại` : ''}</div>`).join('') : '<div class="mut">Chưa có kỳ chuyển nhượng nào. Các CLB máy mua bán ở giữa mùa và đầu mỗi mùa mới.</div>';
+      }
+      if (mlSub === 'cfg') {
+        const opts = [['cpu_cards', 'Đội máy ra sân bằng thẻ đã buff, đủ 10 skill (khi bật Buff)' + (d.buffed ? '' : ' – Buff đang tắt nên chưa áp dụng')], ['finance', 'Tài chính: ngân sách, lương, hợp đồng, đề nghị mua'], ['auto_renew', 'Tự gia hạn hợp đồng hết hạn (tắt: cầu thủ hết hạn rời CLB)'], ['growth', 'Cầu thủ phát triển theo tuổi mỗi mùa (thẻ thường; thẻ huyền thoại/đặc biệt giữ nguyên chỉ số)'], ['ai_transfers', 'CLB máy mua bán cầu thủ với nhau'], ['cups', 'Cúp quốc gia & Champions League (áp dụng từ mùa sau)'], ['super_league', 'Vô địch giải lớn → mùa sau đá Siêu giải (20 CLB mạnh nhất châu Âu)'], ['auto_level', 'Vô địch → tự tăng độ khó mùa sau'], ['realistic_results', 'Kết quả các đội khác theo sức mạnh đội hình']];
+        B.innerHTML = opts.map(([k, l]) => `<div class="row"><label><input type="checkbox" data-k="${k}" ${c[k] ? 'checked' : ''}> ${l}</label></div>`).join('') + `<div class="row"><button class="btn pri" id="cs">Lưu</button></div><div class="mut">Lên/xuống hạng (3 đội): Ligue 1 ↔ Ligue 2, J1 ↔ J2, MLS ↔ USL. Vé Champions League: top 4 giải lớn, top 8 Siêu giải, vô địch giải hạng nhất hoặc vô địch C1.</div>`;
+        $('#cs').onclick = () => safe(async () => { const st = {}; document.querySelectorAll('#mlb input[data-k]').forEach(i => st[i.dataset.k] = i.checked); const r = await call('ml_settings', { settings: st }); toast(r.message) });
+      }
+    }
+
+
+    // ---------------- native Master League
+    async function pNativeML() {
+      $('#main').innerHTML = '<div class="mut">Đang tải Master League…</div>';
+      const d = await safe(() => call('ml_native_info')); if (!d) return;
+      const levels = { VERYEASY: 'Rất dễ', EASY: 'Dễ', NORMAL: 'Thường', HARD: 'Khó', VERYHARD: 'Rất khó', HARDEST: 'Siêu sao', LEGEND: 'Huyền thoại' };
+      $('#main').innerHTML = `<h3>${esc(d.title)}</h3><p>${esc(d.description)}</p>
+  <div class="mut">Vào <b>Trận đấu → Master League</b> trong game để chọn CLB, chỉnh đội hình, mua bán, tập luyện và thi đấu. My League đang chơi vẫn nằm ở tab My League.</div>
+  <h3>${d.active ? esc(d.team_name) : 'Chưa chọn CLB'}</h3>
+  ${d.active ? `<div class="grid"><div>Mùa ${d.season} · vòng ${d.fixture}</div><div>${d.players} cầu thủ</div><div>Ngân sách: ${d.points} điểm</div><div>Cổ động viên: ${d.fans}</div><div>Lượt mô phỏng: ${d.life}</div><div>Độ khó: ${esc(levels[d.cpu_level] || d.cpu_level)}</div></div>` : ''}
+  <h3>Nội dung</h3><div class="grid">${d.features.map(x => `<div>• ${esc(x)}</div>`).join('')}</div>
+  <div class="row" style="margin-top:14px"><button class="btn" id="nml-refresh">Làm mới</button></div>`;
+      $('#nml-refresh').onclick = pNativeML;
+      $('#main').insertAdjacentHTML('beforeend', '<div class="row"><button class="btn" id="nml-reset">Đặt lại Master League</button><span class="mut">Xóa CLB Master League hiện tại (có sao lưu) để chọn lại đội.</span></div>');
+      $('#nml-reset').onclick = e => { const b = e.target; if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Bấm lần nữa để xác nhận'; b.classList.add('pri'); setTimeout(() => { delete b.dataset.c; b.textContent = 'Đặt lại Master League'; b.classList.remove('pri') }, 4000); return } safe(async () => { const r = await call('ml_native_reset'); toast(r.message); pNativeML() }) };
+    }
+
+    // ---------------- coaches
+    let cq = '';
+    function pCoaches() {
+      const T = [['possession', 'Kiểm soát bóng'], ['short_counter', 'Phản công nhanh'], ['long_counter', 'Phản công dài'], ['side_attack', 'Đánh biên'], ['long_ball', 'Bóng dài'], ['overload', 'Áp đảo']];
+      $('#main').innerHTML = `<div class="row"><input type="search" id="q" placeholder="Tên HLV…" value="${esc(cq)}"><label>Lối chơi chính</label><select id="t">${T.map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select><button class="btn" id="go">Tìm</button></div><div class="mut" id="info"></div><div class="list" id="l"></div>`;
+      const run = () => safe(async () => {
+        cq = $('#q').value; const d = await call('coaches', { query: cq }); $('#info').textContent = `CLB đang có ${d.owned} HLV`;
+        $('#l').innerHTML = d.coaches.map(c => `<div class="item"><div class="n"><div>${esc(c.name)}</div><div class="mut">ID ${c.id}${c.team ? ` · đội ${c.team}` : ''}</div></div>${c.owned ? '<span class="mut">Đã có</span>' : `<button class="btn sm" data-id="${c.id}">Thêm</button>`}</div>`).join('')
+      });
+      $('#go').onclick = run; $('#q').onkeydown = e => { if (e.key === 'Enter') run() };
+      $('#l').onclick = e => { const b = e.target.closest('button[data-id]'); if (b) safe(async () => { const r = await call('buy_coach', { id: +b.dataset.id, tactic: $('#t').value }); b.outerHTML = '<span class="mut">Đã có</span>'; toast(r.message) }) };
+      run();
+    }
+
+    // ---------------- kits
+    let kq = '';
+    function pKits() {
+      $('#main').innerHTML = `<div class="row"><input type="search" id="q" placeholder="Tên đội (vd: barcelona, argentina)…" value="${esc(kq)}"><button class="btn" id="go">Tìm</button></div>
+  <div class="mut" id="cur"></div><div class="mut">Chọn các bộ áo muốn dùng (bộ đầu là áo sân nhà) rồi bấm Lưu.</div><div class="row"><button class="btn pri" id="save">Lưu áo đã chọn</button><span id="sel" class="mut"></span></div><div class="list" id="l"></div>`;
+      const chosen = []; const upd = () => $('#sel').textContent = chosen.length ? chosen.map(c => c.label).join(' · ') : 'Chưa chọn'; upd();
+      const sw = rgb => rgb ? `<span style="display:inline-block;width:18px;height:18px;border-radius:5px;background:rgb(${rgb.join(',')});border:1px solid #555"></span>` : '';
+      const run = () => safe(async () => {
+        kq = $('#q').value; const d = await call('kits', { query: kq });
+        $('#cur').textContent = 'Đang dùng: ' + d.current.map(c => `${c.name || c.team} #${c.slot + 1}`).join(', ');
+        $('#l').innerHTML = d.teams.map(t => `<div class="item"><div class="n"><div>${esc(t.name)}</div><div class="row" style="margin:4px 0 0">${t.kits.map(k => `<button class="btn sm" data-k="${k.id}" data-l="${esc(t.name)} #${k.slot + 1}">${sw(k.rgb)} Áo ${k.slot + 1}</button>`).join('')}</div></div></div>`).join('') || '<div class="mut">Không thấy đội</div>'
+      });
+      $('#go').onclick = run; $('#q').onkeydown = e => { if (e.key === 'Enter') run() };
+      $('#l').onclick = e => {
+        const b = e.target.closest('button[data-k]'); if (!b) return; const id = +b.dataset.k; const i = chosen.findIndex(c => c.id === id);
+        if (i >= 0) { chosen.splice(i, 1); b.classList.remove('pri') } else if (chosen.length < 8) { chosen.push({ id, label: b.dataset.l }); b.classList.add('pri') } upd()
+      };
+      $('#save').onclick = () => safe(async () => { if (!chosen.length) throw new Error('Chưa chọn áo'); const r = await call('set_kits', { ids: chosen.map(c => c.id) }); toast(r.message); run() });
+      run();
+    }
+
+    // ---------------- LAN lobby (native match startup is not implemented)
+    let lanTimer = null, lanBusy = false, lanState = null;
+    function lanTeam(team) {
+      if (!team) return '<div class="mut">Đang chờ người còn lại…</div>';
+      return `<b>${esc(team.team)}</b><div class="mut">${team.players.length} cầu thủ</div>` +
+        team.players.map((p, i) => `<div>${i + 1}. ${esc(p.position)} · ${esc(p.name)}</div>`).join('');
+    }
+    function renderLAN(d) {
+      const active = d.mode !== 'idle';
+      $('#main').innerHTML = `<h3>Đá với bạn (Friend Match trong game)</h3><div class="row" id="netmode">Đang tải…</div><div id="netserver"></div>
+  <div class="mut">Online (mặc định): đá 1-1 qua server AWS, khác mạng vẫn được; hoặc nhập server riêng của người chơi. LAN: hai máy cùng Wi-Fi. Đổi xong vào Đấu bạn bè (Friend Match) trong game, Tạo phòng / Vào phòng như bình thường.</div>
+  <h3>Wi-Fi local · Phòng thử nghiệm</h3>
+  <div class="mut">Hai máy kết nối cùng Wi-Fi, dùng cùng bản IPA và cho phép game truy cập Mạng cục bộ. Hiện chỉ kết nối phòng và trao đổi đội hình; chưa hỗ trợ vào trận.</div>
+  <div class="row"><label>Đội hình <select id="lan-squad" ${active ? 'disabled' : ''}>${d.squads.map(s => `<option value="${Number(s.id)}" ${s.id == d.squad_id ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</select></label></div>
+  ${active ? `<h3>${d.mode === 'host' ? 'Máy tạo phòng' : 'Máy tham gia'}</h3>
+  <div class="row"><input id="lan-invite" type="text" readonly value="${esc(d.address)}" aria-label="Địa chỉ phòng"><button class="btn" id="lan-copy">Sao chép</button></div>
+  <div class="mut">${d.mode === 'host' ? 'Gửi toàn bộ địa chỉ trên cho người kia nhập. IP được lấy tự động từ Wi-Fi.' : 'Đã gửi đội hình của bạn cho máy chủ phòng.'}</div>
+  <h3>${d.connected ? 'Đã kết nối hai máy' : 'Chưa kết nối đủ hai máy'}</h3>
+  <div class="mut" id="lan-error">${esc(d.error || '')}</div>
+  <div class="row"><button class="btn" id="lan-refresh">Làm mới</button><button class="btn" id="lan-leave">${d.mode === 'host' ? 'Đóng phòng' : 'Rời phòng'}</button></div>
+  <h3>Đội của bạn</h3>${lanTeam(d.local)}<h3>Đội bên kia</h3>${lanTeam(d.peer)}
+  <div class="mut" style="margin-top:12px">Giữ game và trang EFX đang mở khi thử kết nối. Thoát game sẽ kết thúc phòng.</div>` : `
+  <h3>Tạo phòng</h3><div class="row"><button class="btn primary" id="lan-host">Tạo phòng Wi-Fi</button></div>
+  <h3>Vào phòng</h3><div class="row"><input type="text" id="lan-address" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="192.168.1.15:8086/123456"><button class="btn" id="lan-join">Kết nối</button></div>
+  <div class="mut">Nhập toàn bộ địa chỉ mà máy tạo phòng gửi. Không cần server riêng hay kết nối Internet.</div>`}`;
+      safe(async () => {
+        const n = await call('netmode');
+        const render = m => { $('#netmode').innerHTML = ['lan', 'online'].map(k => `<button class="btn ${m.mode === k ? 'primary' : ''}" data-net="${k}" ${k === 'online' && !m.online_available ? 'disabled' : ''}>${k === 'lan' ? 'LAN (cùng Wi-Fi)' : 'Online (server)'}</button>`).join('');
+          $('#netmode').querySelectorAll('[data-net]').forEach(b => b.onclick = () => safe(async () => { const r = await call('netmode', { mode: b.dataset.net }); toast(r.message); render(r); }));
+          const box = $('#netserver');
+          if (!m.online_available || m.mode !== 'online') { box.innerHTML = ''; return; }
+          const custom = m.use === 'custom';
+          box.innerHTML = `<h3>Server Online</h3>
+  <div class="row"><button class="btn ${custom ? '' : 'primary'}" data-srv="aws">Server AWS (mặc định)</button><button class="btn ${custom ? 'primary' : ''}" data-srv="custom">Server tùy chỉnh</button><button class="btn" id="srv-test">Kiểm tra server</button></div>
+  <div class="mut">Đang dùng: <b>${custom ? esc(m.custom_server) : 'AWS ' + esc(m.aws)}</b></div>
+  <div id="srv-custom" style="display:${custom ? 'block' : 'none'}">
+  <div class="row"><input type="text" id="srv-address" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Địa chỉ server, ví dụ 1.2.3.4:8443" value="${esc(m.custom_server || '')}"></div>
+  <div class="row"><input type="text" id="srv-token" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${m.custom_token_set ? 'Mã token (đã lưu, để trống = giữ nguyên)' : 'Mã token của server (nếu có)'}"></div>
+  <div class="row"><input type="text" id="srv-cert" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="SHA-256 chứng chỉ (không bắt buộc)"></div>
+  <div class="row"><button class="btn primary" id="srv-save">Lưu và dùng server này</button></div>
+  <div class="mut">Hai người phải chọn cùng một server. Không nhập SHA-256 thì lần kết nối đầu sẽ tự ghi nhớ chứng chỉ của server.</div></div>`;
+          box.querySelector('[data-srv="aws"]').onclick = () => safe(async () => { const r = await call('netmode', { server: 'aws' }); toast(r.message); render(r); });
+          box.querySelector('[data-srv="custom"]').onclick = () => { $('#srv-custom').style.display = 'block'; $('#srv-address').focus(); };
+          $('#srv-save').onclick = () => safe(async () => { const q = { server: 'custom', address: $('#srv-address').value }; const t = $('#srv-token').value.trim(); if (t) q.token = t; const c = $('#srv-cert').value.trim(); if (c) q.cert = c; const r = await call('netmode', q); toast(r.message); render(r); });
+          $('#srv-test').onclick = () => safe(async () => { toast('Đang kiểm tra server…'); const r = await call('netmode', { test: 1 }); toast(r.message); }); };
+        render(n);
+      });
+      if (active) {
+        $('#lan-copy').onclick = () => safe(async () => {
+          const input = $('#lan-invite');
+          try { await navigator.clipboard.writeText(d.address) }
+          catch (_) { input.focus(); input.select(); input.setSelectionRange(0, input.value.length); if (!document.execCommand('copy')) throw new Error('Hãy nhấn giữ địa chỉ để sao chép.'); }
+          toast('Đã sao chép địa chỉ phòng');
+        });
+        $('#lan-refresh').onclick = () => safe(() => lanRequest({ action: 'status' }));
+        $('#lan-leave').onclick = () => safe(() => lanRequest({ action: 'leave' }));
+      } else {
+        $('#lan-host').onclick = () => safe(() => lanRequest({ action: 'host', squad_id: +$('#lan-squad').value }));
+        $('#lan-join').onclick = () => safe(() => lanRequest({ action: 'join', squad_id: +$('#lan-squad').value, address: $('#lan-address').value }));
+      }
+    }
+    async function lanRequest(req) {
+      if (lanBusy) return;
+      lanBusy = true;
+      clearTimeout(lanTimer);
+      if (tab === 'lan') document.querySelectorAll('#main button').forEach(b => b.disabled = true);
+      try {
+        lanState = await call('lan', req);
+        if (tab === 'lan') renderLAN(lanState);
+      } finally {
+        lanBusy = false;
+        if (tab === 'lan') document.querySelectorAll('#main button').forEach(b => b.disabled = false);
+        if (lanState && lanState.mode !== 'idle') {
+          lanTimer = setTimeout(() => lanRequest({ action: 'status' }).catch(e => {
+            if (tab === 'lan' && $('#lan-error')) $('#lan-error').textContent = e.message;
+          }), 3000);
+        }
+      }
+    }
+    async function pLAN() {
+      if (lanState) renderLAN(lanState);
+      await safe(() => lanRequest({ action: 'status' }));
+    }
+
+    // ---------------- settings
+    async function pSettings() {
+      const d = await safe(() => call('info')) || {}; const fps = await call('fps_get').catch(() => null);
+      $('#main').innerHTML = `<h3>Thông tin</h3><div class="mut">Gateway ${esc(d.version)} · ${d.buffed ? 'Buff BẬT (thẻ mạnh nhất 122)' : 'Buff TẮT (chỉ số gốc)'} · ${d.cards} thẻ · CLB ${d.players} cầu thủ, ${d.coaches} HLV</div>
+  <h3>Chỉ số thẻ (Buff)</h3><div class="row"><button class="btn" id="buff">${d.buffed ? 'Đang BẬT Buff – bấm để TẮT (về chỉ số gốc)' : 'Đang TẮT Buff (chỉ số gốc) – bấm để BẬT'}</button></div><div class="mut">Một bản cho tất cả. Thẻ đang có giữ nguyên level, điểm luyện và booster.</div>
+  <h3>Đội của bạn ở Cúp C1 / World Cup / Euro</h3><div id="cupteams" class="mut">Đang tải…</div>
+  <h3>Bản sửa đang chạy</h3><div class="mut">Giao diện: EFX-20261028-R2 · Backend: ${esc(d.repair_build || 'chưa có mã bản sửa mới')}</div>
+  <div class="row"><button class="btn" id="install-check">Kiểm tra bản đang chạy</button></div><textarea id="install-report" readonly rows="8" style="display:none;width:100%" aria-label="Kết quả kiểm tra bản đang chạy"></textarea>
+  <h3>Phong độ cả đội vào trận (Match Form)</h3><div class="row"><select id="mf"><option value="RANDOM">Ngẫu nhiên (Mặc định)</option><option value="EXCELLENT">Form A (Tuyệt vời 🡱)</option><option value="GOOD">Form B (Tốt 🡵)</option><option value="NORMAL">Form C (Chuẩn 🡲)</option><option value="BAD">Form D (Kém 🡶)</option><option value="TERRIBLE">Form E (Rất tệ 🡳)</option></select><button class="btn" id="mfs">Lưu</button><span class="mut">Áp dụng cho toàn bộ đội hình ở trận tiếp theo.</span></div>
+  <h3>Cộng điểm khi lên level</h3><div class="row"><select id="tm"><option value="AUTO">Tự động</option><option value="MANUAL">Thủ công</option></select><button class="btn" id="tms">Lưu</button></div>
+  <h3>Khung hình</h3><div class="row"><select id="fps"><option value="120">120 FPS</option><option value="60">60 FPS (mát máy, đỡ tốn pin)</option></select><button class="btn" id="fpss">Lưu</button><span class="mut">Áp dụng khi mở lại game.</span></div>
+  <h3>Nút nổi</h3><div class="row"><button class="btn" id="hide">Ẩn nút EFX đến lần mở game sau</button></div>
+  <h3>Nhật ký gần đây</h3><div class="row"><button class="btn" id="dg">Xem</button></div><pre id="log" class="mut" style="white-space:pre-wrap"></pre>`;
+      if (d.match_form) $('#mf').value = d.match_form;
+      $('#buff').onclick = () => safe(async () => {
+        const b = $('#buff'); b.disabled = true; b.textContent = 'Đang đổi chỉ số… (vài giây)';
+        try { const r = await call('buff', { on: !d.buffed }); toast(r.message); d.buffed = r.on; }
+        finally { pSettings(); }
+      });
+      safe(async () => {
+        const c = await call('cup_team');
+        $('#cupteams').innerHTML = c.modes.map(m => `<div class="row"><label>${esc(m.label)}</label><select data-mode="${m.mode}">${m.teams.map(t => `<option value="${t.id}" ${t.id == m.team ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select><button class="btn" data-save="${m.mode}">Lưu</button>${m.playing ? '<span class="mut">Đang đá giải này</span>' : ''}</div>`).join('');
+        $('#cupteams').querySelectorAll('[data-save]').forEach(btn => btn.onclick = () => safe(async () => {
+          const mode = btn.dataset.save; const team = +$('#cupteams').querySelector(`select[data-mode="${mode}"]`).value;
+          toast((await call('cup_team', { mode, team })).message);
+        }));
+      });
+      $('#install-check').onclick = () => safe(async () => {
+        const button = $('#install-check'); button.disabled = true;
+        const report = $('#install-report'); report.style.display = 'block'; report.value = 'Đang kiểm tra…';
+        try { report.value = JSON.stringify(await call('install_check'), null, 2); }
+        catch (e) { report.value = 'Không đọc được bản backend mới: ' + e.message; }
+        finally { button.disabled = false; }
+      });
+      if (d.training_mode) $('#tm').value = d.training_mode; if (fps && fps.fps) $('#fps').value = String(fps.fps);
+      $('#mfs').onclick = () => safe(async () => { const r = await call('match_form', { form: $('#mf').value }); toast(r.message || 'Đã lưu phong độ') });
+      $('#tms').onclick = () => safe(async () => { await call('training_mode', { mode: $('#tm').value }); toast('Đã lưu') });
+      $('#fpss').onclick = () => safe(async () => { await call('fps_set', { fps: +$('#fps').value }); toast('Đã lưu, mở lại game để áp dụng') });
+      $('#hide').onclick = () => call('hide_button').catch(() => { });
+      $('#dg').onclick = () => safe(async () => { const g = await call('diagnostics'); $('#log').textContent = g.events.map(e => e.at + '  ' + e.kind + '  ' + e.detail).join('\n') });
+    }
+    tabs(); show();
+  </script>
+</body>
+
+</html>

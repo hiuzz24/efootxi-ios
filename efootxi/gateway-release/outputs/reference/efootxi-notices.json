@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "news": [
+    {
+      "newsId": 120000,
+      "title": "【置顶】开发来源与修改许可声明",
+      "body": "efootxi 第一版基于 73@7othree 版本开发，已获得修改许可。后续版本由 maxlzyver 持续修改与维护。",
+      "date": 1792252800,
+      "priority": 0,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 150100,
+      "title": "V1.5 更新公告（中文）",
+      "body": "# efootxi V1.5 更新公告\n\n## 致谢\n\n1. efootxi 第一版基于 73@7othree 的版本开发，已取得修改许可；后续由 maxlzyver 持续修改、维护。\n2. 感谢 ForeveR. 制作 DIY 卡面，第七张牌制作球员数据及调试模型，GDEfacemaker 提供面部模型，Idsphone 提供补丁。\n3. 感谢社群管理员 Vino、az、rrs、nailong 的帮助。\n4. 感谢 6677884、Prottoy Sarkar、Livraz、TomGibbons26 提供技术支持。\n\n## 更新内容\n\n1. 由于基里安·姆巴佩的严重不当言论，全部基里安·姆巴佩球员卡固定为 E 状态；常规实时状态更新不会改变此设定。\n2. 将因扎吉所带的进攻意识 +6 加入可用的自选增能。DIY 卡自带的专属增能继续随卡使用，不加入普通空槽的自选列表。\n3. 球员编辑器新增比赛风格修改，并修复此前的应用、保存和增能槽问题。\n4. 修复比赛计划的球员姓名搜索；普通球员 GP 合约商店的搜索现在显示对应的球员版本。\n5. 修复部分球员的专属动画和动作。\n6. 新增「2022 阿根廷」独立 DIY 卡池，排在普通 DIY 卡池之前。包内斯卡洛尼直接进入教练仓库；新玩家以他执教的阿根廷阵容开局，默认使用控球游戏。已有玩家的阵容选择保留。\n7. 加入「大师联赛冲刺版」BETA 体验版。该模式目前仍有许多问题，先提供体验，后续继续修复。\n8. 修复抽卡动画，抽卡效果按 BT、Epic、Show Time 等实际卡种显示。\n9. 加入其他 DIY 球员，并放入相应 DIY 卡池、玩家仓库与普通球员 GP 签约目录。\n10. 新增本周的两个卡池，相关球员已放入 newest。\n\n## 升级说明\n\n沿用现有包名及签名，可以覆盖安装并保留存档。请勿卸载游戏或清除应用数据。首次准备所选补丁及本版新增资源需要联网；资源准备完整后，可以断网进入游戏。下载中断后可继续准备。\n\n## 下载与反馈\n\n- Telegram：https://t.me/efootxi\n- GitHub：https://github.com/maxlzyver/efootxi\n- 反馈邮箱：lzyuan666666@gmail.com",
+      "date": 1793404800,
+      "priority": 1,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 150101,
+      "title": "V1.5 Update Notes (English)",
+      "body": "# efootxi V1.5 Release Notes\n\n## Acknowledgements\n\n1. The first efootxi release was based on 73@7othree's version, with permission to modify it. Later versions are maintained and modified by maxlzyver.\n2. Thanks to ForeveR. for DIY card art, 第七张牌 for player data and model tuning, GDEfacemaker for face models, and Idsphone for patches.\n3. Thanks to community administrators Vino, az, rrs and nailong for their help.\n4. Thanks to 6677884, Prottoy Sarkar, Livraz and TomGibbons26 for technical support.\n\n## What's new\n\n1. Following Kylian Mbappé's seriously inappropriate remarks, every Kylian Mbappé player card is fixed at E form. Routine live form updates will not change this setting.\n2. Inzaghi's Offensive Awareness +6 booster is available as a selectable booster. Boosters supplied with DIY cards remain on those cards and are not added to the ordinary empty-slot selection.\n3. The Player Editor can now change a player's playing style. Issues with applying changes, saving and booster slots have been fixed.\n4. Player name search in Game Plan has been fixed. Search in the GP player contract shop now displays the matching player versions.\n5. Fixed some player-specific animations and motions.\n6. Added a separate “2022 Argentina” DIY pack before the regular DIY pack. Scaloni is added directly to the manager inventory. New players start with his Argentina squad in Possession Game; existing players keep their chosen squads.\n7. Added ML Sprint as a BETA experience. This mode still has many known issues and will continue to receive fixes.\n8. Fixed the player draw animation so draw effects follow the actual card type, including BT, Epic and Show Time.\n9. Added more DIY players to their DIY pack, player inventory and GP player signing catalogue.\n10. Added this week's two packs; their players are now in newest.\n\n## Upgrading\n\nThe package name and signing key are unchanged. Install over the existing app to keep your saves; do not uninstall it or clear its data. An internet connection is required to prepare the selected patch and new resources for this version. Once all required resources are ready, the game can start offline. Interrupted downloads can resume.\n\n## Downloads and feedback\n\n- Telegram: https://t.me/efootxi\n- GitHub: https://github.com/maxlzyver/efootxi\n- Feedback: lzyuan666666@gmail.com",
+      "date": 1793404800,
+      "priority": 1,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130200,
+      "title": "V1.3.2 完整更新公告 · 启动修复、新增内容与保档说明",
+      "body": "efootxi V1.3.2 更新公告\n\n置顶声明｜开发来源与修改许可\nefootxi 第一版基于 73@7othree 版本开发，已获得修改许可。后续版本由 maxlzyver 持续修改与维护。\n\n升级说明：已安装 V1.3 或 V1.3.1 的玩家可直接覆盖安装 V1.3.2，保留现有存档，请勿先卸载或清除应用数据。为与 73 共存，V1.2 及更早版本需独立安装，不继承旧存档。V1.3 之后沿用同一包名和签名。\n\n以下整合 V1.3 以来的新增内容和修复，已经领取的球员不会重复发放。\n\n本次启动修复\n\n1. 修复 V1.3.1 更新后无法进入的问题。 修复启动时程序组件校验失败、提示本地存档启动失败的错误。已有存档不需要清除，可直接覆盖安装修复包继续使用。\n\n球员、培养与增能\n\n2. 补充七千余个完整特殊卡版本。 球员资料扩充至一万四千余个可用版本，历史补充不逐个展开姓名。\n\n3. 非普卡预置入库（BT、ST 等）。 新增且完整的特殊卡各预置一份，直接进入「球员」列表，可查看、培养和安排上场；普卡不自动赠送。\n\n4. 默认培养改用游戏原生推荐加点。 按各张卡的真实等级上限培养，使用游戏本身的推荐分配方式，不以另一套自行设计的加点代替原生推荐。\n\n5. 手动培养仍由你决定。 进入原有培养页面可以继续调整；之后手动保存的方案不会因重启重新套用默认加点。\n\n6. 固定一级与未解包卡分别处理。 已完整的周精选、欧冠周精选保留原本固定一级；未确定等级、技能或增能的占位卡暂不入库、不开放抽取，补齐后再加入。\n\n7. 领取与解约记录分别保存。 同一版本不因重开重复赠送，已解约球员不会重新出现，同卡不同副本分别培养和训练。\n\n8. 优化大量球员的列表与账户刷新。 减少重复整理、复制和压缩资料时的等待，保留完整名单、培养和训练结果；本次不通过截断名单或隐藏球员来提速。\n\n9. 修复自选附加增能闪退，调整两层选择。 使用自选增能代币后，先选择增能种类，再查看该种类真实可用的「+几」及对应配置；按当前选择刷新子列表，确认后才保存。\n\n10. 保留特殊增能的触发条件。 列表显示实际强度，条件说明沿用游戏资料；不会把不存在的强度组合冒充可用增能。\n\n11. 球员自带增能不可修改。 自选和随机训练只操作可训练的附加增能槽，不替换球员固有增能。\n\n12. 修复精准 +6 后无法有效自选的问题。 可以改选列表中真实存在的其他配置，确认后按所选配置的实际强度保存。\n\n13. 新增四项特殊技巧获取。 瞬发射门、百折不挠、强力抢断、进攻号手进入自选及随机技巧训练，使用游戏自带名称与说明。\n\n14. 普通技巧和特殊技巧均支持自选。 通过「球员训练 → 技能训练」操作，不额外打开遮挡画面的设置窗口。\n\n15. 修复技能保存与实战带入。 附加技巧与固有技巧分别保存，重启后继续使用；开赛读取对应副本的实际技巧，减少列表有技巧、实战无法触发的问题。\n\n16. 保留位置训练和其他培养结果。 修复部分升级、恢复加点时将已练位置等数据换回旧值的问题。\n\n卡池与新增教练\n\n17. 重做 BT／ST／Epic 分类卡池。 后排抽池只收录已确认的 BT、ST、Epic，统一每池最多 300 张，末池按实际人数显示，不用普卡或未解包卡凑数。\n\n18. 第一个卡池改为 newest。 集中本批最新且完整的 BT、ST、Epic，以及当期最新周精选、欧冠周精选；没有完整可用名单的分组暂不开放。\n\n19. newest 随后续数据更新换批。 上一批 BT、ST、Epic 转入后排对应分类池；旧周精选离开 newest，已拥有球员和 GP 签约目录继续保留。\n\n20. 卡池人数、查看全部与剩余次数统一。 抽取、十连、重置和已抽记录按各池保存，重开不会恢复已抽名额，也不会把其他池一起重置。\n\n21. 封面展示满级推荐加点后的代表卡。 每池选出同一评分条件下最强的三张卡作代表，展示名单与实际可抽成员对应。\n\n22. GP 签约提供完整可用目录。 不限于 BT、ST、Epic；普卡及其他已完整特殊卡仍可在对应签约位置查找。\n\n23. 补充四位增能教练的独立版本。 克洛普、齐沃、里卡多·罗德里格斯、槙野智章直接进入教练列表；同名不同版本分别保留。\n\n24. 按版本配置教练加成与心有灵犀。 克洛普为防守意识 +1、体力 +1；齐沃为地面传球 +1、空中传球 +1；里卡多·罗德里格斯为紧密控球 +1、平衡 +1；槙野智章为抢断 +1、进攻意识 +1。各自打法及两组心有灵犀按对应版本显示。\n\n25. 默认阿森纳队套换成阿根廷队套。 由斯卡洛尼执教，初始打法设为控球游戏，搭配梅西、阿尔瓦雷斯、迪马利亚、恩佐、德保罗、麦卡利斯特、罗梅罗、利桑德罗、萨内蒂、阿库尼亚和大马丁等球员。保留玩家自行修改的阵容与教练。\n\n26. 游戏主界面增加新内容配图轮播。 在原有横向滚动区域展示本次新教练及夸雷斯马、范德芬等新特殊球员，图片下方标注 Telegram 和 GitHub 发布地址，不自动弹窗遮挡操作。\n\n比赛与存档修复\n\n27. 修复 AI 组别完赛后没有积分的问题。 正常完赛累计本轮成绩，按条件晋组、留组或降组；查看页面和重启不会额外结算降组。\n\n28. 修复 AI 组别只能踢一场的问题。 完赛后可以继续准备下一场，一轮结束后按真实进度进入下一轮。\n\n29. 补上 AI 组别比赛历史。 保存实际对手、比分与时间，重启后仍可查看；同一场重复提交不重复累计成绩。\n\n30. 修复我的联赛主客场数据错位。 按实际主客身份带入自己的球员、教练、阵型、培养和技巧，避免作客时使用另一方资料。\n\n31. 修复主客场球衣选择。 自己与对手球衣分别处理，AI 默认球衣按球队实际可用款式选择，保留手动选择。\n\n32. 修复我的联赛更换球队。 确认换队后按新选择开始赛季，避免再次进入又退回旧球队。\n\n33. 保存个人及联赛统计。 正常完赛记录实际出场、进球和助攻；我的联赛进球榜、助攻榜包含我方和 AI 球员，重启继续保留已保存数据。\n\n34. 修复已定位的本地备份启动失败。 改善备份发布和重复启动时的处理，出错保留原存档及完整错误详情。\n\n35. 按完整卡片版本修正已核准队徽。 历史卡对应自身版本，不把球员当前效力球队统一套到所有卡片。\n\n界面、下载与公告\n\n36. 原生帧率菜单增加 90 帧/秒与 120 帧/秒。 字体、格式和选中方式与原菜单一致，选择可以保存。高画质下建议先试 90 帧，再按设备情况调整。\n\n37. 调整更新页文字和游戏字体。 缩小过大的标题、正文与进度字号，保留可滚动布局和正常按钮点击区域；移除额外字体覆盖。\n\n38. 下载失败自动重试并保留进度。 短暂断网、超时、断流后尝试继续；已完整资源校验后复用，需要补齐的文件才下载。\n\n39. 资源完整后支持离线游玩。 首次准备资源需联网，之后断网进入不再一直等待远程校验。\n\n40. 更新页、游戏通知与 GitHub 使用同一套完整公告。 下载／校验页面可阅读摘要并展开全部正文，断网也能查看；进入游戏后可点击右上角通知图标阅读，新公告显示未读提示，已读后保存状态，不反复弹窗。\n\n41. 增加统一发布与反馈入口。 Telegram：https://t.me/efootxi；GitHub：https://github.com/maxlzyver/efootxi；反馈邮箱：lzyuan666666@gmail.com。\n\n本批最新可抽球员\n\nnewest 特殊卡： 里卡多·夸雷斯马（31 级）、迪迪埃·德罗巴（34 级）、塞尔希奥·阿圭罗（32 级）、费尔南多·托雷斯（32 级）、蒂博·库尔图瓦（30 级）、米奇·范德芬（27 级）、韦斯利（33 级）。\n\n当期周精选，均固定 1 级： 乔丹·亨德森、伊斯科、马库斯·图拉姆、加布里埃尔·热苏斯、克里斯蒂安·罗梅罗、布鲁诺·吉马良斯、马捷·科瓦尔、镰田大地、杰雷米·多库、努诺·塔瓦雷斯、扬·迪奥曼德。\n\n其他本次补充资料包括马蒂亚斯·奥利韦拉、巴勃罗·罗萨里奥、伊森·平诺克、约尔丹·特泽、尤斯廷·德哈斯、丹尼尔·尼尔、米卡·马莫尔、安托万·门迪；里戈韦托·里瓦斯、戴维·贝茨、凯雷姆·德米尔巴伊；远藤航、亚历克西斯·麦卡利斯特等。完整版本可在球员列表或 GP 签约查看，这些资料分组不代表全部进入 newest。\n\n内容说明与反馈\n\n部分中国版原创 FP 及其他缺少兼容图片资源的卡，仍可能显示黑卡面或默认头像。部分国家队版本尚无可靠历史俱乐部归属资料，不会随意补一个队徽。未解包、资料不全或尚未核准的新内容暂不开放。新教练已入库，不以未经确认的球员组成冒充对应官方组合包。\n\n资源库为 GitHub。下载慢或失败时，请更换好用、稳定的梯子和更快的网络后重试。\n\n问题反馈请发至 lzyuan666666@gmail.com，附版本、机型、Android 版本、具体卡片、复现步骤及截图或录屏。",
+      "date": 1792252800,
+      "priority": 1,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver",
+      "link_list": [
+        {
+          "url": "https%3A%2F%2Ft.me%2Fefootxi",
+          "text": "Telegram 发布频道",
+          "use_qr": "NO"
+        },
+        {
+          "url": "https%3A%2F%2Fgithub.com%2Fmaxlzyver%2Fefootxi",
+          "text": "GitHub 正式项目",
+          "use_qr": "NO"
+        }
+      ]
+    },
+    {
+      "newsId": 130110,
+      "title": "V1.3.1 更新公告 · 增能、轮播与加载修复",
+      "body": "efootxi V1.3.1 更新公告\n\nefootxi 第一版基于 73@7othree 版本开发，已获得修改许可。后续版本由 maxlzyver 持续修改与维护。\n\n1. 修复自选增能闪退。 修复打开增能列表、进入强度选择和返回列表时的问题，随机增能仍可正常使用。\n\n2. 调整自选增能的加载方式。 先选择增能种类，再查看该种类实际可选的「+几」及对应版本；切换列表分步刷新，不一次挤出全部配置，确认后才保存结果。\n\n3. 继续保护球员自带增能。 自选和随机只操作可训练的附加槽，不改变固有增能，也不把一种增能的数值强行套到另一种增能上。\n\n4. 主界面轮播补充配图。 新球员、新教练使用图片展示，下方标注 Telegram 发布频道和 GitHub 项目地址。\n\n5. 初始阿根廷阵容改为控球游戏。 斯卡洛尼带队的默认阵容使用控球游戏打法；保留已经自行修改的阵容、教练与培养结果。\n\n6. 减少打开球员列表和训练时的等待。 优化大量球员资料在本地的整理和传送，保留全部球员、筛选结果和训练数据，不通过隐藏球员来提速。\n\n7. 更新页面直接展示公告。 下载、校验资源时即可阅读当前版本更新摘要，点击「展开完整公告」查看全部内容，断网也可以查看。\n\n8. 补齐游戏内更新通知。 通过右上角通知图标查看本次更新内容；新公告显示未读提示，阅读后保存已读状态，不自动弹窗打断操作。\n\n9. V1.3 玩家可保留存档覆盖安装。 本次沿用 V1.3 的包名和签名，可以继续与 73 共存；V1.2 及更早版本仍按独立安装处理，不继承旧存档。\n\nTelegram 发布频道：https://t.me/efootxi\n\nGitHub 正式项目：https://github.com/maxlzyver/efootxi\n\n问题反馈：lzyuan666666@gmail.com。请附版本、机型、具体球员卡、操作步骤及截图或录屏。\n\n资源托管在 GitHub。下载慢或失败时，请更换稳定可用的梯子和更快的网络后重试。已有完整资源会继续复用。",
+      "date": 1792252800,
+      "priority": 1,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver",
+      "link_list": [
+        {
+          "url": "https%3A%2F%2Ft.me%2Fefootxi",
+          "text": "Telegram 发布频道",
+          "use_qr": "NO"
+        },
+        {
+          "url": "https%3A%2F%2Fgithub.com%2Fmaxlzyver%2Fefootxi",
+          "text": "GitHub 正式项目",
+          "use_qr": "NO"
+        }
+      ]
+    },
+    {
+      "newsId": 130100,
+      "title": "V1.3 正式版 · 安装说明与发布入口",
+      "body": "升级说明：为了与 73 共存，V1.3 改用独立包名。本次不继承 V1.2 及更早版本的存档，需要重新开始。V1.3 之后沿用同一包名和签名，覆盖更新可以保留存档。\n\n首次安装后请联网准备资源，完成后可以离线游玩。公告只在点击右上角通知图标后查看，新内容有未读提示，阅读后消失。\n\nTelegram：https://t.me/efootxi\nGitHub：https://github.com/maxlzyver/efootxi\n反馈邮箱：lzyuan666666@gmail.com",
+      "date": 1792252800,
+      "priority": 1,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver",
+      "link_list": [
+        {
+          "url": "https%3A%2F%2Ft.me%2Fefootxi",
+          "text": "Telegram 发布频道",
+          "use_qr": "NO"
+        },
+        {
+          "url": "https%3A%2F%2Fgithub.com%2Fmaxlzyver%2Fefootxi",
+          "text": "GitHub 正式项目",
+          "use_qr": "NO"
+        }
+      ]
+    },
+    {
+      "newsId": 130101,
+      "title": "V1.3 更新公告（1/5）· 球员与原生推荐培养",
+      "body": "1. 补充七千余个完整特殊卡版本。 球员资料扩充至一万四千余个可用版本，历史补充不逐个展开姓名。\n\n2. 非普卡预置入库（BT、ST 等）。 新增且完整的特殊卡各预置一份，直接进入「球员」列表，可查看、培养和安排上场；普卡不自动赠送。\n\n3. 默认培养改用游戏原生推荐加点。 按各张卡的真实等级上限培养，使用游戏本身的推荐分配方式，不以另一套自行设计的加点代替原生推荐。\n\n4. 手动培养仍由你决定。 进入原有培养页面可以继续调整；之后手动保存的方案不会因重启重新套用默认加点。\n\n5. 固定一级与未解包卡分别处理。 已完整的周精选、欧冠周精选保留原本固定一级；未确定等级、技能或增能的占位卡暂不入库、不开放抽取，补齐后再加入。\n\n6. 领取与解约记录分别保存。 同一版本不因重开重复赠送，已解约球员不会重新出现，同卡不同副本分别培养和训练。\n\n7. 优化大量球员的列表与详情加载。 减少打开球员列表、进入详情和刷新训练结果时的重复处理，保留完整球员列表。",
+      "date": 1792252800,
+      "priority": 2,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130102,
+      "title": "V1.3 更新公告（2/5）· 附加增能与技巧训练",
+      "body": "8. 新增自选附加增能。 使用自选增能代币，先选择增能种类，再选择该种类可用的「+几」及对应版本，支持已确认的普通和特殊增能。\n\n9. 保留特殊增能的触发条件。 列表显示实际强度，条件说明沿用游戏资料；不会把不存在的强度组合冒充可用增能。\n\n10. 球员自带增能不可修改。 自选和随机训练只操作可训练的附加增能槽，不替换球员固有增能。\n\n11. 修复精准 +6 后无法有效自选的问题。 可以改选列表中真实存在的其他配置，确认后按所选配置的实际强度保存。\n\n12. 新增四项特殊技巧获取。 瞬发射门、百折不挠、强力抢断、进攻号手进入自选及随机技巧训练，使用游戏自带名称与说明。\n\n13. 普通技巧和特殊技巧均支持自选。 通过「球员训练 → 技能训练」操作，不额外打开遮挡画面的设置窗口。\n\n14. 修复技能保存与实战带入。 附加技巧与固有技巧分别保存，重启后继续使用；开赛读取对应副本的实际技巧，减少列表有技巧、实战无法触发的问题。\n\n15. 保留位置训练和其他培养结果。 修复部分升级、恢复加点时将已练位置等数据换回旧值的问题。",
+      "date": 1792252800,
+      "priority": 3,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130103,
+      "title": "V1.3 更新公告（3/5）· newest、分类卡池与新教练",
+      "body": "16. 重做 BT／ST／Epic 分类卡池。 后排抽池只收录已确认的 BT、ST、Epic，统一每池最多 300 张，末池按实际人数显示，不用普卡或未解包卡凑数。\n\n17. 第一个卡池改为 newest。 集中本批最新且完整的 BT、ST、Epic，以及当期最新周精选、欧冠周精选；没有完整可用名单的分组暂不开放。\n\n18. newest 随后续数据更新换批。 上一批 BT、ST、Epic 转入后排对应分类池；旧周精选离开 newest，已拥有球员和 GP 签约目录继续保留。\n\n19. 卡池人数、查看全部与剩余次数统一。 抽取、十连、重置和已抽记录按各池保存，重开不会恢复已抽名额，也不会把其他池一起重置。\n\n20. 封面展示满级推荐加点后的代表卡。 每池选出同一评分条件下最强的三张卡作代表，展示名单与实际可抽成员对应。\n\n21. GP 签约提供完整可用目录。 不限于 BT、ST、Epic；普卡及其他已完整特殊卡仍可在对应签约位置查找。\n\n22. 补充四位增能教练的独立版本。 克洛普、齐沃、里卡多·罗德里格斯、槙野智章直接进入教练列表；同名不同版本分别保留。\n\n23. 按版本配置教练加成与心有灵犀。 克洛普为防守意识 +1、体力 +1；齐沃为地面传球 +1、空中传球 +1；里卡多·罗德里格斯为紧密控球 +1、平衡 +1；槙野智章为抢断 +1、进攻意识 +1。各自打法及两组心有灵犀按对应版本显示。\n\n24. 默认阿森纳队套换成阿根廷队套。 由斯卡洛尼执教，搭配梅西、阿尔瓦雷斯、迪马利亚、恩佐、德保罗、麦卡利斯特、罗梅罗、利桑德罗、萨内蒂、阿库尼亚和大马丁等球员。\n\n25. 游戏主界面增加新内容轮播。 在原有横向滚动区域展示本次新教练和夸雷斯马、范德芬等新特殊球员，不放进下载页面，也不自动弹通知遮挡操作。",
+      "date": 1792252800,
+      "priority": 4,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130104,
+      "title": "V1.3 更新公告（4/5）· 比赛、球队与存档",
+      "body": "26. 修复 AI 组别完赛后没有积分的问题。 正常完赛累计本轮成绩，按条件晋组、留组或降组；查看页面和重启不会额外结算降组。\n\n27. 修复 AI 组别只能踢一场的问题。 完赛后可以继续准备下一场，一轮结束后按真实进度进入下一轮。\n\n28. 补上 AI 组别比赛历史。 保存实际对手、比分与时间，重启后仍可查看；同一场重复提交不重复累计成绩。\n\n29. 修复我的联赛主客场数据错位。 按实际主客身份带入自己的球员、教练、阵型、培养和技巧，避免作客时使用另一方资料。\n\n30. 修复主客场球衣选择。 自己与对手球衣分别处理，AI 默认球衣按球队实际可用款式选择，保留手动选择。\n\n31. 修复我的联赛更换球队。 确认换队后按新选择开始赛季，避免再次进入又退回旧球队。\n\n32. 保存个人及联赛统计。 正常完赛记录实际出场、进球和助攻；我的联赛进球榜、助攻榜包含我方和 AI 球员，重启继续保留已保存数据。\n\n33. 修复已定位的本地备份启动失败。 改善备份发布和重复启动时的处理，出错保留原存档及完整错误详情。\n\n34. 按完整卡片版本修正已核准队徽。 历史卡对应自身版本，不把球员当前效力球队统一套到所有卡片。",
+      "date": 1792252800,
+      "priority": 5,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130105,
+      "title": "V1.3 更新公告（5/5）· 帧率、界面、下载与通知",
+      "body": "35. 原生帧率菜单增加 90 帧/秒与 120 帧/秒。 字体、格式和选中方式与原菜单一致，选择可以保存。高画质下建议先试 90 帧，再按设备情况调整。\n\n36. 调整更新页文字和游戏字体。 缩小过大的标题、正文与进度字号，保留可滚动布局和正常按钮点击区域；移除额外字体覆盖。\n\n37. 下载失败自动重试并保留进度。 短暂断网、超时、断流后尝试继续；已完整资源校验后复用，需要补齐的文件才下载。\n\n38. 资源完整后支持离线游玩。 首次准备资源需联网，之后断网进入不再一直等待远程校验。\n\n39. 公告通过右上角通知图标查看。 新公告显示未读提示，阅读后消失，不再反复弹出通知窗口。\n\n40. 增加统一发布与反馈入口。 Telegram：https://t.me/efootxi；GitHub：https://github.com/maxlzyver/efootxi；反馈邮箱：lzyuan666666@gmail.com。",
+      "date": 1792252800,
+      "priority": 6,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130106,
+      "title": "本批 newest · 最新球员名单",
+      "body": "newest 特殊卡： 里卡多·夸雷斯马（31 级）、迪迪埃·德罗巴（34 级）、塞尔希奥·阿圭罗（32 级）、费尔南多·托雷斯（32 级）、蒂博·库尔图瓦（30 级）、米奇·范德芬（27 级）、韦斯利（33 级）。\n\n当期周精选，均固定 1 级： 乔丹·亨德森、伊斯科、马库斯·图拉姆、加布里埃尔·热苏斯、克里斯蒂安·罗梅罗、布鲁诺·吉马良斯、马捷·科瓦尔、镰田大地、杰雷米·多库、努诺·塔瓦雷斯、扬·迪奥曼德。\n\n其他本次补充资料包括马蒂亚斯·奥利韦拉、巴勃罗·罗萨里奥、伊森·平诺克、约尔丹·特泽、尤斯廷·德哈斯、丹尼尔·尼尔、米卡·马莫尔、安托万·门迪；里戈韦托·里瓦斯、戴维·贝茨、凯雷姆·德米尔巴伊；远藤航、亚历克西斯·麦卡利斯特等。完整版本可在球员列表或 GP 签约查看，这些资料分组不代表全部进入 newest。",
+      "date": 1792252800,
+      "priority": 7,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 120701,
+      "title": "本批球员入库记录 · 请以本机实际发放为准",
+      "body": "本次补充 7,271 个完整特殊卡版本，进入主「球员」列表并按原生推荐培养。普卡不自动赠送。\n\n本篇上方的已发放数量直接读取本机保存成功的领取记录，不以下载进度或数据库条目代替领取结果。已领取或解约的同一版本不因重开重复赠送。\n\n未完成的普通精选、BT、ST、Epic 占位卡暂不入库、不开放抽取。真实固定一级的周精选及欧冠周精选保留原有等级。\n\n10 月 19 日尚未完整的分组暂不开放；埃尔坎·巴戈特、Mitchell Baker 的候补版本继续等待技能或增能核准。",
+      "date": 1792252800,
+      "priority": 8,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130107,
+      "title": "新增教练（1/2）· 版本与两组心有灵犀",
+      "body": "尤尔根·克洛普 · 51 岁版本\n增能：防守意识 +1、体力 +1。\n打法：控球 63、快速反击 90、长传反击 72、外侧 57、长传 60、压上进攻 83。\n心有灵犀 1：2-Man Press A\n核心球员需要 Destroyer 风格，安排在 CMF（中前卫）；关键球员需要 Destroyer 风格，安排在 CMF（中前卫）。\n心有灵犀 2：Breakthrough Pass D\n核心球员需要 Creative Playmaker 风格，安排在 LWF（左边锋）／RWF（右边锋）；关键球员需要 Goal Poacher 风格，安排在 CF（中锋）。\n\n克里斯蒂安·齐沃 · 46 岁版本\n增能：地面传球 +1、空中传球 +1。\n打法：控球 51、快速反击 55、长传反击 70、外侧 90、长传 90、压上进攻 56。\n心有灵犀 1：Aggressive Centring A\n核心球员需要 Cross Specialist 风格，安排在 LMF（左前卫）／RMF（右前卫）；关键球员需要 Fox in the Box 风格，安排在 CF（中锋）。\n心有灵犀 2：1-2 Cut-in A\n核心球员需要 Creative Playmaker 风格，安排在 LMF（左前卫）／RMF（右前卫）；关键球员需要 Fox in the Box 风格，安排在 CF（中锋）。\n\n以上教练已直接进入教练列表。同名不同版本分开保存。选择符合要求的球员风格并放在对应位置，配合该版本教练，游戏会按实际比赛条件判断心有灵犀是否生效；完整效果以游戏内说明为准。未确认的官方中文名称不自行命名。",
+      "date": 1792252800,
+      "priority": 9,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130108,
+      "title": "新增教练（2/2）· 版本与两组心有灵犀",
+      "body": "里卡多·罗德里格斯 · 52 岁版本\n增能：紧密控球 +1、平衡 +1。\n打法：控球 88、快速反击 74、长传反击 67、外侧 64、长传 58、压上进攻 85。\n心有灵犀 1：Over-the-Top Pass A\n核心球员需要 Orchestrator 风格，安排在 DMF（后腰）；关键球员需要 Goal Poacher 风格，安排在 CF（中锋）。\n心有灵犀 2：Breakthrough Pass A\n核心球员需要 Creative Playmaker 风格，安排在 AMF（前腰）；关键球员需要 Goal Poacher 风格，安排在 CF（中锋）。\n\n槙野智章 · 39 岁版本\n增能：抢断 +1、进攻意识 +1。\n打法：控球 65、快速反击 85、长传反击 76、外侧 64、长传 59、压上进攻 88。\n心有灵犀 1：Over-the-Top Pass C\n核心球员需要 Build Up 风格，安排在 CB（中后卫）；关键球员需要 Prolific Winger 风格，安排在 LWF（左边锋）／RWF（右边锋）。\n心有灵犀 2：1-2 Cut-in B\n核心球员需要 Prolific Winger 风格，安排在 LWF（左边锋）／RWF（右边锋）；关键球员需要 Fox in the Box 风格，安排在 CF（中锋）。\n\n以上教练已直接进入教练列表。同名不同版本分开保存。选择符合要求的球员风格并放在对应位置，配合该版本教练，游戏会按实际比赛条件判断心有灵犀是否生效；完整效果以游戏内说明为准。未确认的官方中文名称不自行命名。",
+      "date": 1792252800,
+      "priority": 10,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    },
+    {
+      "newsId": 130109,
+      "title": "内容说明、下载网络与反馈",
+      "body": "部分中国版原创 FP 及其他缺少兼容图片资源的卡，仍可能显示黑卡面或默认头像。部分国家队版本尚无可靠历史俱乐部归属资料，不会随意补一个队徽。未解包、资料不全或尚未核准的新内容暂不开放。新教练已入库，不以未经确认的球员组成冒充对应官方组合包。\n\n资源库为 GitHub。下载慢或失败时，请更换好用、稳定的梯子和更快的网络后重试。\n\n问题反馈请发至 lzyuan666666@gmail.com，附版本、机型、Android 版本、具体卡片、复现步骤及截图或录屏。",
+      "date": 1792252800,
+      "priority": 11,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver",
+      "link_list": [
+        {
+          "url": "https%3A%2F%2Ft.me%2Fefootxi",
+          "text": "Telegram 发布频道",
+          "use_qr": "NO"
+        },
+        {
+          "url": "https%3A%2F%2Fgithub.com%2Fmaxlzyver%2Fefootxi",
+          "text": "GitHub 正式项目",
+          "use_qr": "NO"
+        }
+      ]
+    },
+    {
+      "newsId": 120399,
+      "title": "本地反馈信息",
+      "body": "查看本机最近的比赛处理与统计信息，便于反馈问题。",
+      "date": 1792252800,
+      "priority": 99,
+      "readFlag": "0",
+      "news_type": 1,
+      "frequency_type": "NONE",
+      "news_category": 1,
+      "banner_name": "",
+      "banner_text": "efootxi · maxlzyver"
+    }
+  ]
+}

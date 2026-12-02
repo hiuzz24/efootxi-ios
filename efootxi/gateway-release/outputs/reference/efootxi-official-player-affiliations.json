@@ -1,0 +1,10103 @@
+{
+  "schema": 2,
+  "inputs": {
+    "apk_sha256": "2e7319f028125bcceac972991ebd7f2cbff9f2c6656e0ff01926aa60a3dea5df",
+    "seed_sha256": "767da6e97f5dffeb19b48506dfdd72fc0cb22eae06f273983508256830b1ce21",
+    "project_base_sha256": "9f79d42a8263b68c33bcdceb0d66082ff1c9213a3c4731e333e3a3e03f126c5e",
+    "project_live_sha256": "461d750d4615c34f5b5c933ecf15a455f407c6db78ff0aef2a7dfda4b3a3f0de",
+    "official_base_sha256": "a8f00b4fa9683812632f63adf7e98f53960d8e3f5643aebc28b4b8dcf9d5358f",
+    "official_live_sha256": "65681a7d2932246a82f99d2f858e285afd7e4a4cc092ec840b9985846d45a5f9",
+    "national_club_audit": {
+      "official_live_sha256": "65681a7d2932246a82f99d2f858e285afd7e4a4cc092ec840b9985846d45a5f9",
+      "Player_sha256": "4a5ea6f7b01e9e560efb09d972227fa2a6d0dbf8d963a16d1205c5bb9bb2d7ee",
+      "PlayerAssignment_sha256": "58eb05b134276a106add5213c4d09feb0a7b5d79e59eab756cb52b5d13f187de",
+      "PlayerVariationDetail_sha256": "6a19e8175661018d9d35ed03e274275860dd9d9a43b23b179db6c9b208011056",
+      "Team_sha256": "4693430e95b8da544909f24ba17313a4737f03a9b6cb27b1cf15b0ee205cfaad"
+    },
+    "v17_rollback_policy_sha256": "a2fb86e10d97a7d2e78bed6dc825936f7f7b531be6394989a5b992b66ed2c20a"
+  },
+  "historical_nations": {
+    "65588": 13,
+    "65589": 16,
+    "65590": 7,
+    "71284": 8,
+    "71288": 21,
+    "71286": 10,
+    "71285": 9,
+    "66546": 12,
+    "65592": 31,
+    "66567": 36
+  },
+  "entries": {
+    "4522": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "7511": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "33185": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "34098": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          24
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "36627": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          269,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "38352": [
+      {
+        "old": [
+          377,
+          0
+        ],
+        "new": [
+          102,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "38439": [
+      {
+        "old": [
+          118,
+          0
+        ],
+        "new": [
+          118,
+          24
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "38491": [
+      {
+        "old": [
+          192,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "38779": [
+      {
+        "old": [
+          267,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "38858": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          323,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "39173": [
+      {
+        "old": [
+          192,
+          0
+        ],
+        "new": [
+          1249,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "40002": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          4148,
+          19
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "40122": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          197,
+          9
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "40323": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          111,
+          6063
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "40352": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "40525": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          238,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "40631": [
+      {
+        "old": [
+          4241,
+          0
+        ],
+        "new": [
+          1258,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "40725": [
+      {
+        "old": [
+          138,
+          0
+        ],
+        "new": [
+          138,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "40786": [
+      {
+        "old": [
+          389,
+          0
+        ],
+        "new": [
+          389,
+          1141
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "40875": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "41124": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          190,
+          21
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "42316": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          5062,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "42424": [
+      {
+        "old": [
+          396,
+          0
+        ],
+        "new": [
+          396,
+          11
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "42669": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          5738,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "43094": [
+      {
+        "old": [
+          4219,
+          0
+        ],
+        "new": [
+          4272,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "43135": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          24
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "43415": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          112,
+          18
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "43985": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "43989": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "44104": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          23
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "44379": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "44383": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "44676": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "44840": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "45356": [
+      {
+        "old": [
+          139,
+          0
+        ],
+        "new": [
+          139,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "45993": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "46637": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "46864": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          118,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "46866": [
+      {
+        "old": [
+          234,
+          0
+        ],
+        "new": [
+          125,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "46879": [
+      {
+        "old": [
+          1247,
+          0
+        ],
+        "new": [
+          1247,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47002": [
+      {
+        "old": [
+          6271,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "47051": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47190": [
+      {
+        "old": [
+          122,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "47215": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          193,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47286": [
+      {
+        "old": [
+          177,
+          0
+        ],
+        "new": [
+          177,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47287": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47522": [
+      {
+        "old": [
+          258,
+          0
+        ],
+        "new": [
+          258,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47529": [
+      {
+        "old": [
+          218,
+          0
+        ],
+        "new": [
+          218,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47543": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "47785": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          119,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47786": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          130,
+          6063
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "47787": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "57123": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          1945,
+          34
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "57133": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          32
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "57353": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          362,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "57433": [
+      {
+        "old": [
+          197,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "59547": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          113,
+          15
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "59766": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          197,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "59801": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          100,
+          9
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60059": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          173,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60238": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60241": [
+      {
+        "old": [
+          5738,
+          0
+        ],
+        "new": [
+          5738,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60380": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          107,
+          14
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60447": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60512": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "60928": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          116,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "61177": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          106,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "61525": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          49
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "61672": [
+      {
+        "old": [
+          2187,
+          0
+        ],
+        "new": [
+          116,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "63509": [
+      {
+        "old": [
+          197,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "100299": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          208,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "100620": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101028": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          179,
+          3
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101058": [
+      {
+        "old": [
+          128,
+          0
+        ],
+        "new": [
+          172,
+          7
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101076": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          102,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101097": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          119,
+          29
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101334": [
+      {
+        "old": [
+          197,
+          0
+        ],
+        "new": [
+          197,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101520": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "101615": [
+      {
+        "old": [
+          267,
+          0
+        ],
+        "new": [
+          0,
+          1058
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "102290": [
+      {
+        "old": [
+          258,
+          0
+        ],
+        "new": [
+          258,
+          1058
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "102526": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          21
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "102719": [
+      {
+        "old": [
+          128,
+          0
+        ],
+        "new": [
+          128,
+          13
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "102742": [
+      {
+        "old": [
+          195,
+          0
+        ],
+        "new": [
+          195,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "102901": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          130,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "103008": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "103120": [
+      {
+        "old": [
+          122,
+          0
+        ],
+        "new": [
+          119,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "103404": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "103551": [
+      {
+        "old": [
+          178,
+          0
+        ],
+        "new": [
+          178,
+          15
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "103613": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "103686": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          119,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "103845": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          15
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104204": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104226": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          109,
+          6
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104418": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          191,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "104485": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104612": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          130,
+          44
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104677": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          109,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104710": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          194,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "104717": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "104752": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          119,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "105297": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          179,
+          49
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "105985": [
+      {
+        "old": [
+          226,
+          0
+        ],
+        "new": [
+          226,
+          52
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "106636": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          106,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "106671": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          125,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "106791": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106957": [
+      {
+        "old": [
+          258,
+          0
+        ],
+        "new": [
+          258,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "107674": [
+      {
+        "old": [
+          196,
+          0
+        ],
+        "new": [
+          196,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "107949": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108069": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          119,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108192": [
+      {
+        "old": [
+          5741,
+          0
+        ],
+        "new": [
+          5741,
+          6063
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108200": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          108,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "108239": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108402": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          36
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108657": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          119,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108662": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108692": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "108696": [
+      {
+        "old": [
+          197,
+          0
+        ],
+        "new": [
+          197,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108751": [
+      {
+        "old": [
+          194,
+          0
+        ],
+        "new": [
+          194,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108931": [
+      {
+        "old": [
+          178,
+          0
+        ],
+        "new": [
+          178,
+          39
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108959": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "108984": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "109005": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "109128": [
+      {
+        "old": [
+          178,
+          0
+        ],
+        "new": [
+          104,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "109263": [
+      {
+        "old": [
+          122,
+          0
+        ],
+        "new": [
+          122,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "109364": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "109540": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          191,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "109849": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          49
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "109872": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          51
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110303": [
+      {
+        "old": [
+          263,
+          0
+        ],
+        "new": [
+          263,
+          24
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110530": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          21
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110608": [
+      {
+        "old": [
+          128,
+          0
+        ],
+        "new": [
+          386,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110626": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110638": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          100,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110644": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110718": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110784": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110794": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          101,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110815": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          108,
+          7
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110838": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "110902": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111096": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          125,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111207": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111252": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111280": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          172,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111450": [
+      {
+        "old": [
+          382,
+          0
+        ],
+        "new": [
+          382,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111484": [
+      {
+        "old": [
+          186,
+          0
+        ],
+        "new": [
+          186,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111486": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          273,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "111800": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111804": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "111986": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          109,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "112070": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          107,
+          3
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "112104": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          39
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "112218": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          116,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "112376": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "113283": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          273,
+          14
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "113284": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          116,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "113338": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          112,
+          11
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "113502": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          106,
+          6062
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "113677": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          4071,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "113960": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          32
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "113969": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          116,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "114110": [
+      {
+        "old": [
+          118,
+          0
+        ],
+        "new": [
+          118,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114457": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114506": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114566": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          109,
+          32
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114577": [
+      {
+        "old": [
+          382,
+          0
+        ],
+        "new": [
+          382,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114624": [
+      {
+        "old": [
+          124,
+          0
+        ],
+        "new": [
+          4219,
+          12
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114662": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          119,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114719": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          128,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114906": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "114975": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          109,
+          8
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "115079": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          17
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "115098": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "115228": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          207,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "115254": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          120,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "116018": [
+      {
+        "old": [
+          118,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "116136": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "116471": [
+      {
+        "old": [
+          196,
+          0
+        ],
+        "new": [
+          4151,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "116482": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          120,
+          12
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116541": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          120,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116543": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116575": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          109,
+          7
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116605": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          3
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116649": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          22
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116655": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116711": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116751": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          114,
+          7
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "116970": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117049": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          101,
+          45
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117087": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          102,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117613": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          39
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117709": [
+      {
+        "old": [
+          192,
+          0
+        ],
+        "new": [
+          192,
+          19
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117766": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          21
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117779": [
+      {
+        "old": [
+          377,
+          0
+        ],
+        "new": [
+          377,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117793": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117932": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          125,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "117991": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "118042": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "118136": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "118171": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          179,
+          12
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "118274": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          0,
+          10
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "118316": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "118444": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          124,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "118744": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          192,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "118750": [
+      {
+        "old": [
+          197,
+          0
+        ],
+        "new": [
+          105,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "119151": [
+      {
+        "old": [
+          234,
+          0
+        ],
+        "new": [
+          234,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119153": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          130,
+          6
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119700": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          273,
+          9
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119782": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          109,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119811": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119828": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          179,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119835": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          108,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119889": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          32
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "119907": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          44
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "120240": [
+      {
+        "old": [
+          382,
+          0
+        ],
+        "new": [
+          389,
+          44
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "120428": [
+      {
+        "old": [
+          4180,
+          0
+        ],
+        "new": [
+          4180,
+          15
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "120439": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          177,
+          15
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "121088": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          130,
+          29
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "121276": [
+      {
+        "old": [
+          4071,
+          0
+        ],
+        "new": [
+          4071,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "121864": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          52
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "122012": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "122264": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          121,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "122271": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          4219,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "122333": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          36
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "122460": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          53
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "122538": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          1589,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "122697": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          125,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "122728": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          327,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "123124": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          109,
+          30
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "123225": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          119,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "123745": [
+      {
+        "old": [
+          273,
+          0
+        ],
+        "new": [
+          273,
+          29
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "123749": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          193,
+          44
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "124029": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          186,
+          30
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "124266": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          1058
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "124839": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          172,
+          1099
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "125370": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          181,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "126046": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          102,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126300": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          197,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "126336": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126337": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126349": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          138,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126425": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          172,
+          53
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126517": [
+      {
+        "old": [
+          234,
+          0
+        ],
+        "new": [
+          234,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126570": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          4219,
+          12
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126624": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126673": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126689": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126720": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          265,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "126825": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          119,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126918": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          17
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "126925": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          102,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127038": [
+      {
+        "old": [
+          192,
+          0
+        ],
+        "new": [
+          192,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127069": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127160": [
+      {
+        "old": [
+          194,
+          0
+        ],
+        "new": [
+          194,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127206": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          327,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "127217": [
+      {
+        "old": [
+          377,
+          0
+        ],
+        "new": [
+          179,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127516": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127544": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127571": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          194,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "127617": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "127787": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          102,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "128022": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          28
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "128281": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          173,
+          50
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "128338": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          125,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "128774": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          52
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "128788": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          30
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "129369": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "129780": [
+      {
+        "old": [
+          4174,
+          0
+        ],
+        "new": [
+          4174,
+          53
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "129961": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1099
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "130202": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "130207": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "130319": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          22
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "131286": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "132156": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          382,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "132192": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          24
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "132518": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "132544": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          103,
+          49
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "132755": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          333,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "132756": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "132892": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          128,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "133108": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          396,
+          21
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133157": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133299": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133301": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          49
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133470": [
+      {
+        "old": [
+          234,
+          0
+        ],
+        "new": [
+          234,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133543": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133551": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          112,
+          39
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133653": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "133678": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "134758": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "134794": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          121,
+          6
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "134868": [
+      {
+        "old": [
+          128,
+          0
+        ],
+        "new": [
+          128,
+          39
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "134931": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "135017": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          4219,
+          45
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "135038": [
+      {
+        "old": [
+          208,
+          0
+        ],
+        "new": [
+          107,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "135067": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "135385": [
+      {
+        "old": [
+          261,
+          0
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "136044": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          106,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "136098": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          30
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "136184": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          179,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "136668": [
+      {
+        "old": [
+          377,
+          0
+        ],
+        "new": [
+          377,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "137924": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "137991": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "138000": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "138484": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          193,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "138488": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "138601": [
+      {
+        "old": [
+          226,
+          0
+        ],
+        "new": [
+          186,
+          9
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "138662": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          179,
+          45
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140051": [
+      {
+        "old": [
+          101,
+          0
+        ],
+        "new": [
+          101,
+          51
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140230": [
+      {
+        "old": [
+          197,
+          0
+        ],
+        "new": [
+          197,
+          29
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140260": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          106,
+          17
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140565": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          179,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140649": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          120,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "140703": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          107,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "140738": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140816": [
+      {
+        "old": [
+          389,
+          0
+        ],
+        "new": [
+          173,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140862": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          30
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "140940": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          102,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "141008": [
+      {
+        "old": [
+          382,
+          0
+        ],
+        "new": [
+          382,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "141038": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "141221": [
+      {
+        "old": [
+          327,
+          0
+        ],
+        "new": [
+          327,
+          15
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "141468": [
+      {
+        "old": [
+          118,
+          0
+        ],
+        "new": [
+          0,
+          32
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "141479": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          104,
+          5
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "141882": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          28
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142061": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          11
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142063": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142088": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          179,
+          34
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142128": [
+      {
+        "old": [
+          128,
+          0
+        ],
+        "new": [
+          128,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142147": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142159": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142211": [
+      {
+        "old": [
+          121,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "142212": [
+      {
+        "old": [
+          106,
+          0
+        ],
+        "new": [
+          120,
+          14
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142236": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142237": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          126,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142261": [
+      {
+        "old": [
+          258,
+          0
+        ],
+        "new": [
+          258,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142410": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          49
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142763": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142828": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          172,
+          15
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "142846": [
+      {
+        "old": [
+          177,
+          0
+        ],
+        "new": [
+          173,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "143266": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          116,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "143267": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "143418": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          21
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "143567": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          100,
+          45
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "143695": [
+      {
+        "old": [
+          274,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "144438": [
+      {
+        "old": [
+          126,
+          0
+        ],
+        "new": [
+          108,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "144440": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          23
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "146017": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "146396": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "146650": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          103,
+          22
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "146990": [
+      {
+        "old": [
+          130,
+          0
+        ],
+        "new": [
+          130,
+          29
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147076": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147234": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          106,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "147235": [
+      {
+        "old": [
+          5985,
+          0
+        ],
+        "new": [
+          5985,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147290": [
+      {
+        "old": [
+          172,
+          0
+        ],
+        "new": [
+          172,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147458": [
+      {
+        "old": [
+          107,
+          0
+        ],
+        "new": [
+          107,
+          9
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147706": [
+      {
+        "old": [
+          192,
+          0
+        ],
+        "new": [
+          192,
+          19
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147895": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          193,
+          49
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "147950": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          273,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "147955": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          103,
+          8
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "148101": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          16
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "148172": [
+      {
+        "old": [
+          112,
+          0
+        ],
+        "new": [
+          114,
+          8
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "151692": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          259,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "151794": [
+      {
+        "old": [
+          125,
+          0
+        ],
+        "new": [
+          125,
+          45
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "151855": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          191,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "152458": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          51
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "152928": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "153137": [
+      {
+        "old": [
+          191,
+          0
+        ],
+        "new": [
+          4071,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "153467": [
+      {
+        "old": [
+          377,
+          0
+        ],
+        "new": [
+          100,
+          36
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "154863": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          107,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "155214": [
+      {
+        "old": [
+          4219,
+          0
+        ],
+        "new": [
+          4219,
+          50
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "155460": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          111,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "157015": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          389,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "157339": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          8
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "158568": [
+      {
+        "old": [
+          113,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "158740": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "159320": [
+      {
+        "old": [
+          114,
+          0
+        ],
+        "new": [
+          114,
+          6
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "159401": [
+      {
+        "old": [
+          102,
+          0
+        ],
+        "new": [
+          102,
+          10
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "159480": [
+      {
+        "old": [
+          218,
+          0
+        ],
+        "new": [
+          103,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "161232": [
+      {
+        "old": [
+          377,
+          0
+        ],
+        "new": [
+          377,
+          48
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "162114": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "162163": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "163006": [
+      {
+        "old": [
+          173,
+          0
+        ],
+        "new": [
+          173,
+          5
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "164893": [
+      {
+        "old": [
+          120,
+          0
+        ],
+        "new": [
+          120,
+          29
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "164926": [
+      {
+        "old": [
+          100,
+          0
+        ],
+        "new": [
+          100,
+          15
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "165060": [
+      {
+        "old": [
+          119,
+          0
+        ],
+        "new": [
+          119,
+          12
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "165696": [
+      {
+        "old": [
+          108,
+          0
+        ],
+        "new": [
+          108,
+          7
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "166254": [
+      {
+        "old": [
+          213,
+          0
+        ],
+        "new": [
+          173,
+          32
+        ],
+        "basis": [
+          "exact_official_club_theme",
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "166570": [
+      {
+        "old": [
+          193,
+          0
+        ],
+        "new": [
+          102,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "167997": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          124,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "170378": [
+      {
+        "old": [
+          179,
+          0
+        ],
+        "new": [
+          179,
+          17
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "170711": [
+      {
+        "old": [
+          192,
+          0
+        ],
+        "new": [
+          125,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "174082": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "174084": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "174094": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "174935": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "177907": [
+      {
+        "old": [
+          6057,
+          0
+        ],
+        "new": [
+          126,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "180222": [
+      {
+        "old": [
+          6201,
+          0
+        ],
+        "new": [
+          0,
+          0
+        ],
+        "basis": [
+          "official_base_player_without_club_assignment"
+        ]
+      }
+    ],
+    "8422710": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          40
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8445912": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8449162": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1550
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8450333": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1040
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8490848": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1059
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8491365": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8493682": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1550
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8495018": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          35
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8496089": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1051
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8497300": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1040
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8497535": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          35
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8497736": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          4
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8499207": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          35
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8499259": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          5440
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8499782": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          20
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8500094": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1550
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8500670": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          31
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8500826": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1067
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8501191": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1550
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8502998": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1051
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8504862": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          20
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8505299": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8506718": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1040
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8507352": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          40
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8507358": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          40
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8507627": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          40
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8508301": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          5440
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8509720": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          5440
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8510736": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          31
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8511840": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1040
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8514718": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          20
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8515503": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          35
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8517033": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1044
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8517328": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1174
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8517594": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1051
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8522285": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1051
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8526690": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          35
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8527000": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1550
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8529257": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8529478": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8531454": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8531874": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1051
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8532321": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1044
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8533526": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1174
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8545623": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1051
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8546444": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          35
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8549875": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          38
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "8553484": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          1184
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "16840711": [
+      {
+        "old": [
+          22708,
+          0
+        ],
+        "new": [
+          17730,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "16878336": [
+      {
+        "old": [
+          17873,
+          0
+        ],
+        "new": [
+          18288,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "50374711": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          49205
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "50437598": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          49207
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "50454108": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          49205
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "50458508": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          49204
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83943203": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81954
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83943213": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81952
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83943384": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81958
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83945840": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          82971
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83947805": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          82960
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83988837": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81958
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83996637": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          82960
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83996679": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81955
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "83999521": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81958
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84000040": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81952
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84000956": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          87982
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84005969": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81952
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84006535": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81955
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84008413": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81956
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84009312": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          82960
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84012495": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          88059
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84012975": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81955
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84014505": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          82964
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84028168": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          81954
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "84043095": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          82971
+        ],
+        "basis": [
+          "unique_exact_national_assignment"
+        ]
+      }
+    ],
+    "88041461025056": [
+      {
+        "old": [
+          0,
+          0
+        ],
+        "new": [
+          0,
+          5752
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "89068226588798": [
+      {
+        "old": [
+          109,
+          8
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105644183011418": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183011672": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183011744": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183056215": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183100933": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183110606": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183116804": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183116808": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183117482": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183121804": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644183127923": [
+      {
+        "old": [
+          65588,
+          0
+        ],
+        "new": [
+          0,
+          65588
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451446371": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451446976": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451473463": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451488964": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451491814": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451495335": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451546694": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451552860": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451560174": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451566150": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644451566265": [
+      {
+        "old": [
+          65589,
+          0
+        ],
+        "new": [
+          0,
+          65589
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719906661": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719926379": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719927300": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719930651": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719968441": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719977449": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719977481": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719981461": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719985057": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719985067": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644719991996": [
+      {
+        "old": [
+          65590,
+          0
+        ],
+        "new": [
+          0,
+          65590
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988423854": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988446446": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988446454": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988447612": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988456124": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988464481": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988464493": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988464494": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988466476": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988467419": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105644988467422": [
+      {
+        "old": [
+          71284,
+          0
+        ],
+        "new": [
+          0,
+          71284
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256783500": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256850008": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256866596": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256866597": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256866611": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256866612": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256872552": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256882209": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256893066": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256893069": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645256893071": [
+      {
+        "old": [
+          71288,
+          0
+        ],
+        "new": [
+          0,
+          71288
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525325599": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328529": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328531": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328532": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328533": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328534": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328535": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328536": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328537": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328541": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645525328548": [
+      {
+        "old": [
+          71286,
+          0
+        ],
+        "new": [
+          0,
+          71286
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793654732": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793755338": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793755340": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793755342": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793755347": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793755348": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105645793755349": [
+      {
+        "old": [
+          71285,
+          0
+        ],
+        "new": [
+          0,
+          71285
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062087494": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062089107": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062103119": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062155455": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062159424": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062166489": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062166492": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062179989": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062188563": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062188571": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646062197256": [
+      {
+        "old": [
+          66546,
+          0
+        ],
+        "new": [
+          0,
+          66546
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330524663": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330535687": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330535689": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330537504": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330538469": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330543503": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330601026": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330601173": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330608286": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330614320": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646330623637": [
+      {
+        "old": [
+          65592,
+          0
+        ],
+        "new": [
+          0,
+          65592
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646598951862": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646598972543": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646598974026": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646598977504": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599019034": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599019037": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599036543": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599037434": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599039132": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599039571": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105646599039603": [
+      {
+        "old": [
+          66567,
+          0
+        ],
+        "new": [
+          0,
+          66567
+        ],
+        "basis": [
+          "exact_official_national_theme"
+        ]
+      }
+    ],
+    "105655658655067": [
+      {
+        "old": [
+          327,
+          9
+        ],
+        "new": [
+          0,
+          9
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105683039160133": [
+      {
+        "old": [
+          109,
+          5
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105702366490750": [
+      {
+        "old": [
+          109,
+          8
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105752563913708": [
+      {
+        "old": [
+          101,
+          16
+        ],
+        "new": [
+          0,
+          16
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105752563943847": [
+      {
+        "old": [
+          173,
+          16
+        ],
+        "new": [
+          0,
+          16
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105761153855711": [
+      {
+        "old": [
+          108,
+          7
+        ],
+        "new": [
+          173,
+          7
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "105768133204752": [
+      {
+        "old": [
+          5985,
+          14
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "remove_non_club_placeholder"
+        ]
+      }
+    ],
+    "105775380957221": [
+      {
+        "old": [
+          108,
+          7
+        ],
+        "new": [
+          0,
+          7
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105779675902175": [
+      {
+        "old": [
+          108,
+          7
+        ],
+        "new": [
+          173,
+          7
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "105790681702179": [
+      {
+        "old": [
+          1945,
+          34
+        ],
+        "new": [
+          103,
+          34
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "105792023879459": [
+      {
+        "old": [
+          1945,
+          34
+        ],
+        "new": [
+          103,
+          34
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "105848932274075": [
+      {
+        "old": [
+          114,
+          6
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105849200707397": [
+      {
+        "old": [
+          109,
+          5
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105849469120638": [
+      {
+        "old": [
+          109,
+          8
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105850005925672": [
+      {
+        "old": [
+          103,
+          10
+        ],
+        "new": [
+          0,
+          10
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105850542852841": [
+      {
+        "old": [
+          119,
+          29
+        ],
+        "new": [
+          0,
+          29
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105850542893322": [
+      {
+        "old": [
+          109,
+          29
+        ],
+        "new": [
+          0,
+          29
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105850811297844": [
+      {
+        "old": [
+          108,
+          45
+        ],
+        "new": [
+          0,
+          45
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105851079679755": [
+      {
+        "old": [
+          4941,
+          1031
+        ],
+        "new": [
+          0,
+          1031
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105851079682634": [
+      {
+        "old": [
+          1493,
+          1031
+        ],
+        "new": [
+          0,
+          1031
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105851079745145": [
+      {
+        "old": [
+          1493,
+          1031
+        ],
+        "new": [
+          0,
+          1031
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105851348171352": [
+      {
+        "old": [
+          168,
+          5752
+        ],
+        "new": [
+          0,
+          5752
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105851348193896": [
+      {
+        "old": [
+          4948,
+          5752
+        ],
+        "new": [
+          0,
+          5752
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105851348214410": [
+      {
+        "old": [
+          6041,
+          5752
+        ],
+        "new": [
+          0,
+          5752
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105859401166632": [
+      {
+        "old": [
+          103,
+          10
+        ],
+        "new": [
+          0,
+          10
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105866112118910": [
+      {
+        "old": [
+          109,
+          8
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105866380552607": [
+      {
+        "old": [
+          101,
+          5
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105866648987766": [
+      {
+        "old": [
+          108,
+          10
+        ],
+        "new": [
+          0,
+          10
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105866649005150": [
+      {
+        "old": [
+          102,
+          5
+        ],
+        "new": [
+          0,
+          5
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105866649017104": [
+      {
+        "old": [
+          5985,
+          14
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "remove_non_club_placeholder"
+        ]
+      }
+    ],
+    "105874165182687": [
+      {
+        "old": [
+          108,
+          7
+        ],
+        "new": [
+          0,
+          7
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "105899666447703": [
+      {
+        "old": [
+          5738,
+          50
+        ],
+        "new": [
+          0,
+          50
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106653701749501": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          103,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106723494968891": [
+      {
+        "old": [
+          103,
+          0
+        ],
+        "new": [
+          120,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106726447777829": [
+      {
+        "old": [
+          108,
+          7
+        ],
+        "new": [
+          0,
+          7
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106733963950845": [
+      {
+        "old": [
+          109,
+          0
+        ],
+        "new": [
+          103,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106734500753192": [
+      {
+        "old": [
+          103,
+          10
+        ],
+        "new": [
+          0,
+          10
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106735037717188": [
+      {
+        "old": [
+          103,
+          14
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106737722036725": [
+      {
+        "old": [
+          130,
+          14
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106737722044542": [
+      {
+        "old": [
+          109,
+          8
+        ],
+        "new": [
+          0,
+          8
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106738258909413": [
+      {
+        "old": [
+          109,
+          14
+        ],
+        "new": [
+          0,
+          14
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106741480168208": [
+      {
+        "old": [
+          5985,
+          14
+        ],
+        "new": [
+          127,
+          14
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106746580415858": [
+      {
+        "old": [
+          109,
+          10
+        ],
+        "new": [
+          119,
+          10
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106748996323135": [
+      {
+        "old": [
+          378,
+          0
+        ],
+        "new": [
+          204,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106757854755138": [
+      {
+        "old": [
+          108,
+          7
+        ],
+        "new": [
+          0,
+          7
+        ],
+        "basis": [
+          "retire_cached_v17_club"
+        ]
+      }
+    ],
+    "106762955019322": [
+      {
+        "old": [
+          118,
+          0
+        ],
+        "new": [
+          247,
+          0
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106763223426410": [
+      {
+        "old": [
+          173,
+          1058
+        ],
+        "new": [
+          4071,
+          1058
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ],
+    "106783624536797": [
+      {
+        "old": [
+          22425,
+          45
+        ],
+        "new": [
+          6041,
+          45
+        ],
+        "basis": [
+          "exact_official_club_theme"
+        ]
+      }
+    ]
+  },
+  "official_countries": {
+    "105907719683713": 10
+  },
+  "national_club_assignments": {},
+  "club_leagues": {
+    "106": 113,
+    "396": 113,
+    "104": 113,
+    "1589": 113,
+    "100": 113,
+    "173": 113,
+    "103": 113,
+    "177": 113,
+    "389": 113,
+    "107": 113,
+    "4183": 113,
+    "386": 113,
+    "179": 113,
+    "101": 113,
+    "4180": 113,
+    "102": 113,
+    "178": 113,
+    "382": 113,
+    "377": 113,
+    "4071": 113,
+    "190": 116,
+    "4219": 116,
+    "234": 116,
+    "4914": 116,
+    "119": 116,
+    "121": 116,
+    "4229": 116,
+    "120": 116,
+    "333": 116,
+    "123": 116,
+    "1919": 116,
+    "186": 116,
+    "323": 116,
+    "124": 116,
+    "122": 116,
+    "125": 116,
+    "4234": 116,
+    "327": 116,
+    "4237": 116,
+    "320": 116,
+    "264": 119,
+    "111": 119,
+    "196": 119,
+    "258": 119,
+    "4145": 119,
+    "263": 119,
+    "195": 119,
+    "108": 119,
+    "259": 119,
+    "370": 119,
+    "109": 119,
+    "172": 119,
+    "362": 119,
+    "267": 119,
+    "110": 119,
+    "366": 119,
+    "361": 119,
+    "194": 119,
+    "265": 119,
+    "260": 119,
+    "213": 122,
+    "182": 122,
+    "413": 122,
+    "114": 122,
+    "4211": 122,
+    "4213": 122,
+    "1329": 122,
+    "420": 122,
+    "218": 122,
+    "212": 122,
+    "180": 122,
+    "414": 122,
+    "403": 122,
+    "181": 122,
+    "112": 122,
+    "217": 122,
+    "221": 122,
+    "113": 122,
+    "244": 125,
+    "338": 125,
+    "245": 125,
+    "242": 125,
+    "256": 125,
+    "352": 125,
+    "116": 125,
+    "346": 125,
+    "250": 125,
+    "251": 125,
+    "243": 125,
+    "344": 125,
+    "351": 125,
+    "117": 125,
+    "247": 125,
+    "255": 125,
+    "118": 125,
+    "345": 125,
+    "1974": 128,
+    "2387": 128,
+    "1804": 128,
+    "5028": 128,
+    "2388": 128,
+    "1979": 128,
+    "192": 128,
+    "2380": 128,
+    "4082": 128,
+    "5845": 128,
+    "5844": 128,
+    "191": 128,
+    "193": 128,
+    "5633": 128,
+    "2383": 128,
+    "2391": 128,
+    "1944": 128,
+    "1976": 128,
+    "5145": 149,
+    "1937": 149,
+    "2453": 149,
+    "274": 149,
+    "1245": 149,
+    "5767": 149,
+    "136": 149,
+    "1246": 149,
+    "1248": 149,
+    "1249": 149,
+    "2459": 149,
+    "137": 149,
+    "1247": 149,
+    "1255": 149,
+    "1254": 149,
+    "1930": 149,
+    "1931": 149,
+    "4108": 149,
+    "1250": 149,
+    "1252": 149,
+    "2719": 152,
+    "4995": 152,
+    "2536": 152,
+    "2727": 152,
+    "5046": 152,
+    "2538": 152,
+    "2726": 152,
+    "4997": 152,
+    "1241": 152,
+    "1242": 152,
+    "5659": 152,
+    "1926": 152,
+    "5454": 152,
+    "138": 152,
+    "2730": 152,
+    "1236": 152,
+    "5366": 152,
+    "5657": 152,
+    "1243": 152,
+    "139": 152,
+    "1922": 152,
+    "1244": 152,
+    "1237": 152,
+    "1240": 152,
+    "1929": 152,
+    "1927": 152,
+    "2722": 152,
+    "1238": 152,
+    "1239": 152,
+    "2717": 152,
+    "161": 266,
+    "146": 266,
+    "147": 266,
+    "149": 266,
+    "150": 266,
+    "151": 266,
+    "148": 266,
+    "2372": 266,
+    "163": 266,
+    "152": 266,
+    "153": 266,
+    "155": 266,
+    "156": 266,
+    "157": 266,
+    "158": 266,
+    "1881": 266,
+    "168": 266,
+    "159": 266,
+    "169": 266,
+    "2373": 266,
+    "144": 269,
+    "5592": 269,
+    "4101": 269,
+    "160": 269,
+    "145": 269,
+    "167": 269,
+    "5842": 269,
+    "1880": 269,
+    "6092": 269,
+    "162": 269,
+    "166": 269,
+    "164": 269,
+    "165": 269,
+    "4105": 269,
+    "154": 269,
+    "1270": 269,
+    "5670": 269,
+    "170": 269,
+    "171": 269,
+    "5723": 269,
+    "2553": 287,
+    "2544": 287,
+    "2707": 287,
+    "2546": 287,
+    "5980": 287,
+    "2208": 287,
+    "1256": 287,
+    "2191": 287,
+    "2192": 287,
+    "2209": 287,
+    "2548": 287,
+    "2541": 287,
+    "2699": 287,
+    "2545": 287,
+    "2551": 287,
+    "2709": 287,
+    "205": 337,
+    "378": 337,
+    "4192": 337,
+    "176": 337,
+    "202": 337,
+    "4194": 337,
+    "5624": 337,
+    "6069": 337,
+    "395": 337,
+    "383": 337,
+    "388": 337,
+    "208": 337,
+    "399": 337,
+    "201": 337,
+    "398": 337,
+    "1909": 337,
+    "1327": 337,
+    "105": 337,
+    "387": 337,
+    "203": 337,
+    "379": 337,
+    "1760": 337,
+    "207": 337,
+    "4365": 337,
+    "363": 340,
+    "4260": 340,
+    "4276": 340,
+    "4146": 340,
+    "5644": 340,
+    "4247": 340,
+    "4249": 340,
+    "2187": 340,
+    "266": 340,
+    "2523": 340,
+    "4272": 340,
+    "4395": 340,
+    "261": 340,
+    "4302": 340,
+    "4988": 340,
+    "359": 340,
+    "1765": 340,
+    "357": 340,
+    "4308": 340,
+    "5895": 340,
+    "4147": 340,
+    "364": 340,
+    "4206": 343,
+    "4201": 343,
+    "1330": 343,
+    "4123": 343,
+    "4212": 343,
+    "415": 343,
+    "211": 343,
+    "412": 343,
+    "219": 343,
+    "1328": 343,
+    "216": 343,
+    "5685": 343,
+    "407": 343,
+    "418": 343,
+    "4370": 343,
+    "4372": 343,
+    "215": 343,
+    "5099": 343,
+    "4228": 346,
+    "337": 346,
+    "336": 346,
+    "2320": 346,
+    "4379": 346,
+    "4220": 346,
+    "237": 346,
+    "240": 346,
+    "4230": 346,
+    "1362": 346,
+    "4218": 346,
+    "4241": 346,
+    "235": 346,
+    "4377": 346,
+    "317": 346,
+    "4232": 346,
+    "4141": 346,
+    "2517": 346,
+    "4233": 346,
+    "238": 346,
+    "1706": 473,
+    "4937": 473,
+    "1228": 473,
+    "1957": 473,
+    "1956": 473,
+    "4962": 473,
+    "1950": 473,
+    "4938": 473,
+    "4964": 473,
+    "1955": 473,
+    "1958": 473,
+    "4965": 473,
+    "5361": 476,
+    "5820": 476,
+    "273": 476,
+    "5354": 476,
+    "130": 476,
+    "197": 476,
+    "1995": 476,
+    "2625": 476,
+    "1945": 476,
+    "5821": 476,
+    "5962": 476,
+    "5353": 476,
+    "1230": 476,
+    "5203": 476,
+    "6081": 476,
+    "5204": 476,
+    "5356": 476,
+    "5202": 476,
+    "1219": 518,
+    "1220": 518,
+    "2621": 518,
+    "2365": 518,
+    "5317": 518,
+    "1221": 518,
+    "1222": 518,
+    "131": 518,
+    "132": 518,
+    "1987": 518,
+    "1986": 518,
+    "1985": 518,
+    "2071": 549,
+    "5237": 549,
+    "5225": 549,
+    "2067": 549,
+    "2069": 549,
+    "2066": 549,
+    "1208": 549,
+    "5224": 549,
+    "1207": 549,
+    "1832": 549,
+    "2070": 549,
+    "5226": 549,
+    "5422": 566,
+    "5195": 566,
+    "5191": 566,
+    "269": 566,
+    "2009": 566,
+    "5221": 566,
+    "1196": 566,
+    "1200": 566,
+    "1195": 566,
+    "2019": 566,
+    "5217": 566,
+    "174": 566,
+    "5220": 566,
+    "2013": 566,
+    "5194": 566,
+    "1197": 566,
+    "6067": 566,
+    "2010": 566,
+    "2285": 576,
+    "5210": 576,
+    "2194": 576,
+    "5208": 576,
+    "5207": 576,
+    "2193": 576,
+    "2210": 576,
+    "2653": 576,
+    "2195": 576,
+    "2284": 576,
+    "5370": 576,
+    "1258": 576,
+    "2654": 576,
+    "2657": 576,
+    "5371": 576,
+    "2361": 576,
+    "5373": 576,
+    "1257": 576,
+    "2650": 576,
+    "2651": 576,
+    "5395": 585,
+    "5829": 585,
+    "5404": 585,
+    "5675": 585,
+    "1493": 585,
+    "6087": 585,
+    "6243": 585,
+    "5600": 585,
+    "4941": 585,
+    "5394": 585,
+    "5401": 585,
+    "5403": 585,
+    "4175": 585,
+    "5416": 585,
+    "5402": 585,
+    "6242": 585,
+    "2454": 588,
+    "5143": 588,
+    "1935": 588,
+    "1936": 588,
+    "2506": 588,
+    "5142": 588,
+    "1933": 588,
+    "2451": 588,
+    "2468": 588,
+    "2450": 588,
+    "5973": 588,
+    "5139": 588,
+    "5768": 588,
+    "2465": 588,
+    "5048": 588,
+    "5911": 588,
+    "5433": 588,
+    "2452": 588,
+    "2460": 588,
+    "5137": 588,
+    "4166": 603,
+    "4163": 603,
+    "4156": 603,
+    "4160": 603,
+    "5742": 603,
+    "4165": 603,
+    "4157": 603,
+    "4148": 603,
+    "4161": 603,
+    "4158": 603,
+    "5061": 603,
+    "4151": 603,
+    "4159": 603,
+    "4150": 603,
+    "5737": 603,
+    "4164": 603,
+    "4152": 603,
+    "5903": 603,
+    "4162": 603,
+    "5739": 603,
+    "5832": 603,
+    "4155": 603,
+    "5741": 603,
+    "5736": 603,
+    "4153": 603,
+    "6084": 603,
+    "5740": 603,
+    "4154": 603,
+    "5062": 603,
+    "5738": 603,
+    "5835": 635,
+    "5972": 635,
+    "5778": 635,
+    "5782": 635,
+    "5787": 635,
+    "5779": 635,
+    "5793": 635,
+    "5804": 635,
+    "5788": 635,
+    "6091": 635,
+    "5801": 635,
+    "5833": 635,
+    "5800": 635,
+    "5786": 635,
+    "5971": 635,
+    "5795": 635,
+    "5802": 635,
+    "5785": 635,
+    "5803": 635,
+    "5776": 635,
+    "5794": 635,
+    "5798": 635,
+    "5783": 635,
+    "5780": 635,
+    "5913": 694,
+    "282": 694,
+    "5918": 694,
+    "5915": 694,
+    "5923": 694,
+    "5912": 694,
+    "281": 694,
+    "5924": 694,
+    "279": 694,
+    "4174": 694,
+    "5914": 694,
+    "5135": 694,
+    "6295": 759,
+    "6208": 759,
+    "6207": 759,
+    "6113": 759,
+    "6200": 759,
+    "6112": 759,
+    "6041": 759,
+    "6201": 759,
+    "6205": 759,
+    "6204": 759,
+    "6203": 759,
+    "4948": 759,
+    "6264": 777,
+    "6274": 777,
+    "6259": 777,
+    "6266": 777,
+    "6257": 777,
+    "6262": 777,
+    "6270": 777,
+    "6275": 777,
+    "6258": 777,
+    "6268": 777,
+    "6271": 777,
+    "6261": 777,
+    "6269": 777,
+    "6265": 777,
+    "6263": 777,
+    "6276": 777,
+    "5319": 65542,
+    "5235": 65542,
+    "5229": 65542,
+    "394": 65542,
+    "204": 65542,
+    "253": 65542,
+    "349": 65542,
+    "5086": 65542,
+    "246": 65542,
+    "126": 65542,
+    "128": 65542,
+    "5878": 65542,
+    "226": 65542,
+    "4200": 65542,
+    "4968": 65542,
+    "4225": 65542,
+    "1600": 65542,
+    "210": 65542,
+    "2616": 65542,
+    "4252": 65542,
+    "328": 65542,
+    "2188": 65542,
+    "268": 65542,
+    "5954": 65542,
+    "319": 65542,
+    "5652": 65542,
+    "22580": 65543,
+    "2614": 65542,
+    "1996": 65542,
+    "21983": 65543,
+    "22259": 65543,
+    "1989": 65542,
+    "20558": 65543,
+    "16543": 65543,
+    "21975": 65543,
+    "17725": 65543,
+    "21338": 65543,
+    "22049": 65543,
+    "1782": 65550,
+    "18951": 65543,
+    "22577": 65543,
+    "22060": 65543,
+    "22422": 65543,
+    "21517": 65543,
+    "1700": 65550,
+    "22428": 65543,
+    "1264": 65550,
+    "1775": 65550,
+    "22153": 65543,
+    "5397": 65543,
+    "5965": 65543,
+    "21778": 65543,
+    "2643": 65543,
+    "22159": 65543,
+    "6202": 65543,
+    "6206": 65543,
+    "22425": 65543,
+    "22573": 65543,
+    "22157": 65543
+  }
+}

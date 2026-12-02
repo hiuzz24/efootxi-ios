@@ -1,0 +1,3949 @@
+{
+  "version": 80,
+  "source": "dt870_mobile_and.cpk native Team.bin + CompetitionEntry.bin + CompetitionUnit.bin",
+  "team_to_competition": {
+    "106": 113,
+    "396": 113,
+    "104": 113,
+    "1589": 113,
+    "100": 113,
+    "173": 113,
+    "103": 113,
+    "177": 113,
+    "389": 113,
+    "107": 113,
+    "4183": 113,
+    "386": 113,
+    "179": 113,
+    "101": 113,
+    "4180": 113,
+    "102": 113,
+    "178": 113,
+    "382": 113,
+    "377": 113,
+    "4071": 113,
+    "190": 116,
+    "4219": 116,
+    "234": 116,
+    "4914": 116,
+    "119": 116,
+    "121": 116,
+    "4229": 116,
+    "120": 116,
+    "333": 116,
+    "123": 116,
+    "1919": 116,
+    "186": 116,
+    "323": 116,
+    "124": 116,
+    "122": 116,
+    "125": 116,
+    "4234": 116,
+    "327": 116,
+    "4237": 116,
+    "320": 116,
+    "264": 119,
+    "111": 119,
+    "196": 119,
+    "258": 119,
+    "4145": 119,
+    "263": 119,
+    "195": 119,
+    "108": 119,
+    "259": 119,
+    "370": 119,
+    "109": 119,
+    "172": 119,
+    "362": 119,
+    "267": 119,
+    "110": 119,
+    "366": 119,
+    "361": 119,
+    "194": 119,
+    "265": 119,
+    "260": 119,
+    "213": 122,
+    "182": 122,
+    "413": 122,
+    "114": 122,
+    "4211": 122,
+    "4213": 122,
+    "1329": 122,
+    "420": 122,
+    "218": 122,
+    "212": 122,
+    "180": 122,
+    "414": 122,
+    "403": 122,
+    "181": 122,
+    "112": 122,
+    "217": 122,
+    "221": 122,
+    "113": 122,
+    "244": 125,
+    "338": 125,
+    "245": 125,
+    "242": 125,
+    "256": 125,
+    "352": 125,
+    "116": 125,
+    "346": 125,
+    "250": 125,
+    "251": 125,
+    "243": 125,
+    "344": 125,
+    "351": 125,
+    "117": 125,
+    "247": 125,
+    "255": 125,
+    "118": 125,
+    "345": 125,
+    "1974": 128,
+    "2387": 128,
+    "1804": 128,
+    "5028": 128,
+    "2388": 128,
+    "1979": 128,
+    "192": 128,
+    "2380": 128,
+    "4082": 128,
+    "5845": 128,
+    "5844": 128,
+    "191": 128,
+    "193": 128,
+    "5633": 128,
+    "2383": 128,
+    "2391": 128,
+    "1944": 128,
+    "1976": 128,
+    "5145": 149,
+    "1937": 149,
+    "2453": 149,
+    "274": 149,
+    "1245": 149,
+    "5767": 149,
+    "136": 149,
+    "1246": 149,
+    "1248": 149,
+    "1249": 149,
+    "2459": 149,
+    "137": 149,
+    "1247": 149,
+    "1255": 149,
+    "1254": 149,
+    "1930": 149,
+    "1931": 149,
+    "4108": 149,
+    "1250": 149,
+    "1252": 149,
+    "2719": 152,
+    "4995": 152,
+    "2536": 152,
+    "2727": 152,
+    "5046": 152,
+    "2538": 152,
+    "2726": 152,
+    "4997": 152,
+    "1241": 152,
+    "1242": 152,
+    "5659": 152,
+    "1926": 152,
+    "5454": 152,
+    "138": 152,
+    "2730": 152,
+    "1236": 152,
+    "5366": 152,
+    "5657": 152,
+    "1243": 152,
+    "139": 152,
+    "1922": 152,
+    "1244": 152,
+    "1237": 152,
+    "1240": 152,
+    "1929": 152,
+    "1927": 152,
+    "2722": 152,
+    "1238": 152,
+    "1239": 152,
+    "2717": 152,
+    "161": 266,
+    "146": 266,
+    "147": 266,
+    "149": 266,
+    "150": 266,
+    "151": 266,
+    "148": 266,
+    "2372": 266,
+    "163": 266,
+    "152": 266,
+    "153": 266,
+    "155": 266,
+    "156": 266,
+    "157": 266,
+    "158": 266,
+    "1881": 266,
+    "168": 266,
+    "159": 266,
+    "169": 266,
+    "2373": 266,
+    "144": 269,
+    "5592": 269,
+    "4101": 269,
+    "160": 269,
+    "145": 269,
+    "167": 269,
+    "5842": 269,
+    "1880": 269,
+    "6092": 269,
+    "162": 269,
+    "166": 269,
+    "164": 269,
+    "165": 269,
+    "4105": 269,
+    "154": 269,
+    "1270": 269,
+    "5670": 269,
+    "170": 269,
+    "171": 269,
+    "5723": 269,
+    "2553": 287,
+    "2544": 287,
+    "2707": 287,
+    "2546": 287,
+    "5980": 287,
+    "2208": 287,
+    "1256": 287,
+    "2191": 287,
+    "2192": 287,
+    "2209": 287,
+    "2548": 287,
+    "2541": 287,
+    "2699": 287,
+    "2545": 287,
+    "2551": 287,
+    "2709": 287,
+    "4206": 343,
+    "4201": 343,
+    "1330": 343,
+    "4123": 343,
+    "4212": 343,
+    "415": 343,
+    "211": 343,
+    "412": 343,
+    "219": 343,
+    "1328": 343,
+    "216": 343,
+    "5685": 343,
+    "407": 343,
+    "418": 343,
+    "4370": 343,
+    "4372": 343,
+    "215": 343,
+    "5099": 343,
+    "1706": 473,
+    "4937": 473,
+    "1228": 473,
+    "1957": 473,
+    "1956": 473,
+    "4962": 473,
+    "1950": 473,
+    "4938": 473,
+    "4964": 473,
+    "1955": 473,
+    "1958": 473,
+    "4965": 473,
+    "5361": 476,
+    "5820": 476,
+    "273": 476,
+    "5354": 476,
+    "130": 476,
+    "197": 476,
+    "1995": 476,
+    "2625": 476,
+    "1945": 476,
+    "5821": 476,
+    "5962": 476,
+    "5353": 476,
+    "1230": 476,
+    "5203": 476,
+    "6081": 476,
+    "5204": 476,
+    "5356": 476,
+    "5202": 476,
+    "1219": 518,
+    "1220": 518,
+    "2621": 518,
+    "2365": 518,
+    "5317": 518,
+    "1221": 518,
+    "1222": 518,
+    "131": 518,
+    "132": 518,
+    "1987": 518,
+    "1986": 518,
+    "1985": 518,
+    "2071": 549,
+    "5237": 549,
+    "5225": 549,
+    "2067": 549,
+    "2069": 549,
+    "2066": 549,
+    "1208": 549,
+    "5224": 549,
+    "1207": 549,
+    "1832": 549,
+    "2070": 549,
+    "5226": 549,
+    "5422": 566,
+    "5195": 566,
+    "5191": 566,
+    "269": 566,
+    "2009": 566,
+    "5221": 566,
+    "1196": 566,
+    "1200": 566,
+    "1195": 566,
+    "2019": 566,
+    "5217": 566,
+    "174": 566,
+    "5220": 566,
+    "2013": 566,
+    "5194": 566,
+    "1197": 566,
+    "6067": 566,
+    "2010": 566,
+    "2285": 576,
+    "5210": 576,
+    "2194": 576,
+    "5208": 576,
+    "5207": 576,
+    "2193": 576,
+    "2210": 576,
+    "2653": 576,
+    "2195": 576,
+    "2284": 576,
+    "5370": 576,
+    "1258": 576,
+    "2654": 576,
+    "2657": 576,
+    "5371": 576,
+    "2361": 576,
+    "5373": 576,
+    "1257": 576,
+    "2650": 576,
+    "2651": 576,
+    "5395": 585,
+    "5829": 585,
+    "5404": 585,
+    "5675": 585,
+    "1493": 585,
+    "6087": 585,
+    "6243": 585,
+    "5600": 585,
+    "4941": 585,
+    "5394": 585,
+    "5401": 585,
+    "5403": 585,
+    "4175": 585,
+    "5416": 585,
+    "5402": 585,
+    "6242": 585,
+    "4166": 603,
+    "4163": 603,
+    "4156": 603,
+    "4160": 603,
+    "5742": 603,
+    "4165": 603,
+    "4157": 603,
+    "4148": 603,
+    "4161": 603,
+    "4158": 603,
+    "5061": 603,
+    "4151": 603,
+    "4159": 603,
+    "4150": 603,
+    "5737": 603,
+    "4164": 603,
+    "4152": 603,
+    "5903": 603,
+    "4162": 603,
+    "5739": 603,
+    "5832": 603,
+    "4155": 603,
+    "5741": 603,
+    "5736": 603,
+    "4153": 603,
+    "6084": 603,
+    "5740": 603,
+    "4154": 603,
+    "5062": 603,
+    "5738": 603,
+    "5835": 635,
+    "5972": 635,
+    "5778": 635,
+    "5782": 635,
+    "5787": 635,
+    "5779": 635,
+    "5793": 635,
+    "5804": 635,
+    "5788": 635,
+    "6091": 635,
+    "5801": 635,
+    "5833": 635,
+    "5800": 635,
+    "5786": 635,
+    "5971": 635,
+    "5795": 635,
+    "5802": 635,
+    "5785": 635,
+    "5803": 635,
+    "5776": 635,
+    "5794": 635,
+    "5798": 635,
+    "5783": 635,
+    "5780": 635,
+    "5913": 694,
+    "282": 694,
+    "5918": 694,
+    "5915": 694,
+    "5923": 694,
+    "5912": 694,
+    "281": 694,
+    "5924": 694,
+    "279": 694,
+    "4174": 694,
+    "5914": 694,
+    "5135": 694,
+    "6202": 759,
+    "6208": 759,
+    "6207": 759,
+    "6113": 759,
+    "6200": 759,
+    "6112": 759,
+    "6206": 759,
+    "6041": 759,
+    "6201": 759,
+    "6205": 759,
+    "6204": 759,
+    "6203": 759,
+    "4948": 759,
+    "6264": 777,
+    "6259": 777,
+    "6266": 777,
+    "6257": 777,
+    "6262": 777,
+    "6270": 777,
+    "6272": 777,
+    "6258": 777,
+    "6268": 777,
+    "6271": 777,
+    "6261": 777,
+    "6269": 777,
+    "6267": 777,
+    "6265": 777,
+    "6260": 777,
+    "6263": 777,
+    "205": 337,
+    "378": 337,
+    "4192": 337,
+    "176": 337,
+    "202": 337,
+    "4194": 337,
+    "5624": 337,
+    "6069": 337,
+    "395": 337,
+    "383": 337,
+    "388": 337,
+    "208": 337,
+    "399": 337,
+    "201": 337,
+    "398": 337,
+    "1909": 337,
+    "1327": 337,
+    "105": 337,
+    "387": 337,
+    "203": 337,
+    "379": 337,
+    "1760": 337,
+    "207": 337,
+    "4365": 337,
+    "363": 340,
+    "4260": 340,
+    "4276": 340,
+    "4146": 340,
+    "5644": 340,
+    "4247": 340,
+    "4249": 340,
+    "2187": 340,
+    "266": 340,
+    "2523": 340,
+    "4272": 340,
+    "4395": 340,
+    "261": 340,
+    "4302": 340,
+    "4988": 340,
+    "359": 340,
+    "1765": 340,
+    "357": 340,
+    "4308": 340,
+    "5895": 340,
+    "4147": 340,
+    "364": 340,
+    "4228": 346,
+    "337": 346,
+    "336": 346,
+    "2320": 346,
+    "4379": 346,
+    "4220": 346,
+    "237": 346,
+    "240": 346,
+    "4230": 346,
+    "1362": 346,
+    "4218": 346,
+    "4241": 346,
+    "235": 346,
+    "4377": 346,
+    "317": 346,
+    "4232": 346,
+    "4141": 346,
+    "2517": 346,
+    "4233": 346,
+    "238": 346,
+    "2454": 588,
+    "5143": 588,
+    "1935": 588,
+    "1936": 588,
+    "2506": 588,
+    "5142": 588,
+    "1933": 588,
+    "2451": 588,
+    "2468": 588,
+    "2450": 588,
+    "5973": 588,
+    "5139": 588,
+    "5768": 588,
+    "2465": 588,
+    "5048": 588,
+    "5911": 588,
+    "5433": 588,
+    "2452": 588,
+    "2460": 588,
+    "5137": 588
+  },
+  "competitions": {
+    "113": {
+      "competition_id": 113,
+      "name": "English League",
+      "team_count": 20,
+      "team_ids": [
+        106,
+        396,
+        104,
+        1589,
+        100,
+        173,
+        103,
+        177,
+        389,
+        107,
+        4183,
+        386,
+        179,
+        101,
+        4180,
+        102,
+        178,
+        382,
+        377,
+        4071
+      ],
+      "teams": [
+        {
+          "team_id": 106,
+          "name": "Newcastle WB",
+          "short": "NEW"
+        },
+        {
+          "team_id": 396,
+          "name": "Sunderland RWB",
+          "short": "SUN"
+        },
+        {
+          "team_id": 104,
+          "name": "Leeds W",
+          "short": "LEE"
+        },
+        {
+          "team_id": 1589,
+          "name": "Hull OB",
+          "short": "HUL"
+        },
+        {
+          "team_id": 100,
+          "name": "Manchester United",
+          "short": "MUN"
+        },
+        {
+          "team_id": 173,
+          "name": "Manchester B",
+          "short": "MNB"
+        },
+        {
+          "team_id": 103,
+          "name": "Liverpool R",
+          "short": "LIV"
+        },
+        {
+          "team_id": 177,
+          "name": "Everton B",
+          "short": "EVE"
+        },
+        {
+          "team_id": 389,
+          "name": "Nottingham RW",
+          "short": "NHR"
+        },
+        {
+          "team_id": 107,
+          "name": "Aston RB",
+          "short": "ASN"
+        },
+        {
+          "team_id": 4183,
+          "name": "Coventry B",
+          "short": "COV"
+        },
+        {
+          "team_id": 386,
+          "name": "Ipswich BW",
+          "short": "IPS"
+        },
+        {
+          "team_id": 179,
+          "name": "Tottenham WB",
+          "short": "TOT"
+        },
+        {
+          "team_id": 101,
+          "name": "Arsenal FC",
+          "short": "ARS"
+        },
+        {
+          "team_id": 4180,
+          "name": "Brentford RW",
+          "short": "BRE"
+        },
+        {
+          "team_id": 102,
+          "name": "Chelsea B",
+          "short": "CHE"
+        },
+        {
+          "team_id": 178,
+          "name": "Fulham W",
+          "short": "FUL"
+        },
+        {
+          "team_id": 382,
+          "name": "Crystal Palace RB",
+          "short": "CRY"
+        },
+        {
+          "team_id": 377,
+          "name": "Brighton WB",
+          "short": "BRG"
+        },
+        {
+          "team_id": 4071,
+          "name": "Bournemouth RB",
+          "short": "BOU"
+        }
+      ]
+    },
+    "116": {
+      "competition_id": 116,
+      "name": "Italian League",
+      "team_count": 20,
+      "team_ids": [
+        190,
+        4219,
+        234,
+        4914,
+        119,
+        121,
+        4229,
+        120,
+        333,
+        123,
+        1919,
+        186,
+        323,
+        124,
+        122,
+        125,
+        4234,
+        327,
+        4237,
+        320
+      ],
+      "teams": [
+        {
+          "team_id": 190,
+          "name": "Udinese Calcio",
+          "short": "UDI"
+        },
+        {
+          "team_id": 4219,
+          "name": "Como 1907",
+          "short": "CMO"
+        },
+        {
+          "team_id": 234,
+          "name": "Atalanta BC",
+          "short": "ATA"
+        },
+        {
+          "team_id": 4914,
+          "name": "Monza RB",
+          "short": "MOB"
+        },
+        {
+          "team_id": 119,
+          "name": "Internazionale Milano",
+          "short": "INT"
+        },
+        {
+          "team_id": 121,
+          "name": "AC Milan",
+          "short": "MIL"
+        },
+        {
+          "team_id": 4229,
+          "name": "Venezia ANV",
+          "short": "VNZ"
+        },
+        {
+          "team_id": 120,
+          "name": "Piemonte BN",
+          "short": "PIE"
+        },
+        {
+          "team_id": 333,
+          "name": "Torino FC",
+          "short": "TOR"
+        },
+        {
+          "team_id": 123,
+          "name": "Parma Calcio 1913",
+          "short": "PAR"
+        },
+        {
+          "team_id": 1919,
+          "name": "Sassuolo NV",
+          "short": "SAS"
+        },
+        {
+          "team_id": 186,
+          "name": "Bologna RB",
+          "short": "BOL"
+        },
+        {
+          "team_id": 323,
+          "name": "Genova RB",
+          "short": "GEN"
+        },
+        {
+          "team_id": 124,
+          "name": "Firenze V",
+          "short": "FIR"
+        },
+        {
+          "team_id": 122,
+          "name": "S.S. Lazio",
+          "short": "LAZ"
+        },
+        {
+          "team_id": 125,
+          "name": "Roma GR",
+          "short": "ROM"
+        },
+        {
+          "team_id": 4234,
+          "name": "Frosinone GA",
+          "short": "FRO"
+        },
+        {
+          "team_id": 327,
+          "name": "Napoli A",
+          "short": "NAP"
+        },
+        {
+          "team_id": 4237,
+          "name": "Lecce GR",
+          "short": "LEC"
+        },
+        {
+          "team_id": 320,
+          "name": "Cagliari RB",
+          "short": "CAG"
+        }
+      ]
+    },
+    "119": {
+      "competition_id": 119,
+      "name": "Spanish League",
+      "team_count": 20,
+      "team_ids": [
+        264,
+        111,
+        196,
+        258,
+        4145,
+        263,
+        195,
+        108,
+        259,
+        370,
+        109,
+        172,
+        362,
+        267,
+        110,
+        366,
+        361,
+        194,
+        265,
+        260
+      ],
+      "teams": [
+        {
+          "team_id": 264,
+          "name": "Santander VB",
+          "short": "SAV"
+        },
+        {
+          "team_id": 111,
+          "name": "La Coruña AB",
+          "short": "LAC"
+        },
+        {
+          "team_id": 196,
+          "name": "Vasco Gipuzkoa AB",
+          "short": "VCG"
+        },
+        {
+          "team_id": 258,
+          "name": "Bilbao BR",
+          "short": "BIL"
+        },
+        {
+          "team_id": 4145,
+          "name": "Álava AB",
+          "short": "ALV"
+        },
+        {
+          "team_id": 263,
+          "name": "Pamplona RA",
+          "short": "PAM"
+        },
+        {
+          "team_id": 195,
+          "name": "Vigo AB",
+          "short": "VIG"
+        },
+        {
+          "team_id": 108,
+          "name": "FC Barcelona",
+          "short": "BAR"
+        },
+        {
+          "team_id": 259,
+          "name": "Llobregat AB",
+          "short": "LLO"
+        },
+        {
+          "team_id": 370,
+          "name": "Vallecas BR",
+          "short": "VAS"
+        },
+        {
+          "team_id": 109,
+          "name": "Madrid Chamartin B",
+          "short": "MDC"
+        },
+        {
+          "team_id": 172,
+          "name": "Madrid Rosas RB",
+          "short": "MDR"
+        },
+        {
+          "team_id": 362,
+          "name": "Getafe A",
+          "short": "GET"
+        },
+        {
+          "team_id": 267,
+          "name": "Villarreal A",
+          "short": "VIL"
+        },
+        {
+          "team_id": 110,
+          "name": "Valencia BN",
+          "short": "VLC"
+        },
+        {
+          "team_id": 366,
+          "name": "Levante RA",
+          "short": "LEV"
+        },
+        {
+          "team_id": 361,
+          "name": "Elche BV",
+          "short": "ELC"
+        },
+        {
+          "team_id": 194,
+          "name": "Sevilla Triana VB",
+          "short": "SET"
+        },
+        {
+          "team_id": 265,
+          "name": "Sevilla Nervión BR",
+          "short": "SEN"
+        },
+        {
+          "team_id": 260,
+          "name": "Málaga AB",
+          "short": "MAL"
+        }
+      ]
+    },
+    "122": {
+      "competition_id": 122,
+      "name": "Ligue 1 McDonald’s",
+      "team_count": 18,
+      "team_ids": [
+        213,
+        182,
+        413,
+        114,
+        4211,
+        4213,
+        1329,
+        420,
+        218,
+        212,
+        180,
+        414,
+        403,
+        181,
+        112,
+        217,
+        221,
+        113
+      ],
+      "teams": [
+        {
+          "team_id": 213,
+          "name": "LOSC Lille",
+          "short": "LIL"
+        },
+        {
+          "team_id": 182,
+          "name": "RC Lens",
+          "short": "RCL"
+        },
+        {
+          "team_id": 413,
+          "name": "Havre AC",
+          "short": "HAC"
+        },
+        {
+          "team_id": 114,
+          "name": "Paris Saint-Germain",
+          "short": "PSG"
+        },
+        {
+          "team_id": 4211,
+          "name": "Paris FC",
+          "short": "PFC"
+        },
+        {
+          "team_id": 4213,
+          "name": "RC Strasbourg Alsace",
+          "short": "RCS"
+        },
+        {
+          "team_id": 1329,
+          "name": "Stade Brestois 29",
+          "short": "SB"
+        },
+        {
+          "team_id": 420,
+          "name": "ESTAC Troyes",
+          "short": "TRO"
+        },
+        {
+          "team_id": 218,
+          "name": "Stade Rennais FC",
+          "short": "REN"
+        },
+        {
+          "team_id": 212,
+          "name": "Le Mans FC",
+          "short": "LM"
+        },
+        {
+          "team_id": 180,
+          "name": "AJ Auxerre",
+          "short": "AJA"
+        },
+        {
+          "team_id": 414,
+          "name": "FC Lorient",
+          "short": "FCL"
+        },
+        {
+          "team_id": 403,
+          "name": "Angers SCO",
+          "short": "SCO"
+        },
+        {
+          "team_id": 181,
+          "name": "Olympique Lyonnais",
+          "short": "OL"
+        },
+        {
+          "team_id": 112,
+          "name": "AS Monaco",
+          "short": "ASM"
+        },
+        {
+          "team_id": 217,
+          "name": "OGC Nice",
+          "short": "OGC"
+        },
+        {
+          "team_id": 221,
+          "name": "Toulouse FC",
+          "short": "TFC"
+        },
+        {
+          "team_id": 113,
+          "name": "Olympique de Marseille",
+          "short": "OM"
+        }
+      ]
+    },
+    "125": {
+      "competition_id": 125,
+      "name": "VriendenLoterij Eredivisie",
+      "team_count": 18,
+      "team_ids": [
+        244,
+        338,
+        245,
+        242,
+        256,
+        352,
+        116,
+        346,
+        250,
+        251,
+        243,
+        344,
+        351,
+        117,
+        247,
+        255,
+        118,
+        345
+      ],
+      "teams": [
+        {
+          "team_id": 244,
+          "name": "FC Groningen",
+          "short": "GRO"
+        },
+        {
+          "team_id": 338,
+          "name": "SC Cambuur Leeuwarden",
+          "short": "CLW"
+        },
+        {
+          "team_id": 245,
+          "name": "sc Heerenveen",
+          "short": "HEE"
+        },
+        {
+          "team_id": 242,
+          "name": "AZ",
+          "short": "AZ"
+        },
+        {
+          "team_id": 256,
+          "name": "PEC Zwolle",
+          "short": "PEC"
+        },
+        {
+          "team_id": 352,
+          "name": "Telstar",
+          "short": "TEL"
+        },
+        {
+          "team_id": 116,
+          "name": "Ajax",
+          "short": "AJA"
+        },
+        {
+          "team_id": 346,
+          "name": "Go Ahead Eagles",
+          "short": "GAE"
+        },
+        {
+          "team_id": 250,
+          "name": "FC Twente",
+          "short": "TWE"
+        },
+        {
+          "team_id": 251,
+          "name": "FC Utrecht",
+          "short": "UTR"
+        },
+        {
+          "team_id": 243,
+          "name": "ADO Den Haag",
+          "short": "ADO"
+        },
+        {
+          "team_id": 344,
+          "name": "Excelsior Rotterdam",
+          "short": "EXC"
+        },
+        {
+          "team_id": 351,
+          "name": "Sparta Rotterdam",
+          "short": "SPA"
+        },
+        {
+          "team_id": 117,
+          "name": "Feyenoord",
+          "short": "FEY"
+        },
+        {
+          "team_id": 247,
+          "name": "N.E.C. Nijmegen",
+          "short": "NEC"
+        },
+        {
+          "team_id": 255,
+          "name": "Willem II Tilburg",
+          "short": "WIL"
+        },
+        {
+          "team_id": 118,
+          "name": "PSV",
+          "short": "PSV"
+        },
+        {
+          "team_id": 345,
+          "name": "Fortuna Sittard",
+          "short": "FOR"
+        }
+      ]
+    },
+    "128": {
+      "competition_id": 128,
+      "name": "Liga Portugal Betclic",
+      "team_count": 18,
+      "team_ids": [
+        1974,
+        2387,
+        1804,
+        5028,
+        2388,
+        1979,
+        192,
+        2380,
+        4082,
+        5845,
+        5844,
+        191,
+        193,
+        5633,
+        2383,
+        2391,
+        1944,
+        1976
+      ],
+      "teams": [
+        {
+          "team_id": 1974,
+          "name": "Sporting Braga",
+          "short": "BRA"
+        },
+        {
+          "team_id": 2387,
+          "name": "Gil Vicente FC",
+          "short": "GIL"
+        },
+        {
+          "team_id": 1804,
+          "name": "Vitória SC",
+          "short": "GUI"
+        },
+        {
+          "team_id": 5028,
+          "name": "FC Famalicão",
+          "short": "FAM"
+        },
+        {
+          "team_id": 2388,
+          "name": "Moreirense FC",
+          "short": "MOR"
+        },
+        {
+          "team_id": 1979,
+          "name": "Rio Ave FC",
+          "short": "RAV"
+        },
+        {
+          "team_id": 192,
+          "name": "FC Porto",
+          "short": "POR"
+        },
+        {
+          "team_id": 2380,
+          "name": "FC Arouca",
+          "short": "ARO"
+        },
+        {
+          "team_id": 4082,
+          "name": "Académico de Viseu FC",
+          "short": "ACV"
+        },
+        {
+          "team_id": 5845,
+          "name": "FC Alverca",
+          "short": "ALV"
+        },
+        {
+          "team_id": 5844,
+          "name": "CF Estrela da Amadora",
+          "short": "ETL"
+        },
+        {
+          "team_id": 191,
+          "name": "SL Benfica",
+          "short": "SLB"
+        },
+        {
+          "team_id": 193,
+          "name": "Sporting CP",
+          "short": "SCP"
+        },
+        {
+          "team_id": 5633,
+          "name": "Casa Pia AC",
+          "short": "CPI"
+        },
+        {
+          "team_id": 2383,
+          "name": "GD Estoril Praia",
+          "short": "EST"
+        },
+        {
+          "team_id": 2391,
+          "name": "CD Santa Clara",
+          "short": "STA"
+        },
+        {
+          "team_id": 1944,
+          "name": "CD Nacional",
+          "short": "NAC"
+        },
+        {
+          "team_id": 1976,
+          "name": "CS Marítimo",
+          "short": "MAR"
+        }
+      ]
+    },
+    "149": {
+      "competition_id": 149,
+      "name": "Brasileirão Betano",
+      "team_count": 20,
+      "team_ids": [
+        5145,
+        1937,
+        2453,
+        274,
+        1245,
+        5767,
+        136,
+        1246,
+        1248,
+        1249,
+        2459,
+        137,
+        1247,
+        1255,
+        1254,
+        1930,
+        1931,
+        4108,
+        1250,
+        1252
+      ],
+      "teams": [
+        {
+          "team_id": 5145,
+          "name": "Clube do Remo",
+          "short": "CLR"
+        },
+        {
+          "team_id": 1937,
+          "name": "EC Vitória",
+          "short": "VIT"
+        },
+        {
+          "team_id": 2453,
+          "name": "EC Bahia",
+          "short": "BAH"
+        },
+        {
+          "team_id": 274,
+          "name": "Cruzeiro EC",
+          "short": "CRU"
+        },
+        {
+          "team_id": 1245,
+          "name": "Minas Gerais PB",
+          "short": "MGP"
+        },
+        {
+          "team_id": 5767,
+          "name": "Mirassol FC",
+          "short": "MIR"
+        },
+        {
+          "team_id": 136,
+          "name": "CR Vasco da Gama",
+          "short": "VAS"
+        },
+        {
+          "team_id": 1246,
+          "name": "Botafogo FR",
+          "short": "BOT"
+        },
+        {
+          "team_id": 1248,
+          "name": "CR Flamengo",
+          "short": "FLA"
+        },
+        {
+          "team_id": 1249,
+          "name": "Fluminense FC",
+          "short": "FLU"
+        },
+        {
+          "team_id": 2459,
+          "name": "Red Bull Bragantino",
+          "short": "RBB"
+        },
+        {
+          "team_id": 137,
+          "name": "SE Palmeiras",
+          "short": "PAL"
+        },
+        {
+          "team_id": 1247,
+          "name": "SC Corinthians Paulista",
+          "short": "COR"
+        },
+        {
+          "team_id": 1255,
+          "name": "São Paulo F.C.",
+          "short": "SAO"
+        },
+        {
+          "team_id": 1254,
+          "name": "Santos FC",
+          "short": "SAN"
+        },
+        {
+          "team_id": 1930,
+          "name": "Athletico Paranaense",
+          "short": "CAP"
+        },
+        {
+          "team_id": 1931,
+          "name": "Coritiba FBC",
+          "short": "CFC"
+        },
+        {
+          "team_id": 4108,
+          "name": "Chapecoense AF",
+          "short": "CHA"
+        },
+        {
+          "team_id": 1250,
+          "name": "Grêmio FBPA",
+          "short": "GRE"
+        },
+        {
+          "team_id": 1252,
+          "name": "SC Internacional",
+          "short": "INT"
+        }
+      ]
+    },
+    "152": {
+      "competition_id": 152,
+      "name": "Argentine League",
+      "team_count": 30,
+      "team_ids": [
+        2719,
+        4995,
+        2536,
+        2727,
+        5046,
+        2538,
+        2726,
+        4997,
+        1241,
+        1242,
+        5659,
+        1926,
+        5454,
+        138,
+        2730,
+        1236,
+        5366,
+        5657,
+        1243,
+        139,
+        1922,
+        1244,
+        1237,
+        1240,
+        1929,
+        1927,
+        2722,
+        1238,
+        1239,
+        2717
+      ],
+      "teams": [
+        {
+          "team_id": 2719,
+          "name": "Tucumán AB",
+          "short": "TUA"
+        },
+        {
+          "team_id": 4995,
+          "name": "Santiago del Estero BN",
+          "short": "SDE"
+        },
+        {
+          "team_id": 2536,
+          "name": "Alberdi A",
+          "short": "ALB"
+        },
+        {
+          "team_id": 2727,
+          "name": "Alta Córdoba RB",
+          "short": "ACO"
+        },
+        {
+          "team_id": 5046,
+          "name": "Córdoba AB",
+          "short": "COR"
+        },
+        {
+          "team_id": 2538,
+          "name": "Santa Fe RB",
+          "short": "SFB"
+        },
+        {
+          "team_id": 2726,
+          "name": "Rivadavia A",
+          "short": "RVA"
+        },
+        {
+          "team_id": 4997,
+          "name": "Mendoza NB",
+          "short": "MEN"
+        },
+        {
+          "team_id": 1241,
+          "name": "Rosario RN",
+          "short": "ROR"
+        },
+        {
+          "team_id": 1242,
+          "name": "Rosario AA",
+          "short": "RSA"
+        },
+        {
+          "team_id": 5659,
+          "name": "Río Cuarto AB",
+          "short": "RCU"
+        },
+        {
+          "team_id": 1926,
+          "name": "Victoria AR",
+          "short": "VIC"
+        },
+        {
+          "team_id": 5454,
+          "name": "Vicente López M",
+          "short": "VLO"
+        },
+        {
+          "team_id": 138,
+          "name": "CA River Plate",
+          "short": "RIV"
+        },
+        {
+          "team_id": 2730,
+          "name": "Junín V",
+          "short": "JUN"
+        },
+        {
+          "team_id": 1236,
+          "name": "La Paternal RB",
+          "short": "PAT"
+        },
+        {
+          "team_id": 5366,
+          "name": "Nueva Pompeya NB",
+          "short": "NPO"
+        },
+        {
+          "team_id": 5657,
+          "name": "Barracas RB",
+          "short": "BRC"
+        },
+        {
+          "team_id": 1243,
+          "name": "Almagro AR",
+          "short": "ALM"
+        },
+        {
+          "team_id": 139,
+          "name": "CA Boca Juniors",
+          "short": "BOC"
+        },
+        {
+          "team_id": 1922,
+          "name": "Parque Patricios R",
+          "short": "PAP"
+        },
+        {
+          "team_id": 1244,
+          "name": "Liniers AB",
+          "short": "LIN"
+        },
+        {
+          "team_id": 1237,
+          "name": "Avellaneda AB",
+          "short": "AVA"
+        },
+        {
+          "team_id": 1240,
+          "name": "Avellaneda R",
+          "short": "AVR"
+        },
+        {
+          "team_id": 1929,
+          "name": "Lanús M",
+          "short": "LAN"
+        },
+        {
+          "team_id": 1927,
+          "name": "Banfield VB",
+          "short": "BAN"
+        },
+        {
+          "team_id": 2722,
+          "name": "Florencio Varela AV",
+          "short": "FLV"
+        },
+        {
+          "team_id": 1238,
+          "name": "Buenos Aires RB",
+          "short": "BAR"
+        },
+        {
+          "team_id": 1239,
+          "name": "La Plata AB",
+          "short": "PLA"
+        },
+        {
+          "team_id": 2717,
+          "name": "Mar del Plata VA",
+          "short": "MPV"
+        }
+      ]
+    },
+    "266": {
+      "competition_id": 266,
+      "name": "2026/27 MEIJI YASUDA J1 LEAGUE",
+      "team_count": 20,
+      "team_ids": [
+        161,
+        146,
+        147,
+        149,
+        150,
+        151,
+        148,
+        2372,
+        163,
+        152,
+        153,
+        155,
+        156,
+        157,
+        158,
+        1881,
+        168,
+        159,
+        169,
+        2373
+      ],
+      "teams": [
+        {
+          "team_id": 161,
+          "name": "Mito Hollyhock",
+          "short": "MIT"
+        },
+        {
+          "team_id": 146,
+          "name": "Kashima Antlers",
+          "short": "KSM"
+        },
+        {
+          "team_id": 147,
+          "name": "Urawa Reds",
+          "short": "URA"
+        },
+        {
+          "team_id": 149,
+          "name": "Kashiwa Reysol",
+          "short": "REY"
+        },
+        {
+          "team_id": 150,
+          "name": "FC TOKYO",
+          "short": "FCT"
+        },
+        {
+          "team_id": 151,
+          "name": "Tokyo Verdy",
+          "short": "TVD"
+        },
+        {
+          "team_id": 148,
+          "name": "JEF United Chiba",
+          "short": "CHI"
+        },
+        {
+          "team_id": 2372,
+          "name": "FC Machida Zelvia",
+          "short": "MCD"
+        },
+        {
+          "team_id": 163,
+          "name": "Kawasaki Frontale",
+          "short": "KAW"
+        },
+        {
+          "team_id": 152,
+          "name": "Yokohama F. Marinos",
+          "short": "YFM"
+        },
+        {
+          "team_id": 153,
+          "name": "Shimizu S-Pulse",
+          "short": "SMZ"
+        },
+        {
+          "team_id": 155,
+          "name": "Nagoya Grampus",
+          "short": "NGO"
+        },
+        {
+          "team_id": 156,
+          "name": "Kyoto Sanga F.C.",
+          "short": "KSF"
+        },
+        {
+          "team_id": 157,
+          "name": "Gamba Osaka",
+          "short": "GAM"
+        },
+        {
+          "team_id": 158,
+          "name": "Vissel Kobe",
+          "short": "KOB"
+        },
+        {
+          "team_id": 1881,
+          "name": "Fagiano Okayama",
+          "short": "OKA"
+        },
+        {
+          "team_id": 168,
+          "name": "Cerezo Osaka",
+          "short": "CER"
+        },
+        {
+          "team_id": 159,
+          "name": "Sanfrecce Hiroshima",
+          "short": "SFC"
+        },
+        {
+          "team_id": 169,
+          "name": "Avispa Fukuoka",
+          "short": "AVI"
+        },
+        {
+          "team_id": 2373,
+          "name": "V-Varen Nagasaki",
+          "short": "NGS"
+        }
+      ]
+    },
+    "269": {
+      "competition_id": 269,
+      "name": "2026/27 MEIJI YASUDA J2 LEAGUE",
+      "team_count": 20,
+      "team_ids": [
+        144,
+        5592,
+        4101,
+        160,
+        145,
+        167,
+        5842,
+        1880,
+        6092,
+        162,
+        166,
+        164,
+        165,
+        4105,
+        154,
+        1270,
+        5670,
+        170,
+        171,
+        5723
+      ],
+      "teams": [
+        {
+          "team_id": 144,
+          "name": "Consadole Sapporo",
+          "short": "SAP"
+        },
+        {
+          "team_id": 5592,
+          "name": "Vanraure Hachinohe",
+          "short": "VAN"
+        },
+        {
+          "team_id": 4101,
+          "name": "Blaublitz Akita",
+          "short": "BLA"
+        },
+        {
+          "team_id": 160,
+          "name": "Montedio Yamagata",
+          "short": "MON"
+        },
+        {
+          "team_id": 145,
+          "name": "Vegalta Sendai",
+          "short": "VEG"
+        },
+        {
+          "team_id": 167,
+          "name": "Albirex Niigata",
+          "short": "ALB"
+        },
+        {
+          "team_id": 5842,
+          "name": "IWAKI FC",
+          "short": "IWK"
+        },
+        {
+          "team_id": 1880,
+          "name": "Kataller Toyama",
+          "short": "TOY"
+        },
+        {
+          "team_id": 6092,
+          "name": "TOCHIGI CITY",
+          "short": "TCC"
+        },
+        {
+          "team_id": 162,
+          "name": "RB Omiya Ardija",
+          "short": "RBO"
+        },
+        {
+          "team_id": 166,
+          "name": "Ventforet Kofu",
+          "short": "VFK"
+        },
+        {
+          "team_id": 164,
+          "name": "Yokohama FC",
+          "short": "YFC"
+        },
+        {
+          "team_id": 165,
+          "name": "Shonan Bellmare",
+          "short": "SHO"
+        },
+        {
+          "team_id": 4105,
+          "name": "Fujieda MYFC",
+          "short": "FUJ"
+        },
+        {
+          "team_id": 154,
+          "name": "Jubilo Iwata",
+          "short": "JUB"
+        },
+        {
+          "team_id": 1270,
+          "name": "Tokushima Vortis",
+          "short": "VOR"
+        },
+        {
+          "team_id": 5670,
+          "name": "FC Imabari",
+          "short": "IMA"
+        },
+        {
+          "team_id": 170,
+          "name": "Sagan Tosu",
+          "short": "TOS"
+        },
+        {
+          "team_id": 171,
+          "name": "Oita Trinita",
+          "short": "OIT"
+        },
+        {
+          "team_id": 5723,
+          "name": "Tegevajaro Miyazaki",
+          "short": "TGV"
+        }
+      ]
+    },
+    "287": {
+      "competition_id": 287,
+      "name": "Chilean League",
+      "team_count": 16,
+      "team_ids": [
+        2553,
+        2544,
+        2707,
+        2546,
+        5980,
+        2208,
+        1256,
+        2191,
+        2192,
+        2209,
+        2548,
+        2541,
+        2699,
+        2545,
+        2551,
+        2709
+      ],
+      "teams": [
+        {
+          "team_id": 2553,
+          "name": "El Salvador BN",
+          "short": "ESL"
+        },
+        {
+          "team_id": 2544,
+          "name": "La Serena R",
+          "short": "LAS"
+        },
+        {
+          "team_id": 2707,
+          "name": "Coquimbo AN",
+          "short": "COQ"
+        },
+        {
+          "team_id": 2546,
+          "name": "La Calera R",
+          "short": "LCR"
+        },
+        {
+          "team_id": 5980,
+          "name": "Limache R",
+          "short": "LIM"
+        },
+        {
+          "team_id": 2208,
+          "name": "Viña del Mar AA",
+          "short": "VDM"
+        },
+        {
+          "team_id": 1256,
+          "name": "Santiago B",
+          "short": "STB"
+        },
+        {
+          "team_id": 2191,
+          "name": "Santiago BAR",
+          "short": "SBA"
+        },
+        {
+          "team_id": 2192,
+          "name": "Santiago VB",
+          "short": "SVB"
+        },
+        {
+          "team_id": 2209,
+          "name": "Santiago A",
+          "short": "STA"
+        },
+        {
+          "team_id": 2548,
+          "name": "Santiago RBV",
+          "short": "SRB"
+        },
+        {
+          "team_id": 2541,
+          "name": "Rancagua A",
+          "short": "RCG"
+        },
+        {
+          "team_id": 2699,
+          "name": "Chillán R",
+          "short": "CLL"
+        },
+        {
+          "team_id": 2545,
+          "name": "Talcahuano AN",
+          "short": "THU"
+        },
+        {
+          "team_id": 2551,
+          "name": "Concepción AA",
+          "short": "CCA"
+        },
+        {
+          "team_id": 2709,
+          "name": "Concepción M",
+          "short": "CCM"
+        }
+      ]
+    },
+    "343": {
+      "competition_id": 343,
+      "name": "Ligue 2 BKT",
+      "team_count": 18,
+      "team_ids": [
+        4206,
+        4201,
+        1330,
+        4123,
+        4212,
+        415,
+        211,
+        412,
+        219,
+        1328,
+        216,
+        5685,
+        407,
+        418,
+        4370,
+        4372,
+        215,
+        5099
+      ],
+      "teams": [
+        {
+          "team_id": 4206,
+          "name": "USL Dunkerque",
+          "short": "DKQ"
+        },
+        {
+          "team_id": 4201,
+          "name": "US Boulogne CO",
+          "short": "BOU"
+        },
+        {
+          "team_id": 1330,
+          "name": "Stade de Reims",
+          "short": "SDR"
+        },
+        {
+          "team_id": 4123,
+          "name": "FC Metz",
+          "short": "MET"
+        },
+        {
+          "team_id": 4212,
+          "name": "Red Star FC",
+          "short": "RST"
+        },
+        {
+          "team_id": 415,
+          "name": "AS Nancy-Lorraine",
+          "short": "ANL"
+        },
+        {
+          "team_id": 211,
+          "name": "En Avant Guingamp",
+          "short": "EAG"
+        },
+        {
+          "team_id": 412,
+          "name": "Stade Lavallois MFC",
+          "short": "LAV"
+        },
+        {
+          "team_id": 219,
+          "name": "FC Sochaux-Montbéliard",
+          "short": "FSM"
+        },
+        {
+          "team_id": 1328,
+          "name": "Dijon FCO",
+          "short": "DIJ"
+        },
+        {
+          "team_id": 216,
+          "name": "FC Nantes",
+          "short": "FCN"
+        },
+        {
+          "team_id": 5685,
+          "name": "FC Annecy",
+          "short": "ANN"
+        },
+        {
+          "team_id": 407,
+          "name": "Clermont Foot 63",
+          "short": "CLE"
+        },
+        {
+          "team_id": 418,
+          "name": "AS Saint-Étienne",
+          "short": "STE"
+        },
+        {
+          "team_id": 4370,
+          "name": "Grenoble Foot 38",
+          "short": "GRB"
+        },
+        {
+          "team_id": 4372,
+          "name": "Rodez Aveyron Football",
+          "short": "RAF"
+        },
+        {
+          "team_id": 215,
+          "name": "Montpellier Hérault SC",
+          "short": "MHS"
+        },
+        {
+          "team_id": 5099,
+          "name": "Pau FC",
+          "short": "PAU"
+        }
+      ]
+    },
+    "473": {
+      "competition_id": 473,
+      "name": "Swiss League",
+      "team_count": 12,
+      "team_ids": [
+        1706,
+        4937,
+        1228,
+        1957,
+        1956,
+        4962,
+        1950,
+        4938,
+        4964,
+        1955,
+        1958,
+        4965
+      ],
+      "teams": [
+        {
+          "team_id": 1706,
+          "name": "Basel RB",
+          "short": "BAS"
+        },
+        {
+          "team_id": 4937,
+          "name": "Sankt Gallen GW",
+          "short": "SGA"
+        },
+        {
+          "team_id": 1228,
+          "name": "Zürich BW",
+          "short": "ZRB"
+        },
+        {
+          "team_id": 1957,
+          "name": "Zürich WB",
+          "short": "ZRW"
+        },
+        {
+          "team_id": 1956,
+          "name": "Vaduz R",
+          "short": "VAD"
+        },
+        {
+          "team_id": 4962,
+          "name": "Luzern BW",
+          "short": "LUZ"
+        },
+        {
+          "team_id": 1950,
+          "name": "Bern GS",
+          "short": "BER"
+        },
+        {
+          "team_id": 4938,
+          "name": "Thun RW",
+          "short": "THU"
+        },
+        {
+          "team_id": 4964,
+          "name": "Lausanne BW",
+          "short": "LAU"
+        },
+        {
+          "team_id": 1955,
+          "name": "Sion RW",
+          "short": "SIO"
+        },
+        {
+          "team_id": 1958,
+          "name": "Servette R",
+          "short": "SER"
+        },
+        {
+          "team_id": 4965,
+          "name": "Lugano SW",
+          "short": "LUG"
+        }
+      ]
+    },
+    "476": {
+      "competition_id": 476,
+      "name": "Trendyol Süper Lig",
+      "team_count": 18,
+      "team_ids": [
+        5361,
+        5820,
+        273,
+        5354,
+        130,
+        197,
+        1995,
+        2625,
+        1945,
+        5821,
+        5962,
+        5353,
+        1230,
+        5203,
+        6081,
+        5204,
+        5356,
+        5202
+      ],
+      "teams": [
+        {
+          "team_id": 5361,
+          "name": "Samsunspor",
+          "short": "SSS"
+        },
+        {
+          "team_id": 5820,
+          "name": "ikas Eyüpspor",
+          "short": "EYU"
+        },
+        {
+          "team_id": 273,
+          "name": "Beşiktaş JK",
+          "short": "BJK"
+        },
+        {
+          "team_id": 5354,
+          "name": "Çaykur Rizespor",
+          "short": "RIZ"
+        },
+        {
+          "team_id": 130,
+          "name": "Galatasaray SK",
+          "short": "GS"
+        },
+        {
+          "team_id": 197,
+          "name": "Fenerbahçe SK",
+          "short": "FB"
+        },
+        {
+          "team_id": 1995,
+          "name": "RAMS Başakşehir FK",
+          "short": "BFK"
+        },
+        {
+          "team_id": 2625,
+          "name": "Kasımpaşa SK",
+          "short": "KAS"
+        },
+        {
+          "team_id": 1945,
+          "name": "Trabzonspor",
+          "short": "TS"
+        },
+        {
+          "team_id": 5821,
+          "name": "Kocaelispor",
+          "short": "KCL"
+        },
+        {
+          "team_id": 5962,
+          "name": "Arca Çorum FK",
+          "short": "COR"
+        },
+        {
+          "team_id": 5353,
+          "name": "Erzurumspor FK",
+          "short": "ERZ"
+        },
+        {
+          "team_id": 1230,
+          "name": "Gençlerbirliği SK",
+          "short": "GEN"
+        },
+        {
+          "team_id": 5203,
+          "name": "Göztepe SK",
+          "short": "GOZ"
+        },
+        {
+          "team_id": 6081,
+          "name": "Amed SFK",
+          "short": "AME"
+        },
+        {
+          "team_id": 5204,
+          "name": "TÜMOSAN Konyaspor",
+          "short": "KON"
+        },
+        {
+          "team_id": 5356,
+          "name": "Gaziantep FK",
+          "short": "GFK"
+        },
+        {
+          "team_id": 5202,
+          "name": "Corendon Alanyaspor",
+          "short": "ALA"
+        }
+      ]
+    },
+    "518": {
+      "competition_id": 518,
+      "name": "Scottish Premiership",
+      "team_count": 12,
+      "team_ids": [
+        1219,
+        1220,
+        2621,
+        2365,
+        5317,
+        1221,
+        1222,
+        131,
+        132,
+        1987,
+        1986,
+        1985
+      ],
+      "teams": [
+        {
+          "team_id": 1219,
+          "name": "Aberdeen FC",
+          "short": "ABE"
+        },
+        {
+          "team_id": 1220,
+          "name": "Dundee United FC",
+          "short": "DUD"
+        },
+        {
+          "team_id": 2621,
+          "name": "Dundee FC",
+          "short": "DFC"
+        },
+        {
+          "team_id": 2365,
+          "name": "St. Johnstone FC",
+          "short": "STJ"
+        },
+        {
+          "team_id": 5317,
+          "name": "Falkirk FC",
+          "short": "FK"
+        },
+        {
+          "team_id": 1221,
+          "name": "Heart of Midlothian FC",
+          "short": "HEA"
+        },
+        {
+          "team_id": 1222,
+          "name": "Hibernian FC",
+          "short": "HIB"
+        },
+        {
+          "team_id": 131,
+          "name": "Celtic FC",
+          "short": "CEL"
+        },
+        {
+          "team_id": 132,
+          "name": "Rangers FC",
+          "short": "RAN"
+        },
+        {
+          "team_id": 1987,
+          "name": "St. Mirren FC",
+          "short": "STM"
+        },
+        {
+          "team_id": 1986,
+          "name": "Motherwell FC",
+          "short": "MOT"
+        },
+        {
+          "team_id": 1985,
+          "name": "Kilmarnock FC",
+          "short": "KIL"
+        }
+      ]
+    },
+    "549": {
+      "competition_id": 549,
+      "name": "Danish League",
+      "team_count": 12,
+      "team_ids": [
+        2071,
+        5237,
+        5225,
+        2067,
+        2069,
+        2066,
+        1208,
+        5224,
+        1207,
+        1832,
+        2070,
+        5226
+      ],
+      "teams": [
+        {
+          "team_id": 2071,
+          "name": "Randers B",
+          "short": "RAN"
+        },
+        {
+          "team_id": 5237,
+          "name": "Viborg GH",
+          "short": "VIB"
+        },
+        {
+          "team_id": 5225,
+          "name": "Silkeborg RH",
+          "short": "SIL"
+        },
+        {
+          "team_id": 2067,
+          "name": "Aarhus HB",
+          "short": "AAR"
+        },
+        {
+          "team_id": 2069,
+          "name": "Midtjylland SR",
+          "short": "MID"
+        },
+        {
+          "team_id": 2066,
+          "name": "Horsens GS",
+          "short": "HOR"
+        },
+        {
+          "team_id": 1208,
+          "name": "Nordsjælland RG",
+          "short": "NRD"
+        },
+        {
+          "team_id": 5224,
+          "name": "Lyngby HB",
+          "short": "LYN"
+        },
+        {
+          "team_id": 1207,
+          "name": "København HB",
+          "short": "KBN"
+        },
+        {
+          "team_id": 1832,
+          "name": "Brøndby GB",
+          "short": "BRN"
+        },
+        {
+          "team_id": 2070,
+          "name": "Odense HB",
+          "short": "ODE"
+        },
+        {
+          "team_id": 5226,
+          "name": "Haderslev HB",
+          "short": "HAD"
+        }
+      ]
+    },
+    "566": {
+      "competition_id": 566,
+      "name": "Belgian League",
+      "team_count": 18,
+      "team_ids": [
+        5422,
+        5195,
+        5191,
+        269,
+        2009,
+        5221,
+        1196,
+        1200,
+        1195,
+        2019,
+        5217,
+        174,
+        5220,
+        2013,
+        5194,
+        1197,
+        6067,
+        2010
+      ],
+      "teams": [
+        {
+          "team_id": 5422,
+          "name": "Lommel GW",
+          "short": "LOM"
+        },
+        {
+          "team_id": 5195,
+          "name": "Beveren GB",
+          "short": "BEV"
+        },
+        {
+          "team_id": 5191,
+          "name": "Antwerp RW",
+          "short": "ANT"
+        },
+        {
+          "team_id": 269,
+          "name": "Brugge BZ",
+          "short": "BRB"
+        },
+        {
+          "team_id": 2009,
+          "name": "Brugge GZ",
+          "short": "BRG"
+        },
+        {
+          "team_id": 5221,
+          "name": "Westerlo GB",
+          "short": "WES"
+        },
+        {
+          "team_id": 1196,
+          "name": "Gent BW",
+          "short": "GNT"
+        },
+        {
+          "team_id": 1200,
+          "name": "Mechelen GR",
+          "short": "MEC"
+        },
+        {
+          "team_id": 1195,
+          "name": "Genk BW",
+          "short": "GNK"
+        },
+        {
+          "team_id": 2019,
+          "name": "Waregem GR",
+          "short": "WRG"
+        },
+        {
+          "team_id": 5217,
+          "name": "Leuven WZRG",
+          "short": "LEU"
+        },
+        {
+          "team_id": 174,
+          "name": "Anderlecht PW",
+          "short": "AND"
+        },
+        {
+          "team_id": 5220,
+          "name": "Saint-Gilles BG",
+          "short": "SGB"
+        },
+        {
+          "team_id": 2013,
+          "name": "Kortrijk RW",
+          "short": "KOR"
+        },
+        {
+          "team_id": 5194,
+          "name": "Sint-Truiden GB",
+          "short": "STG"
+        },
+        {
+          "team_id": 1197,
+          "name": "Liège RW",
+          "short": "LIG"
+        },
+        {
+          "team_id": 6067,
+          "name": "La Louvière GW",
+          "short": "LLV"
+        },
+        {
+          "team_id": 2010,
+          "name": "Charleroi ZW",
+          "short": "CHA"
+        }
+      ]
+    },
+    "576": {
+      "competition_id": 576,
+      "name": "Colombian League",
+      "team_count": 20,
+      "team_ids": [
+        2285,
+        5210,
+        2194,
+        5208,
+        5207,
+        2193,
+        2210,
+        2653,
+        2195,
+        2284,
+        5370,
+        1258,
+        2654,
+        2657,
+        5371,
+        2361,
+        5373,
+        1257,
+        2650,
+        2651
+      ],
+      "teams": [
+        {
+          "team_id": 2285,
+          "name": "Barranquilla RB",
+          "short": "BRL"
+        },
+        {
+          "team_id": 5210,
+          "name": "Córdoba A",
+          "short": "CBA"
+        },
+        {
+          "team_id": 2194,
+          "name": "Cúcuta RN",
+          "short": "CUC"
+        },
+        {
+          "team_id": 5208,
+          "name": "Bucaramanga AV",
+          "short": "BUC"
+        },
+        {
+          "team_id": 5207,
+          "name": "Valledupar ABR",
+          "short": "VLE"
+        },
+        {
+          "team_id": 2193,
+          "name": "Medellín V",
+          "short": "MDL"
+        },
+        {
+          "team_id": 2210,
+          "name": "Medellín RA",
+          "short": "MED"
+        },
+        {
+          "team_id": 2653,
+          "name": "Rionegro RA",
+          "short": "RIO"
+        },
+        {
+          "team_id": 2195,
+          "name": "Boyacá A",
+          "short": "BCC"
+        },
+        {
+          "team_id": 2284,
+          "name": "Manizales B",
+          "short": "MNZ"
+        },
+        {
+          "team_id": 5370,
+          "name": "Pereira AR",
+          "short": "PRR"
+        },
+        {
+          "team_id": 1258,
+          "name": "Bogotá AB",
+          "short": "BGA"
+        },
+        {
+          "team_id": 2654,
+          "name": "Bogotá VB",
+          "short": "BGV"
+        },
+        {
+          "team_id": 2657,
+          "name": "Santa Fe de Bogotá R",
+          "short": "SFE"
+        },
+        {
+          "team_id": 5371,
+          "name": "La Fortaleza RA",
+          "short": "FRT"
+        },
+        {
+          "team_id": 2361,
+          "name": "Tolima RA",
+          "short": "TOL"
+        },
+        {
+          "team_id": 5373,
+          "name": "Villavicencio BN",
+          "short": "VLV"
+        },
+        {
+          "team_id": 1257,
+          "name": "Cali R",
+          "short": "CAR"
+        },
+        {
+          "team_id": 2650,
+          "name": "Cali VB",
+          "short": "CAL"
+        },
+        {
+          "team_id": 2651,
+          "name": "Pasto RAA",
+          "short": "PAS"
+        }
+      ]
+    },
+    "585": {
+      "competition_id": 585,
+      "name": "BYD SEALION 6 LEAGUE 1",
+      "team_count": 16,
+      "team_ids": [
+        5395,
+        5829,
+        5404,
+        5675,
+        1493,
+        6087,
+        6243,
+        5600,
+        4941,
+        5394,
+        5401,
+        5403,
+        4175,
+        5416,
+        5402,
+        6242
+      ],
+      "teams": [
+        {
+          "team_id": 5395,
+          "name": "Singha Chiangrai United",
+          "short": "CRU"
+        },
+        {
+          "team_id": 5829,
+          "name": "Lamphun Warriors FC",
+          "short": "LPW"
+        },
+        {
+          "team_id": 5404,
+          "name": "Sukhothai FC",
+          "short": "SUK"
+        },
+        {
+          "team_id": 5675,
+          "name": "Uthai Thani FC",
+          "short": "UTT"
+        },
+        {
+          "team_id": 1493,
+          "name": "Buriram United F.C.",
+          "short": "BRU"
+        },
+        {
+          "team_id": 6087,
+          "name": "Sisaket United FC",
+          "short": "SKU"
+        },
+        {
+          "team_id": 6243,
+          "name": "Rasisalai United FC",
+          "short": "RSS"
+        },
+        {
+          "team_id": 5600,
+          "name": "Ayutthaya United FC",
+          "short": "AYU"
+        },
+        {
+          "team_id": 4941,
+          "name": "BG Pathum United FC",
+          "short": "BGP"
+        },
+        {
+          "team_id": 5394,
+          "name": "True Bangkok United FC",
+          "short": "BKU"
+        },
+        {
+          "team_id": 5401,
+          "name": "Port FC",
+          "short": "POR"
+        },
+        {
+          "team_id": 5403,
+          "name": "Ratchaburi FC",
+          "short": "RAT"
+        },
+        {
+          "team_id": 4175,
+          "name": "Chonburi FC",
+          "short": "CHO"
+        },
+        {
+          "team_id": 5416,
+          "name": "Rayong FC",
+          "short": "RYN"
+        },
+        {
+          "team_id": 5402,
+          "name": "PT Prachuap FC",
+          "short": "PTP"
+        },
+        {
+          "team_id": 6242,
+          "name": "Pattani FC",
+          "short": "PTN"
+        }
+      ]
+    },
+    "603": {
+      "competition_id": 603,
+      "name": "American League",
+      "team_count": 30,
+      "team_ids": [
+        4166,
+        4163,
+        4156,
+        4160,
+        5742,
+        4165,
+        4157,
+        4148,
+        4161,
+        4158,
+        5061,
+        4151,
+        4159,
+        4150,
+        5737,
+        4164,
+        4152,
+        5903,
+        4162,
+        5739,
+        5832,
+        4155,
+        5741,
+        5736,
+        4153,
+        6084,
+        5740,
+        4154,
+        5062,
+        5738
+      ],
+      "teams": [
+        {
+          "team_id": 4166,
+          "name": "Vancouver BW",
+          "short": "VAN"
+        },
+        {
+          "team_id": 4163,
+          "name": "Seattle GB",
+          "short": "SEA"
+        },
+        {
+          "team_id": 4156,
+          "name": "Montreal BWB",
+          "short": "MTL"
+        },
+        {
+          "team_id": 4160,
+          "name": "Portland GW",
+          "short": "POR"
+        },
+        {
+          "team_id": 5742,
+          "name": "Minnesota GB",
+          "short": "MIN"
+        },
+        {
+          "team_id": 4165,
+          "name": "Toronto RW",
+          "short": "TOR"
+        },
+        {
+          "team_id": 4157,
+          "name": "New England BW",
+          "short": "NE"
+        },
+        {
+          "team_id": 4148,
+          "name": "Chicago RW",
+          "short": "CHI"
+        },
+        {
+          "team_id": 4161,
+          "name": "Salt Lake RB",
+          "short": "SLC"
+        },
+        {
+          "team_id": 4158,
+          "name": "New York WR",
+          "short": "NYW"
+        },
+        {
+          "team_id": 5061,
+          "name": "New York City B",
+          "short": "NYC"
+        },
+        {
+          "team_id": 4151,
+          "name": "Columbus BY",
+          "short": "CLB"
+        },
+        {
+          "team_id": 4159,
+          "name": "Philadelphia BY",
+          "short": "PHI"
+        },
+        {
+          "team_id": 4150,
+          "name": "Colorado BB",
+          "short": "COL"
+        },
+        {
+          "team_id": 5737,
+          "name": "Cincinnati OB",
+          "short": "CIN"
+        },
+        {
+          "team_id": 4164,
+          "name": "Kansas City BW",
+          "short": "KC"
+        },
+        {
+          "team_id": 4152,
+          "name": "Washington D.C. BR",
+          "short": "WDC"
+        },
+        {
+          "team_id": 5903,
+          "name": "St. Louis PB",
+          "short": "STL"
+        },
+        {
+          "team_id": 4162,
+          "name": "San Jose BB",
+          "short": "SJ"
+        },
+        {
+          "team_id": 5739,
+          "name": "Nashville YB",
+          "short": "NSH"
+        },
+        {
+          "team_id": 5832,
+          "name": "Charlotte BBGW",
+          "short": "CLT"
+        },
+        {
+          "team_id": 4155,
+          "name": "Los Angeles WBY",
+          "short": "LA"
+        },
+        {
+          "team_id": 5741,
+          "name": "Los Angeles BY",
+          "short": "LAN"
+        },
+        {
+          "team_id": 5736,
+          "name": "Atlanta RB",
+          "short": "ATL"
+        },
+        {
+          "team_id": 4153,
+          "name": "Dallas RW",
+          "short": "DAL"
+        },
+        {
+          "team_id": 6084,
+          "name": "San Diego BW",
+          "short": "SDW"
+        },
+        {
+          "team_id": 5740,
+          "name": "Austin GB",
+          "short": "ATX"
+        },
+        {
+          "team_id": 4154,
+          "name": "Houston O",
+          "short": "HOU"
+        },
+        {
+          "team_id": 5062,
+          "name": "Orlando PW",
+          "short": "ORL"
+        },
+        {
+          "team_id": 5738,
+          "name": "Miami BP",
+          "short": "MIP"
+        }
+      ]
+    },
+    "635": {
+      "competition_id": 635,
+      "name": "American League 2",
+      "team_count": 24,
+      "team_ids": [
+        5835,
+        5972,
+        5778,
+        5782,
+        5787,
+        5779,
+        5793,
+        5804,
+        5788,
+        6091,
+        5801,
+        5833,
+        5800,
+        5786,
+        5971,
+        5795,
+        5802,
+        5785,
+        5803,
+        5776,
+        5794,
+        5798,
+        5783,
+        5780
+      ],
+      "teams": [
+        {
+          "team_id": 5835,
+          "name": "Detroit BY",
+          "short": "DTY"
+        },
+        {
+          "team_id": 5972,
+          "name": "Rhode Island YB",
+          "short": "RIY"
+        },
+        {
+          "team_id": 5778,
+          "name": "Hartford GB",
+          "short": "HAR"
+        },
+        {
+          "team_id": 5782,
+          "name": "Pittsburgh YB",
+          "short": "PIT"
+        },
+        {
+          "team_id": 5787,
+          "name": "Indiana B",
+          "short": "IND"
+        },
+        {
+          "team_id": 5779,
+          "name": "Loudoun RW",
+          "short": "LOU"
+        },
+        {
+          "team_id": 5793,
+          "name": "Colorado Springs BW",
+          "short": "COS"
+        },
+        {
+          "team_id": 5804,
+          "name": "Sacramento BR",
+          "short": "SAC"
+        },
+        {
+          "team_id": 5788,
+          "name": "Louisville PW",
+          "short": "LOV"
+        },
+        {
+          "team_id": 6091,
+          "name": "Lexington GBW",
+          "short": "LEX"
+        },
+        {
+          "team_id": 5801,
+          "name": "Oakland BW",
+          "short": "OAK"
+        },
+        {
+          "team_id": 5833,
+          "name": "Monterey BB",
+          "short": "MON"
+        },
+        {
+          "team_id": 5800,
+          "name": "Las Vegas BYBR",
+          "short": "LAS"
+        },
+        {
+          "team_id": 5786,
+          "name": "Tulsa WY",
+          "short": "TUL"
+        },
+        {
+          "team_id": 5971,
+          "name": "North Carolina BRY",
+          "short": "NCR"
+        },
+        {
+          "team_id": 5795,
+          "name": "New Mexico YB",
+          "short": "NM"
+        },
+        {
+          "team_id": 5802,
+          "name": "Orange BO",
+          "short": "ORA"
+        },
+        {
+          "team_id": 5785,
+          "name": "Birmingham BY",
+          "short": "BIR"
+        },
+        {
+          "team_id": 5803,
+          "name": "Phoenix RY",
+          "short": "PHO"
+        },
+        {
+          "team_id": 5776,
+          "name": "Charleston YB",
+          "short": "CLS"
+        },
+        {
+          "team_id": 5794,
+          "name": "El Paso BY",
+          "short": "ELP"
+        },
+        {
+          "team_id": 5798,
+          "name": "San Antonio BG",
+          "short": "SAN"
+        },
+        {
+          "team_id": 5783,
+          "name": "Tampa Bay GY",
+          "short": "TAB"
+        },
+        {
+          "team_id": 5780,
+          "name": "Miami BO",
+          "short": "MIA"
+        }
+      ]
+    },
+    "694": {
+      "competition_id": 694,
+      "name": "Korean League",
+      "team_count": 12,
+      "team_ids": [
+        5913,
+        282,
+        5918,
+        5915,
+        5923,
+        5912,
+        281,
+        5924,
+        279,
+        4174,
+        5914,
+        5135
+      ],
+      "teams": [
+        {
+          "team_id": 5913,
+          "name": "Gangwon O",
+          "short": "GAW"
+        },
+        {
+          "team_id": 282,
+          "name": "Seoul BR",
+          "short": "SEO"
+        },
+        {
+          "team_id": 5918,
+          "name": "Bucheon RW",
+          "short": "BUC"
+        },
+        {
+          "team_id": 5915,
+          "name": "Incheon BB",
+          "short": "INC"
+        },
+        {
+          "team_id": 5923,
+          "name": "Anyang P",
+          "short": "ANY"
+        },
+        {
+          "team_id": 5912,
+          "name": "Daejeon RGW",
+          "short": "DAJ"
+        },
+        {
+          "team_id": 281,
+          "name": "Pohang RB",
+          "short": "POH"
+        },
+        {
+          "team_id": 5924,
+          "name": "Gimcheon RW",
+          "short": "GCH"
+        },
+        {
+          "team_id": 279,
+          "name": "Jeonju G",
+          "short": "JOJ"
+        },
+        {
+          "team_id": 4174,
+          "name": "Ulsan B",
+          "short": "ULS"
+        },
+        {
+          "team_id": 5914,
+          "name": "Gwangju Y",
+          "short": "GWJ"
+        },
+        {
+          "team_id": 5135,
+          "name": "Jeju O",
+          "short": "JJU"
+        }
+      ]
+    },
+    "759": {
+      "competition_id": 759,
+      "name": "Liga Super Malaysia",
+      "team_count": 13,
+      "team_ids": [
+        6202,
+        6208,
+        6207,
+        6113,
+        6200,
+        6112,
+        6206,
+        6041,
+        6201,
+        6205,
+        6204,
+        6203,
+        4948
+      ],
+      "teams": [
+        {
+          "team_id": 6202,
+          "name": "Kelantan TRW FC",
+          "short": "KEL"
+        },
+        {
+          "team_id": 6208,
+          "name": "Sabah FC",
+          "short": "SAB"
+        },
+        {
+          "team_id": 6207,
+          "name": "Penang FC",
+          "short": "PEN"
+        },
+        {
+          "team_id": 6113,
+          "name": "Terengganu FC",
+          "short": "TER"
+        },
+        {
+          "team_id": 6200,
+          "name": "DPMM FC",
+          "short": "DPM"
+        },
+        {
+          "team_id": 6112,
+          "name": "Kuala Lumpur City FC",
+          "short": "KLC"
+        },
+        {
+          "team_id": 6206,
+          "name": "PDRM FC",
+          "short": "PDM"
+        },
+        {
+          "team_id": 6041,
+          "name": "Selangor FC",
+          "short": "SLG"
+        },
+        {
+          "team_id": 6201,
+          "name": "Immigration FC",
+          "short": "IMM"
+        },
+        {
+          "team_id": 6205,
+          "name": "Negeri Sembilan FC",
+          "short": "NSM"
+        },
+        {
+          "team_id": 6204,
+          "name": "Melaka FC",
+          "short": "MEL"
+        },
+        {
+          "team_id": 6203,
+          "name": "Kuching City FC",
+          "short": "KUC"
+        },
+        {
+          "team_id": 4948,
+          "name": "Johor Darul Ta'zim FC",
+          "short": "JDT"
+        }
+      ]
+    },
+    "777": {
+      "competition_id": 777,
+      "name": "Moroccan League",
+      "team_count": 16,
+      "team_ids": [
+        6264,
+        6259,
+        6266,
+        6257,
+        6262,
+        6270,
+        6272,
+        6258,
+        6268,
+        6271,
+        6261,
+        6269,
+        6267,
+        6265,
+        6260,
+        6263
+      ],
+      "teams": [
+        {
+          "team_id": 6264,
+          "name": "Tanger BB",
+          "short": "TNG"
+        },
+        {
+          "team_id": 6259,
+          "name": "Berkane ONB",
+          "short": "BRK"
+        },
+        {
+          "team_id": 6266,
+          "name": "Fès JN",
+          "short": "FES"
+        },
+        {
+          "team_id": 6257,
+          "name": "Rabat VNR",
+          "short": "RBV"
+        },
+        {
+          "team_id": 6262,
+          "name": "Rabat RBN",
+          "short": "RBR"
+        },
+        {
+          "team_id": 6270,
+          "name": "Rabat JN",
+          "short": "RBJ"
+        },
+        {
+          "team_id": 6272,
+          "name": "Rabat BB",
+          "short": "RBB"
+        },
+        {
+          "team_id": 6258,
+          "name": "Meknès RB",
+          "short": "MEK"
+        },
+        {
+          "team_id": 6268,
+          "name": "Casablanca VB",
+          "short": "CSV"
+        },
+        {
+          "team_id": 6271,
+          "name": "Casablanca RB",
+          "short": "CSR"
+        },
+        {
+          "team_id": 6261,
+          "name": "El Jadida VB",
+          "short": "JAD"
+        },
+        {
+          "team_id": 6269,
+          "name": "Zemamra BB",
+          "short": "ZMM"
+        },
+        {
+          "team_id": 6267,
+          "name": "Safi RB",
+          "short": "SAF"
+        },
+        {
+          "team_id": 6265,
+          "name": "Marrakech RB",
+          "short": "MRR"
+        },
+        {
+          "team_id": 6260,
+          "name": "Dcheira VB",
+          "short": "DCH"
+        },
+        {
+          "team_id": 6263,
+          "name": "Agadir RB",
+          "short": "AGA"
+        }
+      ]
+    },
+    "337": {
+      "competition_id": 337,
+      "name": "English 2nd Division",
+      "team_count": 24,
+      "team_ids": [
+        205,
+        378,
+        4192,
+        176,
+        202,
+        4194,
+        5624,
+        6069,
+        395,
+        383,
+        388,
+        208,
+        399,
+        201,
+        398,
+        1909,
+        1327,
+        105,
+        387,
+        203,
+        379,
+        1760,
+        207,
+        4365
+      ],
+      "teams": [
+        {
+          "team_id": 205,
+          "name": "Middlesbrough RW",
+          "short": "MID"
+        },
+        {
+          "team_id": 378,
+          "name": "Burnley RB",
+          "short": "BUR"
+        },
+        {
+          "team_id": 4192,
+          "name": "Preston WB",
+          "short": "PRE"
+        },
+        {
+          "team_id": 176,
+          "name": "Blackburn BW",
+          "short": "BLB"
+        },
+        {
+          "team_id": 202,
+          "name": "Bolton WB",
+          "short": "BOL"
+        },
+        {
+          "team_id": 4194,
+          "name": "Sheffield RB",
+          "short": "SFR"
+        },
+        {
+          "team_id": 5624,
+          "name": "Lincoln RW",
+          "short": "LIN"
+        },
+        {
+          "team_id": 6069,
+          "name": "Wrexham RW",
+          "short": "WRE"
+        },
+        {
+          "team_id": 395,
+          "name": "Stoke RW",
+          "short": "STK"
+        },
+        {
+          "team_id": 383,
+          "name": "Derby WB",
+          "short": "DER"
+        },
+        {
+          "team_id": 388,
+          "name": "Norwich YG",
+          "short": "NWH"
+        },
+        {
+          "team_id": 208,
+          "name": "Wolverhampton YB",
+          "short": "WOL"
+        },
+        {
+          "team_id": 399,
+          "name": "West Bromwich WB",
+          "short": "WBW"
+        },
+        {
+          "team_id": 201,
+          "name": "Birmingham B",
+          "short": "BIR"
+        },
+        {
+          "team_id": 398,
+          "name": "Watford BY",
+          "short": "WAT"
+        },
+        {
+          "team_id": 1909,
+          "name": "Swansea W",
+          "short": "SWA"
+        },
+        {
+          "team_id": 1327,
+          "name": "Queen's Park BW",
+          "short": "QUP"
+        },
+        {
+          "team_id": 105,
+          "name": "West Ham RB",
+          "short": "WHA"
+        },
+        {
+          "team_id": 387,
+          "name": "Millwall BW",
+          "short": "MIL"
+        },
+        {
+          "team_id": 203,
+          "name": "Charlton RW",
+          "short": "CHA"
+        },
+        {
+          "team_id": 379,
+          "name": "Cardiff B",
+          "short": "CAR"
+        },
+        {
+          "team_id": 1760,
+          "name": "Bristol R",
+          "short": "BRR"
+        },
+        {
+          "team_id": 207,
+          "name": "Southampton RW",
+          "short": "SOU"
+        },
+        {
+          "team_id": 4365,
+          "name": "Portsmouth B",
+          "short": "POS"
+        }
+      ]
+    },
+    "340": {
+      "competition_id": 340,
+      "name": "Spanish 2nd Division",
+      "team_count": 22,
+      "team_ids": [
+        363,
+        4260,
+        4276,
+        4146,
+        5644,
+        4247,
+        4249,
+        2187,
+        266,
+        2523,
+        4272,
+        4395,
+        261,
+        4302,
+        4988,
+        359,
+        1765,
+        357,
+        4308,
+        5895,
+        4147,
+        364
+      ],
+      "teams": [
+        {
+          "team_id": 363,
+          "name": "Gijón RB",
+          "short": "GIJ"
+        },
+        {
+          "team_id": 4260,
+          "name": "Oviedo A",
+          "short": "OVI"
+        },
+        {
+          "team_id": 4276,
+          "name": "Vasco Gipuzkoa AB II",
+          "short": "VCG"
+        },
+        {
+          "team_id": 4146,
+          "name": "Eibar AR",
+          "short": "EIB"
+        },
+        {
+          "team_id": 5644,
+          "name": "Andorra la Vella AAR",
+          "short": "ANV"
+        },
+        {
+          "team_id": 4247,
+          "name": "Burgos NB",
+          "short": "BUG"
+        },
+        {
+          "team_id": 4249,
+          "name": "Vigo AB II",
+          "short": "VIG"
+        },
+        {
+          "team_id": 2187,
+          "name": "Girona R",
+          "short": "GIR"
+        },
+        {
+          "team_id": 266,
+          "name": "Valladolid MB",
+          "short": "VLL"
+        },
+        {
+          "team_id": 2523,
+          "name": "Sabadell AB",
+          "short": "SAB"
+        },
+        {
+          "team_id": 4272,
+          "name": "Leganés AB",
+          "short": "LEG"
+        },
+        {
+          "team_id": 4395,
+          "name": "Castellón NB",
+          "short": "CAS"
+        },
+        {
+          "team_id": 261,
+          "name": "Mallorca RN",
+          "short": "MLL"
+        },
+        {
+          "team_id": 4302,
+          "name": "Albacete BN",
+          "short": "ALB"
+        },
+        {
+          "team_id": 4988,
+          "name": "Elda RA",
+          "short": "ELD"
+        },
+        {
+          "team_id": 359,
+          "name": "Córdoba VB",
+          "short": "COR"
+        },
+        {
+          "team_id": 1765,
+          "name": "Granada RB",
+          "short": "GRA"
+        },
+        {
+          "team_id": 357,
+          "name": "Almería RB",
+          "short": "ALM"
+        },
+        {
+          "team_id": 4308,
+          "name": "Cádiz AA",
+          "short": "CAD"
+        },
+        {
+          "team_id": 5895,
+          "name": "Ceuta BR",
+          "short": "JCU"
+        },
+        {
+          "team_id": 4147,
+          "name": "Tenerife AB",
+          "short": "TEN"
+        },
+        {
+          "team_id": 364,
+          "name": "Las Palmas AA",
+          "short": "LAP"
+        }
+      ]
+    },
+    "346": {
+      "competition_id": 346,
+      "name": "Italian 2nd Division",
+      "team_count": 20,
+      "team_ids": [
+        4228,
+        337,
+        336,
+        2320,
+        4379,
+        4220,
+        237,
+        240,
+        4230,
+        1362,
+        4218,
+        4241,
+        235,
+        4377,
+        317,
+        4232,
+        4141,
+        2517,
+        4233,
+        238
+      ],
+      "teams": [
+        {
+          "team_id": 4228,
+          "name": "Südtirol BR",
+          "short": "SUD"
+        },
+        {
+          "team_id": 337,
+          "name": "Vicenza BR",
+          "short": "VIC"
+        },
+        {
+          "team_id": 336,
+          "name": "Verona GB",
+          "short": "VER"
+        },
+        {
+          "team_id": 2320,
+          "name": "Padova BR",
+          "short": "PAD"
+        },
+        {
+          "team_id": 4379,
+          "name": "Mantova BR",
+          "short": "MAV"
+        },
+        {
+          "team_id": 4220,
+          "name": "Cremona GR",
+          "short": "CRE"
+        },
+        {
+          "team_id": 237,
+          "name": "Modena GB",
+          "short": "MOD"
+        },
+        {
+          "team_id": 240,
+          "name": "Liguria B",
+          "short": "LIG"
+        },
+        {
+          "team_id": 4230,
+          "name": "Entella BA",
+          "short": "ENT"
+        },
+        {
+          "team_id": 1362,
+          "name": "Cesena BN",
+          "short": "CES"
+        },
+        {
+          "team_id": 4218,
+          "name": "Carrara AG",
+          "short": "CAA"
+        },
+        {
+          "team_id": 4241,
+          "name": "Pisa NA",
+          "short": "PIS"
+        },
+        {
+          "team_id": 235,
+          "name": "Empoli A",
+          "short": "EMP"
+        },
+        {
+          "team_id": 4377,
+          "name": "Arezzo G",
+          "short": "ARE"
+        },
+        {
+          "team_id": 317,
+          "name": "Ascoli BN",
+          "short": "ASC"
+        },
+        {
+          "team_id": 4232,
+          "name": "Benevento GR",
+          "short": "BEN"
+        },
+        {
+          "team_id": 4141,
+          "name": "Avellino BV",
+          "short": "AVE"
+        },
+        {
+          "team_id": 2517,
+          "name": "Stabia GB",
+          "short": "STA"
+        },
+        {
+          "team_id": 4233,
+          "name": "Catanzaro GR",
+          "short": "CAN"
+        },
+        {
+          "team_id": 238,
+          "name": "Palermo RN",
+          "short": "PAL"
+        }
+      ]
+    },
+    "588": {
+      "competition_id": 588,
+      "name": "Brazilian 2nd Division",
+      "team_count": 20,
+      "team_ids": [
+        2454,
+        5143,
+        1935,
+        1936,
+        2506,
+        5142,
+        1933,
+        2451,
+        2468,
+        2450,
+        5973,
+        5139,
+        5768,
+        2465,
+        5048,
+        5911,
+        5433,
+        2452,
+        2460,
+        5137
+      ],
+      "teams": [
+        {
+          "team_id": 2454,
+          "name": "Ceará PB",
+          "short": "CEA"
+        },
+        {
+          "team_id": 5143,
+          "name": "Fortaleza AVB",
+          "short": "FOR"
+        },
+        {
+          "team_id": 1935,
+          "name": "Recife Aflitos VB",
+          "short": "RAV"
+        },
+        {
+          "team_id": 1936,
+          "name": "Recife PV",
+          "short": "REC"
+        },
+        {
+          "team_id": 2506,
+          "name": "Maceió VB",
+          "short": "MCE"
+        },
+        {
+          "team_id": 5142,
+          "name": "Cuiabá VA",
+          "short": "CUI"
+        },
+        {
+          "team_id": 1933,
+          "name": "Goiás V",
+          "short": "GOI"
+        },
+        {
+          "team_id": 2451,
+          "name": "Goiânia PV",
+          "short": "GOP"
+        },
+        {
+          "team_id": 2468,
+          "name": "Vila Nova VB",
+          "short": "VLV"
+        },
+        {
+          "team_id": 2450,
+          "name": "Minas Gerais VP",
+          "short": "MGV"
+        },
+        {
+          "team_id": 5973,
+          "name": "São João del-Rei PB",
+          "short": "SJR"
+        },
+        {
+          "team_id": 5139,
+          "name": "Ribeirão Preto BVP",
+          "short": "RPB"
+        },
+        {
+          "team_id": 5768,
+          "name": "Novo Horizonte AP",
+          "short": "NOV"
+        },
+        {
+          "team_id": 2465,
+          "name": "Ponte Preta BP",
+          "short": "PPB"
+        },
+        {
+          "team_id": 5048,
+          "name": "Londrina AB",
+          "short": "LON"
+        },
+        {
+          "team_id": 5911,
+          "name": "São Bernardo AP",
+          "short": "SBD"
+        },
+        {
+          "team_id": 5433,
+          "name": "Ponta Grossa PB",
+          "short": "PGP"
+        },
+        {
+          "team_id": 2452,
+          "name": "Florianópolis AB",
+          "short": "FLO"
+        },
+        {
+          "team_id": 2460,
+          "name": "Criciúma ABP",
+          "short": "CRI"
+        },
+        {
+          "team_id": 5137,
+          "name": "Caxias do Sul VB",
+          "short": "CXS"
+        }
+      ]
+    }
+  }
+}

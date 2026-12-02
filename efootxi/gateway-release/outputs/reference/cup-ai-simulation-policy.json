@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "model": "efootxi_strength_poisson_v1",
+  "authority": "project_original",
+  "calibrated": false,
+  "official_formula_verified": false,
+  "scope": ["UCL", "WORLD_CUP", "EURO"],
+  "reason": "User authorized a shared strength-based offline formula when no official local formula is available.",
+  "provenance_display": "code_and_internal_configuration_only"
+}

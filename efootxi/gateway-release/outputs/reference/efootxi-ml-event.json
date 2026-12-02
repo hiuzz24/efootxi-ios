@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "ruleset": "efootxi-1.5-test-sprint-v1",
+  "enabled": true,
+  "event_id": 100004,
+  "event_end_time": 2147483647,
+  "event_panel_close_time": 2147483647,
+  "banner_file_name": "",
+  "use_ranking": "NO",
+  "initial_points": 10000,
+  "initial_life": 99,
+  "life_price": 0,
+  "manual_every": 5,
+  "reward_win": 300,
+  "reward_draw": 135,
+  "reward_lose": 60,
+  "experience_per_match": 400,
+  "initial_fans": 1000,
+  "level_points": {
+    "VERYEASY": 108,
+    "EASY": 156,
+    "NORMAL": 216,
+    "HARD": 300,
+    "VERYHARD": 408,
+    "HARDEST": 540,
+    "LEGEND": 696
+  },
+  "level_fans": {
+    "VERYEASY": 30,
+    "EASY": 50,
+    "NORMAL": 70,
+    "HARD": 100,
+    "VERYHARD": 150,
+    "HARDEST": 200,
+    "LEGEND": 300
+  },
+  "result_factors": {
+    "WIN": 1.0,
+    "DRAW": 0.4,
+    "LOSE": 0.2
+  },
+  "note": "Internal source=project_original; official_formula_verified=false. New rewards and current-card/coach pricing use ml_economy. Existing balances and purchased sell prices are preserved. No provenance text is sent to player UI. result_factors retain fan-gain factors; points have independent ml-economy-policy result_factors. Cohesion is normalized 0..100 by ml_synergy; valid historical values are preserved, scaled display values are not clamped to 100. Provenance remains code/config only.",
+  "unlimited_life": true,
+  "economy_policy": "efootxi_sprint_economy_v2",
+  "synergy_policy": "efootxi_sprint_synergy_v1"
+}

@@ -1,0 +1,1239 @@
+{
+  "schema": 1,
+  "native_sha256": "a3cffe8f86d87ecb6407e22363079bd5dc983e955eda69910dbbb4cabf84cd60",
+  "source": {
+    "resource_version": "311010101-github-v1",
+    "manifest_sha256": "58a0390b9a9dfff1229fda91de1b795b898d2ef28f2acd74e2f6a997efa9a57f",
+    "containers": [
+      {
+        "path": "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.pak",
+        "bytes": 365,
+        "sha256": "0eac8f5d8efe754227f36ea1e7f8faeea4afc21b7ba0e5c2c35dc14d5862d28d",
+        "zip": "resources-01.zip",
+        "zip_bytes": 997654107,
+        "zip_sha256": "acc382986c15988146105385f7a40c5bc7b61ccb9514fbfa6cd45bc3e0f11745",
+        "crc32": "2d914978",
+        "member_identity_verified": true
+      },
+      {
+        "path": "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.ucas",
+        "bytes": 257517248,
+        "sha256": "cf020450a9b9277072f34954d4dd01d39f509a64cbd06939f5ace90245e7419e",
+        "zip": "resources-01.zip",
+        "zip_bytes": 997654107,
+        "zip_sha256": "acc382986c15988146105385f7a40c5bc7b61ccb9514fbfa6cd45bc3e0f11745",
+        "crc32": "bf61b4a7",
+        "member_identity_verified": true
+      },
+      {
+        "path": "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc",
+        "bytes": 779229,
+        "sha256": "241601f786e035c381c097775ea9d472dba732bc81398bafbb3ebd606c174c7a",
+        "zip": "resources-01.zip",
+        "zip_bytes": 997654107,
+        "zip_sha256": "acc382986c15988146105385f7a40c5bc7b61ccb9514fbfa6cd45bc3e0f11745",
+        "crc32": "bd10266c",
+        "member_identity_verified": true
+      },
+      {
+        "path": "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.pak",
+        "bytes": 365,
+        "sha256": "1123252cd2112ce89691ffe88054d6bc07f6649ad664cdf82bcded61d371ce45",
+        "zip": "resources-03.zip",
+        "zip_bytes": 975005503,
+        "zip_sha256": "a1926849477dbfa734c430efe6a9147bacd94c8c446dd72cec7be50e0f97125a",
+        "crc32": "bc4e436c",
+        "member_identity_verified": true
+      },
+      {
+        "path": "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.ucas",
+        "bytes": 74635376,
+        "sha256": "f87e10fb1d1cf24d4e10ed816575bf6b65e01e0f74c971efa858a59625d4fe34",
+        "zip": "resources-03.zip",
+        "zip_bytes": 975005503,
+        "zip_sha256": "a1926849477dbfa734c430efe6a9147bacd94c8c446dd72cec7be50e0f97125a",
+        "crc32": "3ab27537",
+        "member_identity_verified": true
+      },
+      {
+        "path": "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc",
+        "bytes": 950227,
+        "sha256": "eb555296b3635e2fef26f78e122922a21134b19f244065c5db6ae09b1ea2ac66",
+        "zip": "resources-03.zip",
+        "zip_bytes": 975005503,
+        "zip_sha256": "a1926849477dbfa734c430efe6a9147bacd94c8c446dd72cec7be50e0f97125a",
+        "crc32": "718b61e4",
+        "member_identity_verified": true
+      }
+    ],
+    "name_policy": "Language-neutral native asset number; category titles remain native localized strings.",
+    "evidence_sha256": {
+      "installed-cdt-tables.cue4.json": "3f9f76bd3e4a98309eac22b8bc2c664863b366b87851fca4ef60be099be7c2c7",
+      "installed-resource01-extra-proof.json": "16082b2864d3950cb19787b99e2ec9096dabc0cdb0ac4a292539b608cf35a507",
+      "installed-resource03-extra-proof.json": "ce8ec10f35c9523d95e0004881e7c00d7b71e727937b150b57ceb60807ba0856",
+      "installed-container-provenance.json": "c348a708104b4cbee7b636671205e78b923ae7d5a0443a1f7c8a9e065431e0df",
+      "projection-consumers.cue4.json": "8a89c68a0e21cbc78e70625697b351a501483a2f9a6a147d536d541196092e76",
+      "liveupdate-extra-containers.json": "4a435d2c70b057173e335241c612abc3904f8b15d920bac5267907d0b3235db1",
+      "installed-resource02-extra-index.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "installed-resource04-extra-index.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "assets": [
+    {
+      "stadium_asset_type": "ADVERTISE",
+      "stadium_asset_id": 1,
+      "stadium_asset_name": "#00001",
+      "native_default": true,
+      "table": "CDT_CS_BillSet",
+      "resources": [
+        "/Game/Assets/bg/common/bill/custom_00001/bill_custom_00001.bill_custom_00001"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ADVERTISE",
+      "stadium_asset_id": 2,
+      "stadium_asset_name": "#00002",
+      "native_default": false,
+      "table": "CDT_CS_BillSet",
+      "resources": [
+        "/Game/Assets/bg/common/bill/custom_00002/bill_custom_00002.bill_custom_00002"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ADVERTISE",
+      "stadium_asset_id": 31,
+      "stadium_asset_name": "#00031",
+      "native_default": false,
+      "table": "CDT_CS_BillSet",
+      "resources": [
+        "/Game/Assets/bg/common/bill/custom_00031/bill_custom_00031.bill_custom_00031"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ADVERTISE",
+      "stadium_asset_id": 62,
+      "stadium_asset_name": "#00062",
+      "native_default": false,
+      "table": "CDT_CS_BillSet",
+      "resources": [
+        "/Game/Assets/bg/common/bill/custom_00062/bill_custom_00062.bill_custom_00062"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 1,
+      "stadium_asset_name": "#00001",
+      "native_default": true,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_arch_ep00001.SM_arch_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_ballstand_ep00001.SM_ballstand_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_circlebanner_ep00001_yuka.SM_circlebanner_ep00001_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_entrancecarpet_ep00001.SM_entrancecarpet_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_fb_ep00001_pv0.SM_fb_ep00001_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/T_choreo_00001_bsm_alp.T_choreo_00001_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 2,
+      "stadium_asset_name": "#00002",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00002/SM_arch_ep00002.SM_arch_ep00002",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00002/SM_ballstand_ep00002.SM_ballstand_ep00002",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00002/SM_circlebanner_ep00002.SM_circlebanner_ep00002",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00002/SM_entrancecarpet_ep00002.SM_entrancecarpet_ep00002",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00002/SM_fb_ep00002_1i.SM_fb_ep00002_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00002/T_choreo_00002_bsm_alp.T_choreo_00002_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 3,
+      "stadium_asset_name": "#00003",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_arch_ep00001.SM_arch_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_ballstand_ep00001.SM_ballstand_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_circlebanner_ep00001_yuka.SM_circlebanner_ep00001_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_entrancecarpet_ep00001.SM_entrancecarpet_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_fb_ep00001_pv0.SM_fb_ep00001_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/T_choreo_00001_bsm_alp.T_choreo_00001_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 4,
+      "stadium_asset_name": "#00004",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_arch_ep00001.SM_arch_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_ballstand_ep00001.SM_ballstand_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_circlebanner_ep00001_yuka.SM_circlebanner_ep00001_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_entrancecarpet_ep00001.SM_entrancecarpet_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_fb_ep00001_pv0.SM_fb_ep00001_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/T_choreo_00001_bsm_alp.T_choreo_00001_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 5,
+      "stadium_asset_name": "#00005",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00005/SM_arch_ep00005.SM_arch_ep00005",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00005/SM_ballstand_ep00005.SM_ballstand_ep00005",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00005/SM_circlebanner_ep00005_yuka.SM_circlebanner_ep00005_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00005/SM_entrancecarpet_ep00005.SM_entrancecarpet_ep00005",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00005/SM_fb_ep00005_pv0.SM_fb_ep00005_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00005/T_choreo_00005_bsm_alp.T_choreo_00005_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 6,
+      "stadium_asset_name": "#00006",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00006/SM_arch_ep00006.SM_arch_ep00006",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00006/SM_ballstand_ep00006.SM_ballstand_ep00006",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00006/SM_circlebanner_ep00006n.SM_circlebanner_ep00006n",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00006/SM_entrancecarpet_ep00006.SM_entrancecarpet_ep00006",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00006/SM_fb_ep00006_pv0.SM_fb_ep00006_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00006/T_choreo_00006_bsm_alp.T_choreo_00006_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 7,
+      "stadium_asset_name": "#00007",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_arch_ep00001.SM_arch_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_ballstand_ep00001.SM_ballstand_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_circlebanner_ep00001_yuka.SM_circlebanner_ep00001_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_entrancecarpet_ep00001.SM_entrancecarpet_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_fb_ep00001_pv0.SM_fb_ep00001_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/T_choreo_00001_bsm_alp.T_choreo_00001_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 21,
+      "stadium_asset_name": "#00021",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_arch_ep00001.SM_arch_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_ballstand_ep00001.SM_ballstand_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_circlebanner_ep00001_yuka.SM_circlebanner_ep00001_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_entrancecarpet_ep00001.SM_entrancecarpet_ep00001",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/SM_fb_ep00001_pv0.SM_fb_ep00001_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00001/T_choreo_00001_bsm_alp.T_choreo_00001_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 31,
+      "stadium_asset_name": "#00031",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00031/SM_arch_ep00031.SM_arch_ep00031",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00031/SM_ballstand_ed00031B.SM_ballstand_ed00031B",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00031/SM_circlebanner_ep00031.SM_circlebanner_ep00031",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00031/SM_entrancecarpet_ep00031.SM_entrancecarpet_ep00031",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00031/SM_fb_ep00031_1i.SM_fb_ep00031_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00031/T_choreo_00031_bsm.T_choreo_00031_bsm",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 41,
+      "stadium_asset_name": "#00041",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00041/SM_arch_ep00041.SM_arch_ep00041",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00041/SM_ballstand_ep00041.SM_ballstand_ep00041",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00041/SM_circlebanner_ep00041.SM_circlebanner_ep00041",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00041/SM_entrancecarpet_ep00041.SM_entrancecarpet_ep00041",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00041/SM_fb_ep00041_1i.SM_fb_ep00041_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00041/T_choreo_00041_bsm_alp.T_choreo_00041_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 42,
+      "stadium_asset_name": "#00042",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00042/SM_arch_ep00042.SM_arch_ep00042",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00042/SM_ballstand_ep00042.SM_ballstand_ep00042",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00042/SM_circlebanner_ep00042.SM_circlebanner_ep00042",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00042/SM_entrancecarpet_ep00042.SM_entrancecarpet_ep00042",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00042/SM_fb_ep00042_1i.SM_fb_ep00042_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00042/T_choreo_00042_bsm_alp.T_choreo_00042_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 51,
+      "stadium_asset_name": "#00051",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00051/SM_arch_ep00051.SM_arch_ep00051",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00051/SM_ballstand_ep00051.SM_ballstand_ep00051",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00051/SM_circlebanner_ep00051_yuka.SM_circlebanner_ep00051_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00051/SM_entrancecarpet_ep00051.SM_entrancecarpet_ep00051",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00051/SM_fb_ep00051_pv0.SM_fb_ep00051_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00051/T_choreo_00051_bsm_alp.T_choreo_00051_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 61,
+      "stadium_asset_name": "#00061",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00061/SM_arch_ep00061.SM_arch_ep00061",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00061/SM_ballstand_ep00061.SM_ballstand_ep00061",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00061/SM_circlebanner_ep00061_yuka.SM_circlebanner_ep00061_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00061/SM_ctm_FB_000061_kuriR_pv0_am.SM_ctm_FB_000061_kuriR_pv0_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00061/SM_entrancecarpet_ep00061.SM_entrancecarpet_ep00061",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00061/T_choreo_00061_bsm_alp.T_choreo_00061_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 62,
+      "stadium_asset_name": "#00062",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00062/SM_arch_ep00062.SM_arch_ep00062",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00062/SM_ballstand_ep00062.SM_ballstand_ep00062",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00062/SM_circlebanner_ep00062_yuka.SM_circlebanner_ep00062_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00062/SM_entrancecarpet_ep00062.SM_entrancecarpet_ep00062",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00062/SM_fb_ep00062_pv0.SM_fb_ep00062_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00062/T_choreo_00062_bsm_alp.T_choreo_00062_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 65,
+      "stadium_asset_name": "#00065",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/SM_arch_ep00065.SM_arch_ep00065",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/SM_ballstand_ep00065.SM_ballstand_ep00065",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/SM_circlebanner_ep00065_yuka.SM_circlebanner_ep00065_yuka",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/SM_entrancecarpet_ep00065.SM_entrancecarpet_ep00065",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/SM_fb_ep00065B_pv0.SM_fb_ep00065B_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/SM_nobori_ep00065.SM_nobori_ep00065",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00065/T_choreo_00065_bsm_alp.T_choreo_00065_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 67,
+      "stadium_asset_name": "#00067",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00067/SM_arch_ep00067.SM_arch_ep00067",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00067/SM_ballstand_ep00067.SM_ballstand_ep00067",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00067/SM_circlebanner_ep00067n.SM_circlebanner_ep00067n",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00067/SM_entrancecarpet_ep00067.SM_entrancecarpet_ep00067",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00067/SM_fb_ep00067_pv0.SM_fb_ep00067_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00067/T_choreo_00067_bsm_alp.T_choreo_00067_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 68,
+      "stadium_asset_name": "#00068",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00068/SM_arch_ep00068.SM_arch_ep00068",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00068/SM_ballstand_ep00068.SM_ballstand_ep00068",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00068/SM_circlebanner_ep00068n.SM_circlebanner_ep00068n",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00068/SM_entrancecarpet_ep00068.SM_entrancecarpet_ep00068",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00068/SM_fb_ep00068_pv0.SM_fb_ep00068_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00068/T_choreo_00068_bsm_alp.T_choreo_00068_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 69,
+      "stadium_asset_name": "#00069",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00069/SM_arch_ep00069.SM_arch_ep00069",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00069/SM_ballstand_ep00069.SM_ballstand_ep00069",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00069/SM_circlebanner_ep00069.SM_circlebanner_ep00069",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00069/SM_entrancecarpet_ep00069.SM_entrancecarpet_ep00069",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00069/SM_fb_ep00069_1i.SM_fb_ep00069_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00069/T_choreo_00069_bsm.T_choreo_00069_bsm",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 70,
+      "stadium_asset_name": "#00070",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00070/SM_arch_ep00070.SM_arch_ep00070",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00070/SM_ballstand_ep00070.SM_ballstand_ep00070",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00070/SM_circlebanner_ep00070.SM_circlebanner_ep00070",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00070/SM_entrancecarpet_ep00070.SM_entrancecarpet_ep00070",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00070/SM_fb_ep00070_1i.SM_fb_ep00070_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00070/T_choreo_00070_bsm.T_choreo_00070_bsm",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 71,
+      "stadium_asset_name": "#00071",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00071/SM_arch_ep00071.SM_arch_ep00071",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00071/SM_ballstand_ep00071.SM_ballstand_ep00071",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00071/SM_circlebanner_ep00071n.SM_circlebanner_ep00071n",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00071/SM_entrancecarpet_ep00071.SM_entrancecarpet_ep00071",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00071/SM_fb_ep00071_pv0.SM_fb_ep00071_pv0",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00071/T_choreo_00071_bsm_alp.T_choreo_00071_bsm_alp",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_away.SM_e_banner_cmn_away",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_e_banner_cmn_home.SM_e_banner_cmn_home",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_4persons_pv0_am.SM_flagbearerB_4persons_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "ENTRANCE",
+      "stadium_asset_id": 72,
+      "stadium_asset_name": "#00072",
+      "native_default": false,
+      "table": "CDT_CS_EntranceSet1",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00072/SM_arch_ep00072.SM_arch_ep00072",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00072/SM_ballstand_ep00072.SM_ballstand_ep00072",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00072/SM_circlebanner_ep00072.SM_circlebanner_ep00072",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00072/SM_entrancecarpet_ep00072.SM_entrancecarpet_ep00072",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00072/SM_fb_ep00072_1i.SM_fb_ep00072_1i",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/00072/T_choreo_00072_bsm.T_choreo_00072_bsm",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_away_am.SM_unibaner_away_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/banner/SM_unibaner_home_am.SM_unibaner_home_am",
+        "/Game/Assets/bg/AdditionalAsset/Entrance/common/flag/SM_flagbearerB_pv0_am.SM_flagbearerB_pv0_am"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 1,
+      "stadium_asset_name": "#00001",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect01.GoalEffect01"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 2,
+      "stadium_asset_name": "#00002",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect02.GoalEffect02"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 3,
+      "stadium_asset_name": "#00003",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect03.GoalEffect03"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 4,
+      "stadium_asset_name": "#00004",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect04.GoalEffect04"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 5,
+      "stadium_asset_name": "#00005",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect05.GoalEffect05"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 6,
+      "stadium_asset_name": "#00006",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect06.GoalEffect06"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 31,
+      "stadium_asset_name": "#00031",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect31.GoalEffect31"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 32,
+      "stadium_asset_name": "#00032",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect32.GoalEffect32"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "EFFECT_GOAL",
+      "stadium_asset_id": 33,
+      "stadium_asset_name": "#00033",
+      "native_default": false,
+      "table": "CDT_CS_GoalEffect1",
+      "resources": [
+        "/Game/Assets/effect/GoalEffect/Levels/GoalEffect33.GoalEffect33"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_02/311010101/311010101/assets/pc0103_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 1,
+      "stadium_asset_name": "#00001",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00001/SM_object_00001_high.SM_object_00001_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00001/SM_object_00001_low.SM_object_00001_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 2,
+      "stadium_asset_name": "#00002",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00002/SM_object_00002_high.SM_object_00002_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00002/SM_object_00002_low.SM_object_00002_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 3,
+      "stadium_asset_name": "#00003",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00003/SM_object_00003_high.SM_object_00003_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00003/SM_object_00003_low.SM_object_00003_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 4,
+      "stadium_asset_name": "#00004",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00004/SM_object_00004_high.SM_object_00004_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00004/SM_object_00004_low.SM_object_00004_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 5,
+      "stadium_asset_name": "#00005",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00005/SM_object_00005_high.SM_object_00005_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00005/SM_object_00005_low.SM_object_00005_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 6,
+      "stadium_asset_name": "#00006",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00006/SM_object_00006_high.SM_object_00006_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00006/SM_object_00006_low.SM_object_00006_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 7,
+      "stadium_asset_name": "#00007",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00007/SM_object_00007_high.SM_object_00007_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00007/SM_object_00007_low.SM_object_00007_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 8,
+      "stadium_asset_name": "#00008",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00008/SM_object_00008_high.SM_object_00008_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00008/SM_object_00008_low.SM_object_00008_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 9,
+      "stadium_asset_name": "#00009",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00009/SM_object_00009_high.SM_object_00009_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00009/SM_object_00009_low.SM_object_00009_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 10,
+      "stadium_asset_name": "#00010",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00010/SM_object_00010_high.SM_object_00010_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00010/SM_object_00010_low.SM_object_00010_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 11,
+      "stadium_asset_name": "#00011",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00011/SM_object_00011_high.SM_object_00011_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00011/SM_object_00011_low.SM_object_00011_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 31,
+      "stadium_asset_name": "#00031",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00031/SM_object_00031_high.SM_object_00031_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00031/SM_object_00031_low.SM_object_00031_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 32,
+      "stadium_asset_name": "#00032",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00032/SM_object_00032_high.SM_object_00032_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00032/SM_object_00032_low.SM_object_00032_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 33,
+      "stadium_asset_name": "#00033",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00033/SM_object_00033_high.SM_object_00033_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00033/SM_object_00033_low.SM_object_00033_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 41,
+      "stadium_asset_name": "#00041",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00041/SM_object_00041_high.SM_object_00041_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00041/SM_object_00041_low.SM_object_00041_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 42,
+      "stadium_asset_name": "#00042",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00042/SM_object_00042_high.SM_object_00042_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00042/SM_object_00042_low.SM_object_00042_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 51,
+      "stadium_asset_name": "#00051",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00051/SM_object_00051_high.SM_object_00051_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00051/SM_object_00051_low.SM_object_00051_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 52,
+      "stadium_asset_name": "#00052",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00052/SM_object_00052_high.SM_object_00052_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00052/SM_object_00052_low.SM_object_00052_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 61,
+      "stadium_asset_name": "#00061",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00061/SM_object_00061_high.SM_object_00061_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00061/SM_object_00061_low.SM_object_00061_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 62,
+      "stadium_asset_name": "#00062",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00062/SM_object_00062_high.SM_object_00062_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00062/SM_object_00062_low.SM_object_00062_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 63,
+      "stadium_asset_name": "#00063",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00063/SM_object_00063_high.SM_object_00063_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00063/SM_object_00063_low.SM_object_00063_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 71,
+      "stadium_asset_name": "#00071",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00071/SM_object_00071_high.SM_object_00071_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00071/SM_object_00071_low.SM_object_00071_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 76,
+      "stadium_asset_name": "#00076",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00076/SM_object_00076_high.SM_object_00076_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00076/SM_object_00076_low.SM_object_00076_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 77,
+      "stadium_asset_name": "#00077",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00077/SM_object_00077_high.SM_object_00077_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00077/SM_object_00077_low.SM_object_00077_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 78,
+      "stadium_asset_name": "#00078",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00078/SM_object_00078_high.SM_object_00078_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00078/SM_object_00078_low.SM_object_00078_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 79,
+      "stadium_asset_name": "#00079",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00079/SM_object_00079_high.SM_object_00079_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00079/SM_object_00079_low.SM_object_00079_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 80,
+      "stadium_asset_name": "#00080",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00080/SM_object_00080_high.SM_object_00080_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00080/SM_object_00080_low.SM_object_00080_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 81,
+      "stadium_asset_name": "#00081",
+      "native_default": false,
+      "table": "CDT_CS_PitchsideObject",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00081/SM_object_00081_high.SM_object_00081_high",
+        "/Game/Assets/bg/AdditionalAsset/Object/00081/SM_object_00081_low.SM_object_00081_low"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_GOAL",
+      "stadium_asset_id": 1,
+      "stadium_asset_name": "#00001",
+      "native_default": true,
+      "table": "CDT_CS_Projection_Goal",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/Materials/CommonSource/00001/T_00001_Main.T_00001_Main"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_GOAL",
+      "stadium_asset_id": 32,
+      "stadium_asset_name": "#00032",
+      "native_default": false,
+      "table": "CDT_CS_Projection_Goal",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/Goal/00031/T_PjGoal_00031_001.T_PjGoal_00031_001"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_GOAL",
+      "stadium_asset_id": 61,
+      "stadium_asset_name": "#00061",
+      "native_default": false,
+      "table": "CDT_CS_Projection_Goal",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/Goal/00061/T_PjGoal_00061_001.T_PjGoal_00061_001",
+        "/Game/Assets/bg/AdditionalAsset/Projection/Goal/00061/T_PjGoal_00061_002.T_PjGoal_00061_002",
+        "/Game/Assets/bg/AdditionalAsset/Projection/Goal/00061/T_PjGoal_00061_003.T_PjGoal_00061_003"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_GOAL",
+      "stadium_asset_id": 64,
+      "stadium_asset_name": "#00064",
+      "native_default": false,
+      "table": "CDT_CS_Projection_Goal",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/Goal/00064/T_PjGoal_00064_001.T_PjGoal_00064_001",
+        "/Game/Assets/bg/AdditionalAsset/Projection/Goal/00064/T_PjGoal_00064_002.T_PjGoal_00064_002"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_KICKOFF",
+      "stadium_asset_id": 1,
+      "stadium_asset_name": "#00001",
+      "native_default": true,
+      "table": "CDT_CS_Projection_Kickoff",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/Materials/CommonSource/00001/T_00001_Main.T_00001_Main",
+        "/Game/Assets/bg/AdditionalAsset/Projection/Materials/CommonSource/00001/T_00001_TextMain.T_00001_TextMain"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_KICKOFF",
+      "stadium_asset_id": 61,
+      "stadium_asset_name": "#00061",
+      "native_default": false,
+      "table": "CDT_CS_Projection_Kickoff",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/KickOff/00061/T_PjKickoff_00061_001.T_PjKickoff_00061_001"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_KICKOFF",
+      "stadium_asset_id": 62,
+      "stadium_asset_name": "#00062",
+      "native_default": false,
+      "table": "CDT_CS_Projection_Kickoff",
+      "resources": [
+        "/Game/Assets/bg/AdditionalAsset/Projection/KickOff/00062/T_PjKickoff_00062_001.T_PjKickoff_00062_001"
+      ],
+      "containers": [
+        "assetpacks/pad_ff_05/311010101/311010101/assets/pc3001_mobile_and.utoc"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 64,
+      "missing": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00064/object_00064.object_00064"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 65,
+      "missing": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00065/object_00065.object_00065"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 66,
+      "missing": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00066/object_00066.object_00066"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 67,
+      "missing": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00067/object_00067.object_00067"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 72,
+      "missing": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00072/SM_object_00072.SM_object_00072"
+      ]
+    },
+    {
+      "stadium_asset_type": "OBJECT",
+      "stadium_asset_id": 73,
+      "missing": [
+        "/Game/Assets/bg/AdditionalAsset/Object/00073/SM_object_00073.SM_object_00073"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_GOAL",
+      "stadium_asset_id": 31,
+      "missing": [
+        "/Game/Movies/bg/Custom/ProjectionGoal/00031/MT_PjGoal_00031_base_MT.MT_PjGoal_00031_base_MT",
+        "/Game/Movies/bg/Custom/ProjectionGoal/00031/MT_PjGoal_00031_goal_MT.MT_PjGoal_00031_goal_MT"
+      ]
+    },
+    {
+      "stadium_asset_type": "PROJECTION_KICKOFF",
+      "stadium_asset_id": 31,
+      "missing": [
+        "/Game/Movies/bg/Custom/ProjectionKickoff/00031/MT_PjKickoff_00031_MT.MT_PjKickoff_00031_MT"
+      ]
+    }
+  ]
+}

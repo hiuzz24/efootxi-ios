@@ -1,0 +1,37 @@
+# Local builds, caches, and private AWS / device files
+__pycache__/
+*.cpython-*.pyc
+*.pyo
+.venv/
+venv/
+build/
+out/
+review/
+private/
+
+# Never commit AWS / online credentials or private keys
+online.json
+client.json
+client.json.*
+server.env
+*.pem
+!efootxi/bridge/cacert.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Large proprietary game binaries & saves
+*.ipa
+*.apk
+*.cpk
+*.pak
+*.ucas
+*.utoc
+*.efr
+*.dylib
+*.sqlite3
+*.db
+*.building
+*.part
+.DS_Store
+Thumbs.db

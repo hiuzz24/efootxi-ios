@@ -1,0 +1,242 @@
+[
+  {
+    "file": "efootxi-home-players.jpg",
+    "bytes": 40127,
+    "sha256": "3e2c54e557cb052a8d8c582dddeaaa55058b70b4a3dd389a89af100457f06039",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "card_ids": [
+      "88046292727298",
+      "88046292831741",
+      "88046292698013"
+    ],
+    "source_art_sha256": "33bdf391bc97ac1794399f0d0e9f3d2a60c688a28a1bc45b76a66af425532a9d",
+    "source": "user supplied October 19 midfielders artwork"
+  },
+  {
+    "file": "efootxi-home-diy.jpg",
+    "bytes": 63441,
+    "sha256": "eade38754e182f3892cd4f23ce09c15f7c1218481cd9d78578280cf309b29c68",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "diy"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-editor.jpg",
+    "bytes": 78559,
+    "sha256": "1bc1393a7e14143a864acffd26b9f4288d5593e0a681ba0d97add9dd0df713d2",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "owned_copy_editor",
+      "level_limit_100",
+      "weak_foot",
+      "booster_slots"
+    ],
+    "source": "rendered feature illustration; original card data stays unchanged"
+  },
+  {
+    "file": "efootxi-home-skills.jpg",
+    "bytes": 67768,
+    "sha256": "29b17a02fa3b6ca6811be0b951b53c64606a9986244be269bffb6f1ead2893ed",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "skills"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-trending.jpg",
+    "bytes": 68752,
+    "sha256": "aea8aa665edd352f22ac90410ff369ae955c255ddfe31157a5309d802bba8069",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "trending"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-boosters.jpg",
+    "bytes": 63179,
+    "sha256": "aca599ebdde0a7cbfcd746c51de04c8b06e09ae6ac7de52b497b353e2331837b",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "boosters"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-search.jpg",
+    "bytes": 73129,
+    "sha256": "0dc2fcf86c57e0e074f7117dbe334e774d298a22dc1208fd33965e3d9228fe92",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "search"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-plans.jpg",
+    "bytes": 67905,
+    "sha256": "920458020e816442edd5a0d9539e44597326ffd25933aece7a0afa955b4a7ce4",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "plans"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-stadium.jpg",
+    "bytes": 75984,
+    "sha256": "63bb4c821608e982392ee100149c7099d8210ea42a264a59cb596137fdd34e8e",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "stadium"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-shop.jpg",
+    "bytes": 73990,
+    "sha256": "0be003bbddd369b3529f05ba8d44e6ba8ff0957527074d1aa669ead1522da921",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "shop"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-kits.jpg",
+    "bytes": 74130,
+    "sha256": "c14af14ea60d3da119ba2b4d5b7b25d5494f18fd50772ce2690c54b1d27769f4",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "kits"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-patches.jpg",
+    "bytes": 77604,
+    "sha256": "fab8f17329cdc1ce7b19f2bf74205f7197d653a3a748e1892a5042b6492e6882",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "patches"
+    ],
+    "source": "rendered bilingual feature illustration"
+  },
+  {
+    "file": "efootxi-home-fps.jpg",
+    "bytes": 72802,
+    "sha256": "e1ed8da7dc46a3c6b3cf98ed89acaf056da742275e5c9866dc96051fbaf463df",
+    "width": 1536,
+    "height": 420,
+    "footer_links": [
+      "Telegram  https://t.me/efootxi",
+      "GitHub  https://github.com/maxlzyver/efootxi"
+    ],
+    "footer_top": 336,
+    "bilingual": true,
+    "edition": "V1.4test1",
+    "feature_ids": [
+      "fps"
+    ],
+    "source": "rendered bilingual feature illustration"
+  }
+]

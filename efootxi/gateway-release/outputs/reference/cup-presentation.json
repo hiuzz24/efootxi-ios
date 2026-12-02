@@ -1,0 +1,1608 @@
+{
+  "schema": 1,
+  "globalworldcup": {
+    "available": false,
+    "reason": "资源未提供"
+  },
+  "modes": {
+    "UCL": {
+      "scope": "competition_session",
+      "strategy": "baseline_native",
+      "runtime_enabled": false,
+      "custom_materials_available": false,
+      "assets": [],
+      "note": "Use the existing current baseline; no complete new UCL presentation is claimed."
+    },
+    "WORLD_CUP": {
+      "scope": "competition_session",
+      "strategy": "isolated_material_candidates",
+      "runtime_enabled": false,
+      "custom_materials_available": false,
+      "source": {
+        "id": "wc26_patch_10_5_1_pc7000",
+        "version_name": "10.5.1",
+        "version_code": 310050101,
+        "apk_sha256": "047c98d73774e4073ddb0d5c655b7af4d1fab70961c21d832dd0a28eff8972a3",
+        "archive_sha256": "3791579c0b547186b4bb2d5ef79b9bbd9b5091deff5f5817efcb54e54703c272",
+        "pak_member": "assetpacks/pad_ff_00/310050101/310050101/assets/pc7000_mobile_and.pak",
+        "utoc_member": "assetpacks/pad_ff_00/310050101/310050101/assets/pc7000_mobile_and.utoc",
+        "ucas_member": "assetpacks/pad_ff_00/310050101/310050101/assets/pc7000_mobile_and.ucas",
+        "utoc_sha256": "354fc0bb04ce6594fde2776321f8e9c086dda18b53dbcafbb20c5a07649d1c26",
+        "ucas_sha256": "b179b67caffe7db7c984fbd90cbb68d5e82f8bbbe459a53b4148d697773a4b36",
+        "mount_point": "../../../WORLD_CUP/Content/Assets/",
+        "container_format": "IoStore_v2_unencrypted_Zlib"
+      },
+      "assets": [
+        {
+          "logical_key": "score_match_original_matchscoreplate_2",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_2.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_2",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1101,
+          "raw_sha256": "6b8dcbd70b49bb513c9f71439aab953f64e8e85fa3b69cc3593b073fe9f8762d",
+          "toc_chunk_sha1": "d1d2a3ff75e1ec369c54315cf659c891860980f2",
+          "chunk_id": "109de7eebe3a363f00000002",
+          "chunk_index": 4595,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_2",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_original_matchscoreplate_1",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_1.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_1",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1055,
+          "raw_sha256": "ffcbb8c73caa271be765a746668c92ade75a9929a92c24fddc04b9d2fdc0eeb8",
+          "toc_chunk_sha1": "b905d8c58510663d3b4ec9311aa32fb60aa6a294",
+          "chunk_id": "ed5306497c00a62c00000002",
+          "chunk_index": 4594,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_1",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_original_matchscoreplate_0",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_0.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_0",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1055,
+          "raw_sha256": "0acd3b59944dfdd2ad6e2f8c45dee7b9fc6a9dacb0fe52de56d5d7e4864addf9",
+          "toc_chunk_sha1": "f632733296aef58a885c10024ba1a9450a4d589f",
+          "chunk_id": "e6df30a4092820f400000002",
+          "chunk_index": 4593,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScorePlate_0",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_original_matchscorelogo",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScoreLogo.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScoreLogo",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 7465,
+          "raw_sha256": "e20115956105893f0a39b8832c741889ba7dfb8de387a0e74ba2c3c1b7d6495c",
+          "toc_chunk_sha1": "5dd89fe9cc9786efae806acf1f798f7dce9a78a3",
+          "chunk_id": "e34e237fd1945d0300000002",
+          "chunk_index": 4592,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/Tex720/MatchScoreLogo",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_0164f_matchscoreplate_2",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_2.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_2",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1109,
+          "raw_sha256": "8cd0152498437b52c297938f04815973579a242b8c50d86022d1ab69582c71bc",
+          "toc_chunk_sha1": "1c31d2634e55d1dc3d702d27a127f7e09b357afc",
+          "chunk_id": "7079732d40ef2ed700000002",
+          "chunk_index": 4591,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_2",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_0164f_matchscoreplate_1",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_1.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_1",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1063,
+          "raw_sha256": "e1445a5ae7c89c4871de8f204b32f9d4268670224af83cf01b322b8ba9fe07f5",
+          "toc_chunk_sha1": "2e133073196fb39e15163aa08eb4250a48e1e86b",
+          "chunk_id": "aee551eaf438eb7f00000002",
+          "chunk_index": 4590,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_1",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_0164f_matchscoreplate_0",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_0.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_0",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1063,
+          "raw_sha256": "4e754b8509d5536436d7f6420e63cfdaa520820cd0a7b65b4ec527b9089f2b5e",
+          "toc_chunk_sha1": "e6507a6dbe751e6332183ea1ee4193b6334712c8",
+          "chunk_id": "c7bdaf1479dc40fe00000002",
+          "chunk_index": 4589,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScorePlate_0",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_match_0164f_matchscorelogo",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScoreLogo.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScoreLogo",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 7473,
+          "raw_sha256": "e8771a280c056ddcdf962f24860df31f79e78de6c15c0734e7321c9402c7c4fc",
+          "toc_chunk_sha1": "7f4964b1215cd3a02f2aa39746ac130e8aed9bea",
+          "chunk_id": "042fda7e65c775e700000002",
+          "chunk_index": 4588,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchScore/0164F/Tex720/MatchScoreLogo",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_original_matchpkscoreplate_yellow",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Yellow.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Yellow",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1079,
+          "raw_sha256": "b0275733fd501da39bee4d97f592c2649bcb9814788fb1a734eddfba17b11617",
+          "toc_chunk_sha1": "c819592e77ea7ffa02a2426ccd52e2a43073ffa9",
+          "chunk_id": "60df35f1e7a8be9400000002",
+          "chunk_index": 4581,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Yellow",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_original_matchpkscoreplate_red",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Red.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Red",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1117,
+          "raw_sha256": "2c43bceccd872d06d91d9b9b32ee752e399789b9acc15537e0587dee9d7cb972",
+          "toc_chunk_sha1": "650d87a5a5505eff98b0363ffbc47e8c196fbb38",
+          "chunk_id": "fdf6dbeefcab9c2200000002",
+          "chunk_index": 4580,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Red",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_original_matchpkscoreplate_grey",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Grey.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Grey",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1117,
+          "raw_sha256": "d796a7d48a0a6beeef9513bb3995b251d0490e419432f25795af7d34e465f6d9",
+          "toc_chunk_sha1": "6d8679fac2ac945d4aa6a5b8db462729357def11",
+          "chunk_id": "df5e7faa89ef347800000002",
+          "chunk_index": 4579,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Grey",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_original_matchpkscoreplate_green",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Green.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Green",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1125,
+          "raw_sha256": "9d404075b2734273fa9c3abc1eee5da41e36dfdd3048e8b6917bc45f6bc64517",
+          "toc_chunk_sha1": "4e8e42aa8f540891a516faed393cea34439cb55a",
+          "chunk_id": "38773bbb0633b68b00000002",
+          "chunk_index": 4578,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Green",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_original_matchpkscoreplate_blue",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Blue.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Blue",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1071,
+          "raw_sha256": "4c9b2ab59e5126a91c6cba39c36cad7bfc93642c621c2c209f05903e84e923bf",
+          "toc_chunk_sha1": "2cc4af22c9f977615c2363a45fe4d4018423b881",
+          "chunk_id": "70c117a5d450476900000002",
+          "chunk_index": 4577,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScorePlate_Blue",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_original_matchpkscoreline_yellow",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScoreLine_Yellow.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScoreLine_Yellow",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1071,
+          "raw_sha256": "a7c4ce3885170abf2c83c14916b294fee673ff8b837557ae35131c3587f88828",
+          "toc_chunk_sha1": "3c71ae2cc79f7717a4e4d303fe546389589f3007",
+          "chunk_id": "3ba43e26c91324cd00000002",
+          "chunk_index": 4576,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/Tex720/MatchPKScoreLine_Yellow",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_0164f_matchpkscoreplate_yellow",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScorePlate_Yellow.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScorePlate_Yellow",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1079,
+          "raw_sha256": "1bb607bd35162416c5c693434d953da19c50e681a05e845f17a2d030ca146446",
+          "toc_chunk_sha1": "532d66c89f92f05df7e5035b1f3d0d54bb5d67b6",
+          "chunk_id": "d66e1df8c57fa51f00000002",
+          "chunk_index": 4575,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScorePlate_Yellow",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_0164f_matchpkscoreplate_blue",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScorePlate_Blue.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScorePlate_Blue",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1079,
+          "raw_sha256": "c6ba0542fec46c3dfd39e8429b479d189bc4c8d05861565403e5d1cd9f236168",
+          "toc_chunk_sha1": "17c3b015909d280aad2eed2b39bd73ae31ce8248",
+          "chunk_id": "9a16e963db75682c00000002",
+          "chunk_index": 4574,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScorePlate_Blue",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "score_matchpk_0164f_matchpkscoreline_yellow",
+          "category": "scoreboard",
+          "source_path": "ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScoreLine_Yellow.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScoreLine_Yellow",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1079,
+          "raw_sha256": "c0b15c804b1e9b681e232b58dc476f7e5bf83c5cc6f22d0c4a87dffba93c30dd",
+          "toc_chunk_sha1": "7e59e87e6428dadf9408af14d87581963b393788",
+          "chunk_id": "bdcd714cdebd616600000002",
+          "chunk_index": 4573,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/TVGraphics/SwitchAssets_Original/MatchPKScore/0164F/Tex720/MatchPKScoreLine_Yellow",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_original_bgcommonwide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_Original/Tex720/BGCommonWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_Original/Tex720/BGCommonWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493857,
+          "raw_sha256": "73ba309a9407749398c25ad09de048f87315429253ff2ddee8840d0522e3c100",
+          "toc_chunk_sha1": "4d762709e2c2447e35f15157fa5c9154124d30cb",
+          "chunk_id": "8b7f2ac4009f053700000002",
+          "chunk_index": 4524,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_Original/Tex720/BGCommonWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_original_bgcommon1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_Original/Tex720/BGCommon1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_Original/Tex720/BGCommon1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687457,
+          "raw_sha256": "dfff87cde7b50dc0ac03faee643197a923b991324dd3a22629d281da9d66d731",
+          "toc_chunk_sha1": "ad2a656c57eee1294599d9eec63c5ebe49059c06",
+          "chunk_id": "bb7a0d4276ef1f6900000002",
+          "chunk_index": 4523,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_Original/Tex720/BGCommon1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_original_bgcommon0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_Original/Tex720/BGCommon0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_Original/Tex720/BGCommon0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4916257,
+          "raw_sha256": "f81a1767b587268982140a58ce3e28b028a6fd88924479e4c01049359b276b96",
+          "toc_chunk_sha1": "0ac957c7d3c5c25e53abc8964f8734ea90983e09",
+          "chunk_id": "91139199371eccbd00000002",
+          "chunk_index": 4522,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_Original/Tex720/BGCommon0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgmyleaguewide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGMyLeagueWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGMyLeagueWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493857,
+          "raw_sha256": "14d292daa571ab82e59949001bbee14eae30152a75f6ae9768b091bc50edc47d",
+          "toc_chunk_sha1": "c94ee2058ce227a4b827f0022dd3ee20e721270e",
+          "chunk_id": "4f9a5c405f5c18f900000002",
+          "chunk_index": 4521,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGMyLeagueWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgmyleague1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGMyLeague1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGMyLeague1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687457,
+          "raw_sha256": "87afc32df7e6673335c3c35c8f206ef32a722237f0059d81ababac304f9d074f",
+          "toc_chunk_sha1": "3fa0a847fdc4d5005682417f70e9dd33a123eeea",
+          "chunk_id": "072ee410849a922100000002",
+          "chunk_index": 4520,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGMyLeague1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgmyleague0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGMyLeague0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGMyLeague0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4916257,
+          "raw_sha256": "19cffaa8b9e8afdca942755392218f19a80d01a3b597825cb76254040f52daf9",
+          "toc_chunk_sha1": "f6a0d18a4e8a4d453f9eee10d0fc82fe544cfb07",
+          "chunk_id": "58e0c55ecc2b96af00000002",
+          "chunk_index": 4519,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGMyLeague0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsopenwide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsOpenWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsOpenWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493865,
+          "raw_sha256": "37efbfb84a485e4c8f7b2e1029e03481ca4aa5cb243df0c3c5aaece396f9d5a0",
+          "toc_chunk_sha1": "a6a6b6677cc7dfc36f1d9267038bad1bc8d1a2c1",
+          "chunk_id": "8097c482cde37ede00000002",
+          "chunk_index": 4518,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsOpenWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsopen1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsOpen1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsOpen1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687465,
+          "raw_sha256": "f85c25bfd85ef0382122ca42be92b02629e25ddc074fcbda549d184a4a065a3d",
+          "toc_chunk_sha1": "b2f2e5b072c7372fe854af1ce0a684e2f7ea5142",
+          "chunk_id": "e3d3222c5297fb4300000002",
+          "chunk_index": 4517,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsOpen1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsopen0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsOpen0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsOpen0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4916265,
+          "raw_sha256": "08bbeb854110609cdb1cf15a040b6a309f8d837a46b188ae6727a89030eb23f5",
+          "toc_chunk_sha1": "c70b6d5213f13fb52798bf06f1761ed5f7907629",
+          "chunk_id": "5a7c0f9efee1dac100000002",
+          "chunk_index": 4516,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsOpen0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsgeneralwide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsGeneralWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsGeneralWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493873,
+          "raw_sha256": "2db03d24eb5a6df4e9cbab3e97f2db0d95e000962379f8ab31545e86a3ccfddc",
+          "toc_chunk_sha1": "a1ca96075c0edbe5ad0cecc70d664366263dc544",
+          "chunk_id": "899c7c658e6e235500000002",
+          "chunk_index": 4515,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsGeneralWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsgeneral1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsGeneral1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsGeneral1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687473,
+          "raw_sha256": "9f5da9cd1c7b6c618d2652b9244c96c00595d13e75e2fb3232ecd88c7e1ae46c",
+          "toc_chunk_sha1": "affe817f2986c15545a6a3ebb0a6d5596e8ab5e0",
+          "chunk_id": "dc78c2275bb90f6900000002",
+          "chunk_index": 4514,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsGeneral1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsgeneral0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsGeneral0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsGeneral0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4916273,
+          "raw_sha256": "2433cab015337cd94c8e15326a71c28151548394b335dcbfcfc320cc44b3e447",
+          "toc_chunk_sha1": "a47b4d3d48b98be5062264fb60d8826c4f09e56a",
+          "chunk_id": "9ff8b1b6cd3c0caa00000002",
+          "chunk_index": 4513,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsGeneral0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsclubwide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsClubWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsClubWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493865,
+          "raw_sha256": "02989d660a57b5ad21f313604e6c08d3ae82bb7d8cda8d514c4ca8954e012333",
+          "toc_chunk_sha1": "f4e1707cee23be74a1b9f116ebe9617b2a943974",
+          "chunk_id": "6d22ea7002f1aead00000002",
+          "chunk_index": 4512,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsClubWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsclub1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsClub1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsClub1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687465,
+          "raw_sha256": "0254ee90c3343b4e86bed9cabf429ef3493749a920f7c5d463781ef1c7155998",
+          "toc_chunk_sha1": "535e80fe896e7855e99dae3da670fc9e2b390cc0",
+          "chunk_id": "517cd04e4f986f1500000002",
+          "chunk_index": 4511,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsClub1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgesportsclub0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsClub0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGeSportsClub0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4916265,
+          "raw_sha256": "66e4f51191e26bd85d9bf3035ab4c0e4c842fe06d9b4aa9ee5d3e8d09eae7c67",
+          "toc_chunk_sha1": "b941b15e22c0940210b7ab3d1f57750e38e6ffae",
+          "chunk_id": "7b91d0b4dd802bba00000002",
+          "chunk_index": 4510,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGeSportsClub0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgcommonwide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGCommonWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGCommonWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493857,
+          "raw_sha256": "8bbd448744005b122e273c897e7d368d9c5dee88818790c778b8957d582c24e3",
+          "toc_chunk_sha1": "950fab55864e5383b6a1f6204f5b49cf28f372cd",
+          "chunk_id": "2656a4f64fbdeac600000002",
+          "chunk_index": 4509,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGCommonWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgcommon1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGCommon1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGCommon1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687457,
+          "raw_sha256": "8eb401c1f7fa602498f593489ed7879efc98c2fb3a2ed367bc0b9329aac6ff24",
+          "toc_chunk_sha1": "1f9637486146f79ab0c62f7828f0f34478ed9637",
+          "chunk_id": "262fe17b01b363b000000002",
+          "chunk_index": 4508,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGCommon1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgcommon0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGCommon0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGCommon0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 2765857,
+          "raw_sha256": "92f2d47934ed1f0232d94f19418beb1a6f70332097fe343e293ad18e1e30a99e",
+          "toc_chunk_sha1": "d7522945cfe0429c77981d646b253e30191ee9d3",
+          "chunk_id": "b2ac288eb1ac5d2c00000002",
+          "chunk_index": 4507,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGCommon0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgbackupplayerwide",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGBackupPlayerWide.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGBackupPlayerWide",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4493865,
+          "raw_sha256": "29ce232e0cc0f1b33dd56f44ddb37f8ec7622cc6af97f065baff8a1a2c7cfd5e",
+          "toc_chunk_sha1": "1bf8436712db50cbc97867c47313701c89ca7a8e",
+          "chunk_id": "07e531f960b61e6f00000002",
+          "chunk_index": 4506,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGBackupPlayerWide",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgbackupplayer1609",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGBackupPlayer1609.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGBackupPlayer1609",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 3687465,
+          "raw_sha256": "4b49dcb1b3c441a7434d3b76200dcdf81454d00be9a495218f2254376376bbff",
+          "toc_chunk_sha1": "ec6a3bd8f2bce372864c142ce770a275bdc6dac3",
+          "chunk_id": "d20177978d2ea30300000002",
+          "chunk_index": 4505,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGBackupPlayer1609",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_license_bgbackupplayer0403",
+          "category": "background",
+          "source_path": "ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGBackupPlayer0403.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/Parts/Components/bg/SwitchBG_License/Tex720/BGBackupPlayer0403",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 4916265,
+          "raw_sha256": "9383103d36ac755672ecc3594a4e7861a37ff1789fe5a24718824803b6fbdd44",
+          "toc_chunk_sha1": "60dacefe16efb66dfffdffc657cff90e05ef6b20",
+          "chunk_id": "5d26ab7b0b01dccb00000002",
+          "chunk_index": 4504,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/Parts/Components/BG/SwitchBG_License/Tex720/BGBackupPlayer0403",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        },
+        {
+          "logical_key": "background_title_title_bgnavy",
+          "category": "background",
+          "source_path": "ui/Data/Widget/General/Title/Title/Tex720/Title_BgNavy.uasset",
+          "target_scope": "WORLD_CUP",
+          "planned_target_package": "/Game/Efootxi/Cups/WORLD_CUP/ui/Data/Widget/General/Title/Title/Tex720/Title_BgNavy",
+          "selection_authority": "Exact named UI package path; source World Cup artwork not visually inspected",
+          "status": "raw_cooked_package_extracted",
+          "type_verified": false,
+          "current_engine_compatibility_verified": false,
+          "mounted": false,
+          "raw_bytes": 1123,
+          "raw_sha256": "1ddb119d80e697215ce65ea25fe87c4b96b608b38ef8c9810ba061389e3454dd",
+          "toc_chunk_sha1": "04aa9d59fc3d8ce7a1cf03d7af1830e2503ae830",
+          "chunk_id": "7da4c0a481ad295a00000002",
+          "chunk_index": 4370,
+          "native_package_name": "/Game/Assets/ui/Data/Widget/General/Title/Title/Tex720/Title_BgNavy",
+          "type_name_hint": "Texture2D",
+          "dependency_status": "parsed_zero_package_dependencies",
+          "package_dependencies": [],
+          "native_script_imports": [
+            {
+              "index": "5b93bca796d1fa6f",
+              "kind": "script_import"
+            },
+            {
+              "index": "51acced3dc7c0922",
+              "kind": "script_import"
+            },
+            {
+              "index": "6bfad34ac8b1f6d0",
+              "kind": "script_import"
+            }
+          ],
+          "texture_format_name_hints": [
+            "PF_B8G8R8A8"
+          ],
+          "package_path_rewritten": false
+        }
+      ],
+      "display_status_zh": "已提取39项世界杯素材候选，尚未接入比赛",
+      "source_limitations": [
+        "Source is 10.5.1, target engine is 11.1.1; cooked compatibility requires verification.",
+        "Original PAD metadata is stale and pc0100 is absent; only the selected pc7000 source is used.",
+        "No image recognition, rendering, global profile switch, database import or old-engine replacement."
+      ],
+      "runtime_blockers": [
+        "Cup-only material binding/mounting interface is not verified.",
+        "Cooked packages retain original native names; target namespace is a plan, not an applied remap.",
+        "Global script-object resolution and current-engine cooked compatibility remain to be validated."
+      ],
+      "material_candidates_available": true,
+      "extraction_summary": {
+        "asset_count": 39,
+        "raw_cooked_bytes": 89565041,
+        "toc_chunk_hash_verified": 39,
+        "package_metadata_parsed": 39,
+        "type_name_hints": {
+          "Texture2D": 39
+        },
+        "graph_status": {
+          "parsed_zero_package_dependencies": 39
+        },
+        "type_verified_count": 0,
+        "current_engine_compatibility_verified_count": 0,
+        "runtime_enabled": false,
+        "receipt_sha256": "109d4c49d1836d4a4bbecddd54e0dfc871348ea5315ba15169200298218e1ebc"
+      }
+    },
+    "EURO": {
+      "scope": "competition_session",
+      "strategy": "baseline_native",
+      "runtime_enabled": false,
+      "custom_materials_available": false,
+      "assets": [],
+      "note": "No user-provided dedicated EURO presentation; use the current baseline without claiming special assets."
+    }
+  },
+  "protected_categories": [
+    "RealFace",
+    "custom_players",
+    "realification_patch",
+    "global_resource_profile"
+  ],
+  "verification": {
+    "applied_to_game": false,
+    "old_engine_imported": false,
+    "old_database_imported": false,
+    "images_rendered": false
+  }
+}

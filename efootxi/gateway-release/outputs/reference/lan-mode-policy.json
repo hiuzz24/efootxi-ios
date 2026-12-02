@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "runtime_enabled": true,
+  "native_identity_enabled": true,
+  "require_native_identity": true,
+  "native_start_refs_reviewed": true,
+  "own_refs_convention": "physical_side",
+  "reference_native_changes_reviewed": true,
+  "native_turn_fallback_reviewed": true,
+  "two_device_match_verified": false,
+  "scope": "1.6 test: native Friend Match SINGLE/CUSTOM 1v1, installation identity, local room control and native P2P; host environment is authoritative. Two-device Android acceptance remains pending."
+}

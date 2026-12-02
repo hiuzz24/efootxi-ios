@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "efootxi_strength_poisson_v1",
+  "enabled": true,
+  "authority": "project_original",
+  "calibrated": false,
+  "scope": "ai_v_ai_only",
+  "provenance_display": "code_and_internal_configuration_only",
+  "line_weights": {
+    "gk": 0.14,
+    "def": 0.3,
+    "mid": 0.26,
+    "att": 0.3
+  },
+  "attack_weights": {
+    "att": 0.6,
+    "mid": 0.3,
+    "overall": 0.1
+  },
+  "defence_weights": {
+    "def": 0.55,
+    "gk": 0.3,
+    "mid": 0.15
+  },
+  "depth_weight": 0.04,
+  "depth_adjustment_limit": 1.0,
+  "condition_multipliers": {
+    "E": 0.96,
+    "D": 0.98,
+    "C": 1.0,
+    "B": 1.02,
+    "A": 1.04
+  },
+  "fatigue_maximum_reduction": 0.12,
+  "coach": {
+    "neutral": 75.0,
+    "slope": 0.0008,
+    "minimum": -0.03,
+    "maximum": 0.02
+  },
+  "spirit": {
+    "neutral": 70.0,
+    "slope": 0.0008,
+    "minimum": -0.035,
+    "maximum": 0.024
+  },
+  "goals": {
+    "base": 1.25,
+    "attack_defence_slope": 0.025,
+    "overall_slope": 0.0125,
+    "home_log_advantage": 0.105,
+    "minimum": 0.18,
+    "maximum": 4.5
+  },
+  "probability_tail_limit": 1e-13,
+  "extra_time_minutes": 30,
+  "penalties": {
+    "base_conversion": 0.75,
+    "attack_keeper_slope": 0.002,
+    "minimum_conversion": 0.65,
+    "maximum_conversion": 0.85,
+    "maximum_sudden_death_pairs": 100
+  },
+  "discipline": {
+    "yellow_cost": 1,
+    "yellow_mean": 1.7,
+    "direct_red_cost": {
+      "WORLD_CUP": 4,
+      "default": 3
+    },
+    "direct_red_probability": 0.04
+  },
+  "parameter_semantics": {
+    "snapshot": "current canonical 147 fields; no maximum-level conversion",
+    "order": "first eleven are actual starters; remaining rows are actual bench",
+    "roles": "explicit tactical roles 0..12, otherwise card main position",
+    "condition": "independent A-E or native enum 0=E..4=A; never field 41",
+    "stamina": "independent current 0..100; not ability field 40",
+    "coach_and_spirit": "explicit normalized 0..100; absent is neutral"
+  },
+  "limitations": [
+    "No official winning-probability formula is claimed.",
+    "No empirical calibration or official difficulty/economy mapping is claimed.",
+    "No invented default team strength, weekly condition, coach or spirit.",
+    "Missing tactical lines or keeper are rejected instead of inventing a formation.",
+    "This model does not change AI Division or other mode card selection.",
+    "Discipline is an independent project simulation for AI tie-break costs.",
+    "Played-user matches require observed scores and observed shoot-outs."
+  ]
+}

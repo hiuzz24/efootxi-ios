@@ -1,0 +1,46 @@
+{
+  "name": "Booster spacing and glow v7",
+  "device_tested": false,
+  "requires_signing": true,
+  "views": [
+    "large card",
+    "squad small card"
+  ],
+  "native_adapter_sha256": "5f5b9c839cba46ee819b603321f8105a37c1afe781a65b92c8ce7b6f8fcde973",
+  "resource_overrides": [
+    {
+      "name": "pc0010_mobile_ios.pak",
+      "size": 1607,
+      "sha256": "3afe265df16bf9ca1d9c427e7bc8b59c7ed7c985a466a159fe1bc210d0103ed1"
+    },
+    {
+      "name": "pc0010_mobile_ios.ucas",
+      "size": 6408160,
+      "sha256": "04dd344e85679866ff3b5deff1c9387f795c3eb90aa5910ba89ce8f05de8cacd"
+    },
+    {
+      "name": "pc0010_mobile_ios.utoc",
+      "size": 81102,
+      "sha256": "295f53eb6b110ce24c2b61fc41746f0c901e5c7ce6629ee34829a760444f4d80"
+    }
+  ],
+  "rollback": "Restore the three original pc0010 files supplied in rollback/pak to the active resource locations and reinstall the previous IPA, retaining save data. Reinstalling alone may preserve a resource override.",
+  "resources": "exact Trial 1 pc0010",
+  "small_card_change": "original 25-unit icons; count 3 nested offsets [-12.0, -19.0, -26.0]; count 0/1/2 offsets zero; count 3 uses original two-slot outer layout",
+  "third_glow": "private sequence-player duration with three complete original pulses and equal 0.1-second gaps, starts at slot 1; original two-booster timing restored before setup",
+  "frame_changes": false,
+  "material_hooks": false,
+  "loop_period_seconds": 6.3,
+  "equal_glow_interval_seconds": 2.1,
+  "geometry_identical_to_v4": true,
+  "bright_duration_seconds": 2.0,
+  "dark_gap_seconds": 0.1,
+  "initial_frames": [
+    60000,
+    312000,
+    186000
+  ],
+  "preserves_two_booster_animation": true,
+  "shared_animation_assets_modified": false,
+  "tick_rate": 60000
+}
