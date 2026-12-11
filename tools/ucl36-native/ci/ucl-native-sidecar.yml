@@ -17,7 +17,7 @@ jobs:
           set -eu
           mkdir -p build/NativeUclPreview.app
           SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
-          xcrun clang++ -arch "$(uname -m)" -isysroot "$SDK" -mios-simulator-version-min=15.0 -std=c++17 -fobjc-arc -DEFOOTXI_IOS -Wall -Werror -Wno-unused-parameter -framework Foundation -framework UIKit ci/NativeUclPreview.mm -o build/NativeUclPreview.app/NativeUclPreview
+          xcrun clang++ -arch "$(uname -m)" -isysroot "$SDK" -mios-simulator-version-min=15.0 -std=c++17 -fobjc-arc -DEFOOTXI_IOS -Wall -Werror -Wno-unused-parameter -framework Foundation -framework UIKit -framework CoreGraphics ci/NativeUclPreview.mm -o build/NativeUclPreview.app/NativeUclPreview
           cp ci/Info.plist build/NativeUclPreview.app/Info.plist
           cp NativeUclPreview.json build/NativeUclPreview.app/
           codesign -f -s - build/NativeUclPreview.app
@@ -46,6 +46,13 @@ jobs:
                 sleep 4
                 xcrun simctl io "$device" screenshot "build/screenshots/${kind}-${appearance}-${tab}.png"
               done
+              for extra in empty picker; do
+                picker=NO
+                if [ "$extra" = picker ]; then picker=YES; fi
+                xcrun simctl launch --terminate-running-process "$device" dev.hiuzz.uclpreview -UclPreviewTab 0 -UclPreviewEmpty YES -UclPreviewPicker "$picker"
+                sleep 4
+                xcrun simctl io "$device" screenshot "build/screenshots/${kind}-${appearance}-${extra}.png"
+              done
             done
             xcrun simctl shutdown "$device"
           done < build/devices.txt
@@ -60,7 +67,7 @@ jobs:
         run: |
           set -eu
           SDK=$(xcrun --sdk iphoneos --show-sdk-path)
-          xcrun --sdk iphoneos clang++ -arch arm64 -isysroot "$SDK" -miphoneos-version-min=15.0 -std=c++17 -O2 -fobjc-arc -DEFOOTXI_IOS -fvisibility=hidden -Wall -Werror -Wno-unused-parameter -dynamiclib -install_name @executable_path/Frameworks/EfootxiUcl.dylib -Fbuild/python-ios/Python.xcframework/ios-arm64 -framework Python -Wl,-rpath,@loader_path -framework Foundation -framework UIKit ios/EfootxiUclSidecar.mm -o build/EfootxiUcl.dylib
+          xcrun --sdk iphoneos clang++ -arch arm64 -isysroot "$SDK" -miphoneos-version-min=15.0 -std=c++17 -O2 -fobjc-arc -DEFOOTXI_IOS -fvisibility=hidden -Wall -Werror -Wno-unused-parameter -dynamiclib -install_name @executable_path/Frameworks/EfootxiUcl.dylib -Fbuild/python-ios/Python.xcframework/ios-arm64 -framework Python -Wl,-rpath,@loader_path -framework Foundation -framework UIKit -framework CoreGraphics ios/EfootxiUclSidecar.mm -o build/EfootxiUcl.dylib
           codesign -f -s - build/EfootxiUcl.dylib
           otool -L build/EfootxiUcl.dylib
           shasum -a 256 build/EfootxiUcl.dylib > build/EfootxiUcl.dylib.sha256

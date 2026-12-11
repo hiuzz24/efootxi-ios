@@ -15,6 +15,7 @@
 @property(nonatomic,copy) void (^onClose)(void);
 - (void)chooseClub:(NSNumber*)team;
 - (void)refresh;
+- (void)showPicker;
 @end
 static __weak EfootxiUclVC* gEfootxiUclController;
 
@@ -72,7 +73,7 @@ static __weak EfootxiUclVC* gEfootxiUclController;
       current.working=NO;current.tabs.enabled=YES;[current.spinner stopAnimating];
       for(UIBarButtonItem* item in current.navigationItem.rightBarButtonItems)item.enabled=YES;
       if(![reply isKindOfClass:NSDictionary.class] || ![reply[@"ok"] boolValue]){
-        NSString* reason=[reply[@"error"] isKindOfClass:NSString.class] ? reply[@"error"] : @"Không thể tải giải đấu. Hãy thử lại.";
+        NSString* reason=([reply isKindOfClass:NSDictionary.class] && [reply[@"error"] isKindOfClass:NSString.class]) ? reply[@"error"] : @"Không thể tải giải đấu. Hãy thử lại.";
         [current showError:reason];return;
       }
       if(done)done([reply[@"data"] isKindOfClass:NSDictionary.class] ? reply[@"data"] : @{});
