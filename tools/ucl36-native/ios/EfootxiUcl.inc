@@ -1,6 +1,7 @@
 // Native iOS match centre. All mutations run through the existing serialized Python bridge.
 #ifdef EFOOTXI_IOS
 static UIColor* UclColor(unsigned rgb) {return [UIColor colorWithRed:((rgb>>16)&255)/255.0 green:((rgb>>8)&255)/255.0 blue:(rgb&255)/255.0 alpha:1];}
+static UIImage* UclFlat(UIColor* color) {UIGraphicsImageRenderer* r=[[UIGraphicsImageRenderer alloc] initWithSize:CGSizeMake(2,2)];return [r imageWithActions:^(UIGraphicsImageRendererContext* ctx){[color setFill];UIRectFill(CGRectMake(0,0,2,2));}];}
 static UIFont* UclHead(CGFloat size) {return [UIFont fontWithName:@"AvenirNextCondensed-DemiBold" size:size] ?: [UIFont boldSystemFontOfSize:size];}
 static UILabel* UclText(NSString* text,CGFloat size,UIColor* color) {UILabel* l=[UILabel new];l.text=text;l.textColor=color;l.font=[UIFont systemFontOfSize:size weight:UIFontWeightMedium];l.numberOfLines=2;return l;}
 #include "UclCrests.inc"
@@ -40,13 +41,14 @@ static __weak EfootxiUclVC* gEfootxiUclController;
 - (BOOL)prefersHomeIndicatorAutoHidden { return YES; }
 - (void)viewDidLoad {
   [super viewDidLoad];self.title=@"CHAMPIONS LEAGUE";self.ownOnly=YES;self.selectedRound=0;
-  self.view.backgroundColor=UclColor(0x0b0b0c);self.overrideUserInterfaceStyle=UIUserInterfaceStyleDark;
+  self.view.backgroundColor=UclColor(0x0b0b0c);self.overrideUserInterfaceStyle=UIUserInterfaceStyleDark;self.navigationController.overrideUserInterfaceStyle=UIUserInterfaceStyleDark;
   UINavigationBarAppearance* appearance=[UINavigationBarAppearance new];[appearance configureWithOpaqueBackground];appearance.backgroundColor=UclColor(0x0b0b0c);appearance.shadowColor=UIColor.clearColor;appearance.titleTextAttributes=@{NSForegroundColorAttributeName:UIColor.whiteColor,NSFontAttributeName:UclHead(23)};
   self.navigationController.navigationBar.standardAppearance=appearance;self.navigationController.navigationBar.scrollEdgeAppearance=appearance;self.navigationController.navigationBar.compactAppearance=appearance;self.navigationController.navigationBar.tintColor=UIColor.whiteColor;
   self.navigationItem.leftBarButtonItem=[[UIBarButtonItem alloc] initWithTitle:@"‹ Về game" style:UIBarButtonItemStylePlain target:self action:@selector(close)];
   self.tabs=[[UISegmentedControl alloc] initWithItems:@[@"Tổng quan",@"Phân hạng",@"Lịch đấu",@"Loại trực tiếp",@"Danh hiệu"]];self.tabs.selectedSegmentIndex=0;self.tabs.accessibilityLabel=@"Màn hình giải đấu";
   [self.tabs setTitleTextAttributes:@{NSForegroundColorAttributeName:UclColor(0x9999a3),NSFontAttributeName:[UIFont boldSystemFontOfSize:14]} forState:UIControlStateNormal];
   [self.tabs setTitleTextAttributes:@{NSForegroundColorAttributeName:UIColor.whiteColor} forState:UIControlStateSelected];self.tabs.selectedSegmentTintColor=UclColor(0x2c2c34);self.tabs.backgroundColor=UclColor(0x141416);self.tabs.layer.cornerRadius=0;
+  [self.tabs setBackgroundImage:UclFlat(UclColor(0x141416)) forState:UIControlStateNormal barMetrics:UIBarMetricsDefault];[self.tabs setBackgroundImage:UclFlat(UclColor(0x303039)) forState:UIControlStateSelected barMetrics:UIBarMetricsDefault];[self.tabs setDividerImage:UclFlat(UclColor(0x141416)) forLeftSegmentState:UIControlStateNormal rightSegmentState:UIControlStateNormal barMetrics:UIBarMetricsDefault];
   [self.tabs addTarget:self action:@selector(refresh) forControlEvents:UIControlEventValueChanged];self.tabs.translatesAutoresizingMaskIntoConstraints=NO;[self.view addSubview:self.tabs];
   self.table=[[UITableView alloc] initWithFrame:CGRectZero style:UITableViewStylePlain];self.sideTable=[[UITableView alloc] initWithFrame:CGRectZero style:UITableViewStylePlain];
   for(UITableView* table in @[self.table,self.sideTable]){table.dataSource=self;table.delegate=self;table.rowHeight=UITableViewAutomaticDimension;table.estimatedRowHeight=84;table.backgroundColor=UclColor(0x141416);table.separatorColor=UclColor(0x25252b);table.separatorInset=UIEdgeInsetsMake(0,12,0,12);table.sectionHeaderTopPadding=0;table.tableFooterView=[UIView new];}
@@ -100,7 +102,7 @@ static __weak EfootxiUclVC* gEfootxiUclController;
 }
 - (void)refresh {
   [self request:@"ucl36_native_view" values:@{@"tab":@(self.tabs.selectedSegmentIndex),@"own_only":@(self.ownOnly)} done:^(NSDictionary* data){
-    self.model=data; self.navigationItem.prompt=data[@"subtitle"];
+    self.model=data; self.navigationItem.prompt=nil;
     NSMutableArray* actions=[NSMutableArray arrayWithObject:[[UIBarButtonItem alloc] initWithBarButtonSystemItem:UIBarButtonSystemItemRefresh target:self action:@selector(refresh)]];
     if(self.tabs.selectedSegmentIndex==0){
       NSString* action=data[@"primary_action"];
@@ -153,7 +155,7 @@ static __weak EfootxiUclVC* gEfootxiUclController;
 - (CGFloat)tableView:(UITableView*)tableView heightForRowAtIndexPath:(NSIndexPath*)indexPath {
   if(self.tabs.selectedSegmentIndex==3 && tableView==self.table)return 52;
   NSDictionary* row=[self sectionsForTable:tableView][indexPath.section][@"rows"][indexPath.row];NSString* kind=row[@"kind"];
-  if([kind isEqualToString:@"standing"])return 42;
+  if([kind isEqualToString:@"standing"])return 32;
   if([kind isEqualToString:@"match"] || [kind isEqualToString:@"tie"])return tableView==self.sideTable ? 116 : self.tabs.selectedSegmentIndex==0 ? 148 : 120;
   return UITableViewAutomaticDimension;
 }
