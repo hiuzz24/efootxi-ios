@@ -1,0 +1,15 @@
+{
+  "native_model_five_tabs": true,
+  "league_rows": 36,
+  "own_fixtures": 15,
+  "all_fixtures": 189,
+  "native_open_event_hook": true,
+  "prize_exactly_once": true,
+  "unknown_title_rejected": true,
+  "fixed_resource_policy_preserved": true,
+  "currency_cap_respected": true,
+  "native_compiled": false,
+  "simulator_rendered": false,
+  "iphone_gameplay_verified": false,
+  "trophy_cutscene_integrated": false
+}

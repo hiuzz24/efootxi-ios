@@ -1,0 +1,85 @@
+name: UCL native iOS sidecar
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-ui:
+    runs-on: macos-15
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: tools/ucl36-native
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build standalone native preview
+        run: |
+          set -eu
+          mkdir -p build/NativeUclPreview.app
+          SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
+          xcrun clang++ -arch "$(uname -m)" -isysroot "$SDK" -mios-simulator-version-min=15.0 -std=c++17 -fobjc-arc -DEFOOTXI_IOS -Wall -Werror -Wno-unused-parameter -framework Foundation -framework UIKit ci/NativeUclPreview.mm -o build/NativeUclPreview.app/NativeUclPreview
+          cp ci/Info.plist build/NativeUclPreview.app/Info.plist
+          cp NativeUclPreview.json build/NativeUclPreview.app/
+          codesign -f -s - build/NativeUclPreview.app
+      - name: Render native iPhone and iPad screens
+        run: |
+          set -eu
+          mkdir -p build/screenshots
+          xcrun simctl list devices available --json > build/devices.json
+          python3 - <<'PY' > build/devices.txt
+          import json
+          groups=json.load(open('build/devices.json'))['devices']
+          rows=[r for group in groups.values() for r in group if r.get('isAvailable')]
+          for kind in ('iPhone','iPad'):
+              found=next((r for r in rows if kind in r['name']),None)
+              if not found:raise SystemExit('Missing simulator: '+kind)
+              print(kind,found['udid'])
+          PY
+          while read -r kind device; do
+            xcrun simctl boot "$device" || true
+            xcrun simctl bootstatus "$device" -b
+            xcrun simctl install "$device" build/NativeUclPreview.app
+            for appearance in light dark; do
+              xcrun simctl ui "$device" appearance "$appearance"
+              for tab in 0 1 2 3 4; do
+                xcrun simctl launch --terminate-running-process "$device" dev.hiuzz.uclpreview -UclPreviewTab "$tab"
+                sleep 4
+                xcrun simctl io "$device" screenshot "build/screenshots/${kind}-${appearance}-${tab}.png"
+              done
+            done
+            xcrun simctl shutdown "$device"
+          done < build/devices.txt
+      - name: Download pinned Python iOS SDK
+        run: |
+          set -eu
+          curl --fail --location --retry 3 https://github.com/beeware/Python-Apple-support/releases/download/3.12-b11/Python-3.12-iOS-support.b11.tar.gz -o build/python-ios.tar.gz
+          echo '795d2904fbd36e3c49eccbf456bf09fdc569248395c023220704c2cf8be8b7cd  build/python-ios.tar.gz' | shasum -a 256 -c -
+          mkdir -p build/python-ios
+          tar -xzf build/python-ios.tar.gz -C build/python-ios
+      - name: Build signed sidecar
+        run: |
+          set -eu
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+          xcrun --sdk iphoneos clang++ -arch arm64 -isysroot "$SDK" -miphoneos-version-min=15.0 -std=c++17 -O2 -fobjc-arc -DEFOOTXI_IOS -fvisibility=hidden -Wall -Werror -Wno-unused-parameter -dynamiclib -install_name @executable_path/Frameworks/EfootxiUcl.dylib -Fbuild/python-ios/Python.xcframework/ios-arm64 -framework Python -Wl,-rpath,@loader_path -framework Foundation -framework UIKit ios/EfootxiUclSidecar.mm -o build/EfootxiUcl.dylib
+          codesign -f -s - build/EfootxiUcl.dylib
+          otool -L build/EfootxiUcl.dylib
+          shasum -a 256 build/EfootxiUcl.dylib > build/EfootxiUcl.dylib.sha256
+      - name: Record native build evidence
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          root=pathlib.Path('build')
+          image=root/'EfootxiUcl.dylib'
+          proof=dict(compiled=True,sha256=hashlib.sha256(image.read_bytes()).hexdigest(),native_preview_screenshots=len(list((root/'screenshots').glob('*.png'))),preview_uses_synthetic_data=True,iphone_gameplay_verified=False)
+          (root/'native-build.json').write_text(json.dumps(proof,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ucl-native-sidecar
+          retention-days: 7
+          path: |
+            tools/ucl36-native/build/EfootxiUcl.dylib
+            tools/ucl36-native/build/EfootxiUcl.dylib.sha256
+            tools/ucl36-native/build/native-build.json
+            tools/ucl36-native/build/screenshots

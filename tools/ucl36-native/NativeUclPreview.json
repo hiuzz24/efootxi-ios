@@ -1,0 +1,2128 @@
+{
+  "empty": {
+    "title": "Champions League",
+    "subtitle": "36 đội",
+    "sections": [
+      {
+        "title": "Bắt đầu Champions League",
+        "rows": [
+          {
+            "title": "Chọn CLB đại diện",
+            "detail": "Thi đấu bằng cầu thủ và chiến thuật trong Đội của tôi."
+          }
+        ]
+      },
+      {
+        "title": "Thể thức",
+        "rows": [
+          {
+            "title": "36 đội · 8 lượt phân hạng",
+            "detail": "4 trận sân nhà, 4 trận sân khách; mỗi đối thủ gặp một lần."
+          },
+          {
+            "title": "Top 8 vào vòng 16 đội",
+            "detail": "Hạng 9–24 đá play-off. Hạng 25–36 bị loại."
+          },
+          {
+            "title": "Loại trực tiếp hai lượt",
+            "detail": "Không tính bàn thắng sân khách. Chung kết một trận."
+          }
+        ]
+      }
+    ],
+    "tab": 0,
+    "own_only": true,
+    "primary_action": "create",
+    "instance": null,
+    "clubs": [
+      {
+        "id": 127,
+        "name": "Bayern München",
+        "association": "GER",
+        "coefficient": 147.5,
+        "pot": 1
+      },
+      {
+        "id": 109,
+        "name": "Real Madrid",
+        "association": "ESP",
+        "coefficient": 144.5,
+        "pot": 1
+      },
+      {
+        "id": 114,
+        "name": "Paris",
+        "association": "FRA",
+        "coefficient": 132.0,
+        "pot": 1
+      },
+      {
+        "id": 103,
+        "name": "Liverpool",
+        "association": "ENG",
+        "coefficient": 130.0,
+        "pot": 1
+      },
+      {
+        "id": 119,
+        "name": "Inter",
+        "association": "ITA",
+        "coefficient": 127.0,
+        "pot": 1
+      },
+      {
+        "id": 173,
+        "name": "Man City",
+        "association": "ENG",
+        "coefficient": 125.5,
+        "pot": 1
+      },
+      {
+        "id": 101,
+        "name": "Arsenal",
+        "association": "ENG",
+        "coefficient": 119.0,
+        "pot": 1
+      },
+      {
+        "id": 108,
+        "name": "Barcelona",
+        "association": "ESP",
+        "coefficient": 113.25,
+        "pot": 1
+      },
+      {
+        "id": 172,
+        "name": "Atleti",
+        "association": "ESP",
+        "coefficient": 104.75,
+        "pot": 1
+      },
+      {
+        "id": 126,
+        "name": "B. Dortmund",
+        "association": "GER",
+        "coefficient": 100.75,
+        "pot": 2
+      },
+      {
+        "id": 102,
+        "name": "Chelsea",
+        "association": "ENG",
+        "coefficient": 99.25,
+        "pot": 2
+      },
+      {
+        "id": 125,
+        "name": "Roma",
+        "association": "ITA",
+        "coefficient": 97.75,
+        "pot": 2
+      },
+      {
+        "id": 191,
+        "name": "Benfica",
+        "association": "POR",
+        "coefficient": 90.0,
+        "pot": 2
+      },
+      {
+        "id": 193,
+        "name": "Sporting CP",
+        "association": "POR",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 234,
+        "name": "Atalanta",
+        "association": "ITA",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 107,
+        "name": "Aston Villa",
+        "association": "ENG",
+        "coefficient": 83.0,
+        "pot": 2
+      },
+      {
+        "id": 192,
+        "name": "Porto",
+        "association": "POR",
+        "coefficient": 80.75,
+        "pot": 2
+      },
+      {
+        "id": 100,
+        "name": "Man Utd",
+        "association": "ENG",
+        "coefficient": 76.5,
+        "pot": 2
+      },
+      {
+        "id": 124,
+        "name": "Fiorentina",
+        "association": "ITA",
+        "coefficient": 76.25,
+        "pot": 3
+      },
+      {
+        "id": 269,
+        "name": "Club Brugge",
+        "association": "BEL",
+        "coefficient": 75.25,
+        "pot": 3
+      },
+      {
+        "id": 194,
+        "name": "Real Betis",
+        "association": "ESP",
+        "coefficient": 74.5,
+        "pot": 3
+      },
+      {
+        "id": 120,
+        "name": "Juventus",
+        "association": "ITA",
+        "coefficient": 72.25,
+        "pot": 3
+      },
+      {
+        "id": 118,
+        "name": "PSV",
+        "association": "NED",
+        "coefficient": 71.25,
+        "pot": 3
+      },
+      {
+        "id": 117,
+        "name": "Feyenoord",
+        "association": "NED",
+        "coefficient": 71.0,
+        "pot": 3
+      },
+      {
+        "id": 213,
+        "name": "Lille",
+        "association": "FRA",
+        "coefficient": 68.75,
+        "pot": 3
+      },
+      {
+        "id": 121,
+        "name": "Milan",
+        "association": "ITA",
+        "coefficient": 66.0,
+        "pot": 3
+      },
+      {
+        "id": 181,
+        "name": "Lyon",
+        "association": "FRA",
+        "coefficient": 65.75,
+        "pot": 3
+      },
+      {
+        "id": 1974,
+        "name": "Braga",
+        "association": "POR",
+        "coefficient": 63.75,
+        "pot": 4
+      },
+      {
+        "id": 242,
+        "name": "AZ Alkmaar",
+        "association": "NED",
+        "coefficient": 62.875,
+        "pot": 4
+      },
+      {
+        "id": 5010,
+        "name": "Leipzig",
+        "association": "GER",
+        "coefficient": 61.0,
+        "pot": 4
+      },
+      {
+        "id": 132,
+        "name": "Rangers",
+        "association": "SCO",
+        "coefficient": 59.25,
+        "pot": 4
+      },
+      {
+        "id": 267,
+        "name": "Villarreal",
+        "association": "ESP",
+        "coefficient": 59.0,
+        "pot": 4
+      },
+      {
+        "id": 116,
+        "name": "Ajax",
+        "association": "NED",
+        "coefficient": 58.25,
+        "pot": 4
+      },
+      {
+        "id": 197,
+        "name": "Fenerbahçe",
+        "association": "TUR",
+        "coefficient": 57.75,
+        "pot": 4
+      },
+      {
+        "id": 196,
+        "name": "Real Sociedad",
+        "association": "ESP",
+        "coefficient": 57.0,
+        "pot": 4
+      },
+      {
+        "id": 112,
+        "name": "Monaco",
+        "association": "FRA",
+        "coefficient": 56.0,
+        "pot": 4
+      }
+    ],
+    "own": null,
+    "native_ui": true
+  },
+  "0": {
+    "title": "Champions League",
+    "subtitle": "Kết thúc",
+    "sections": [
+      {
+        "title": "Kết quả giải",
+        "rows": [
+          {
+            "title": "Man Utd vô địch",
+            "detail": "Á quân: Roma",
+            "trophy": true
+          }
+        ]
+      },
+      {
+        "title": "Đội của bạn",
+        "rows": [
+          {
+            "title": "Man Utd",
+            "detail": "Đội hình Đội của tôi · AI Legend"
+          },
+          {
+            "title": "Quay lại sự kiện để thi đấu",
+            "detail": "Bấm Chuẩn bị trận, sau đó đóng màn này và bấm Bắt đầu trong game."
+          }
+        ]
+      }
+    ],
+    "tab": 0,
+    "own_only": true,
+    "primary_action": "new",
+    "instance": "c1d45e4fae2b4c8685072b0e3909cd45",
+    "clubs": [
+      {
+        "id": 127,
+        "name": "Bayern München",
+        "association": "GER",
+        "coefficient": 147.5,
+        "pot": 1
+      },
+      {
+        "id": 109,
+        "name": "Real Madrid",
+        "association": "ESP",
+        "coefficient": 144.5,
+        "pot": 1
+      },
+      {
+        "id": 114,
+        "name": "Paris",
+        "association": "FRA",
+        "coefficient": 132.0,
+        "pot": 1
+      },
+      {
+        "id": 103,
+        "name": "Liverpool",
+        "association": "ENG",
+        "coefficient": 130.0,
+        "pot": 1
+      },
+      {
+        "id": 119,
+        "name": "Inter",
+        "association": "ITA",
+        "coefficient": 127.0,
+        "pot": 1
+      },
+      {
+        "id": 173,
+        "name": "Man City",
+        "association": "ENG",
+        "coefficient": 125.5,
+        "pot": 1
+      },
+      {
+        "id": 101,
+        "name": "Arsenal",
+        "association": "ENG",
+        "coefficient": 119.0,
+        "pot": 1
+      },
+      {
+        "id": 108,
+        "name": "Barcelona",
+        "association": "ESP",
+        "coefficient": 113.25,
+        "pot": 1
+      },
+      {
+        "id": 172,
+        "name": "Atleti",
+        "association": "ESP",
+        "coefficient": 104.75,
+        "pot": 1
+      },
+      {
+        "id": 126,
+        "name": "B. Dortmund",
+        "association": "GER",
+        "coefficient": 100.75,
+        "pot": 2
+      },
+      {
+        "id": 102,
+        "name": "Chelsea",
+        "association": "ENG",
+        "coefficient": 99.25,
+        "pot": 2
+      },
+      {
+        "id": 125,
+        "name": "Roma",
+        "association": "ITA",
+        "coefficient": 97.75,
+        "pot": 2
+      },
+      {
+        "id": 191,
+        "name": "Benfica",
+        "association": "POR",
+        "coefficient": 90.0,
+        "pot": 2
+      },
+      {
+        "id": 193,
+        "name": "Sporting CP",
+        "association": "POR",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 234,
+        "name": "Atalanta",
+        "association": "ITA",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 107,
+        "name": "Aston Villa",
+        "association": "ENG",
+        "coefficient": 83.0,
+        "pot": 2
+      },
+      {
+        "id": 192,
+        "name": "Porto",
+        "association": "POR",
+        "coefficient": 80.75,
+        "pot": 2
+      },
+      {
+        "id": 100,
+        "name": "Man Utd",
+        "association": "ENG",
+        "coefficient": 76.5,
+        "pot": 2
+      },
+      {
+        "id": 124,
+        "name": "Fiorentina",
+        "association": "ITA",
+        "coefficient": 76.25,
+        "pot": 3
+      },
+      {
+        "id": 269,
+        "name": "Club Brugge",
+        "association": "BEL",
+        "coefficient": 75.25,
+        "pot": 3
+      },
+      {
+        "id": 194,
+        "name": "Real Betis",
+        "association": "ESP",
+        "coefficient": 74.5,
+        "pot": 3
+      },
+      {
+        "id": 120,
+        "name": "Juventus",
+        "association": "ITA",
+        "coefficient": 72.25,
+        "pot": 3
+      },
+      {
+        "id": 118,
+        "name": "PSV",
+        "association": "NED",
+        "coefficient": 71.25,
+        "pot": 3
+      },
+      {
+        "id": 117,
+        "name": "Feyenoord",
+        "association": "NED",
+        "coefficient": 71.0,
+        "pot": 3
+      },
+      {
+        "id": 213,
+        "name": "Lille",
+        "association": "FRA",
+        "coefficient": 68.75,
+        "pot": 3
+      },
+      {
+        "id": 121,
+        "name": "Milan",
+        "association": "ITA",
+        "coefficient": 66.0,
+        "pot": 3
+      },
+      {
+        "id": 181,
+        "name": "Lyon",
+        "association": "FRA",
+        "coefficient": 65.75,
+        "pot": 3
+      },
+      {
+        "id": 1974,
+        "name": "Braga",
+        "association": "POR",
+        "coefficient": 63.75,
+        "pot": 4
+      },
+      {
+        "id": 242,
+        "name": "AZ Alkmaar",
+        "association": "NED",
+        "coefficient": 62.875,
+        "pot": 4
+      },
+      {
+        "id": 5010,
+        "name": "Leipzig",
+        "association": "GER",
+        "coefficient": 61.0,
+        "pot": 4
+      },
+      {
+        "id": 132,
+        "name": "Rangers",
+        "association": "SCO",
+        "coefficient": 59.25,
+        "pot": 4
+      },
+      {
+        "id": 267,
+        "name": "Villarreal",
+        "association": "ESP",
+        "coefficient": 59.0,
+        "pot": 4
+      },
+      {
+        "id": 116,
+        "name": "Ajax",
+        "association": "NED",
+        "coefficient": 58.25,
+        "pot": 4
+      },
+      {
+        "id": 197,
+        "name": "Fenerbahçe",
+        "association": "TUR",
+        "coefficient": 57.75,
+        "pot": 4
+      },
+      {
+        "id": 196,
+        "name": "Real Sociedad",
+        "association": "ESP",
+        "coefficient": 57.0,
+        "pot": 4
+      },
+      {
+        "id": 112,
+        "name": "Monaco",
+        "association": "FRA",
+        "coefficient": 56.0,
+        "pot": 4
+      }
+    ],
+    "own": 100,
+    "native_ui": true
+  },
+  "1": {
+    "title": "Champions League",
+    "subtitle": "Kết thúc",
+    "sections": [
+      {
+        "title": "Vào vòng 16 đội",
+        "rows": [
+          {
+            "title": "1. Man Utd · Bạn",
+            "detail": "8 trận · 8 thắng · 0 hòa · 0 thua   |   BT 32 · BB 0 · HS +32   |   24 điểm",
+            "own": true
+          },
+          {
+            "title": "2. Real Madrid",
+            "detail": "8 trận · 6 thắng · 1 hòa · 1 thua   |   BT 17 · BB 7 · HS +10   |   19 điểm",
+            "own": false
+          },
+          {
+            "title": "3. Club Brugge",
+            "detail": "8 trận · 5 thắng · 2 hòa · 1 thua   |   BT 19 · BB 9 · HS +10   |   17 điểm",
+            "own": false
+          },
+          {
+            "title": "4. Man City",
+            "detail": "8 trận · 5 thắng · 2 hòa · 1 thua   |   BT 19 · BB 10 · HS +9   |   17 điểm",
+            "own": false
+          },
+          {
+            "title": "5. Barcelona",
+            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 17 · BB 10 · HS +7   |   16 điểm",
+            "own": false
+          },
+          {
+            "title": "6. Aston Villa",
+            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 19 · BB 17 · HS +2   |   16 điểm",
+            "own": false
+          },
+          {
+            "title": "7. Atleti",
+            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 15 · BB 13 · HS +2   |   16 điểm",
+            "own": false
+          },
+          {
+            "title": "8. Bayern München",
+            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 14 · BB 12 · HS +2   |   16 điểm",
+            "own": false
+          }
+        ]
+      },
+      {
+        "title": "Dự play-off",
+        "rows": [
+          {
+            "title": "9. Liverpool",
+            "detail": "8 trận · 4 thắng · 3 hòa · 1 thua   |   BT 15 · BB 9 · HS +6   |   15 điểm",
+            "own": false
+          },
+          {
+            "title": "10. Villarreal",
+            "detail": "8 trận · 5 thắng · 0 hòa · 3 thua   |   BT 14 · BB 18 · HS -4   |   15 điểm",
+            "own": false
+          },
+          {
+            "title": "11. Paris",
+            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 18 · BB 12 · HS +6   |   14 điểm",
+            "own": false
+          },
+          {
+            "title": "12. Porto",
+            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 14 · BB 13 · HS +1   |   14 điểm",
+            "own": false
+          },
+          {
+            "title": "13. Feyenoord",
+            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 13 · BB 10 · HS +3   |   13 điểm",
+            "own": false
+          },
+          {
+            "title": "14. Fiorentina",
+            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 15 · BB 13 · HS +2   |   13 điểm",
+            "own": false
+          },
+          {
+            "title": "15. Inter",
+            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 20 · BB 21 · HS -1   |   13 điểm",
+            "own": false
+          },
+          {
+            "title": "16. Sporting CP",
+            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 11 · BB 12 · HS -1   |   13 điểm",
+            "own": false
+          },
+          {
+            "title": "17. Roma",
+            "detail": "8 trận · 3 thắng · 3 hòa · 2 thua   |   BT 17 · BB 14 · HS +3   |   12 điểm",
+            "own": false
+          },
+          {
+            "title": "18. Lyon",
+            "detail": "8 trận · 4 thắng · 0 hòa · 4 thua   |   BT 12 · BB 10 · HS +2   |   12 điểm",
+            "own": false
+          },
+          {
+            "title": "19. B. Dortmund",
+            "detail": "8 trận · 3 thắng · 3 hòa · 2 thua   |   BT 15 · BB 14 · HS +1   |   12 điểm",
+            "own": false
+          },
+          {
+            "title": "20. Arsenal",
+            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 17 · BB 15 · HS +2   |   11 điểm",
+            "own": false
+          },
+          {
+            "title": "21. Juventus",
+            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 13 · BB 14 · HS -1   |   11 điểm",
+            "own": false
+          },
+          {
+            "title": "22. Milan",
+            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 11 · BB 12 · HS -1   |   11 điểm",
+            "own": false
+          },
+          {
+            "title": "23. Monaco",
+            "detail": "8 trận · 2 thắng · 4 hòa · 2 thua   |   BT 17 · BB 16 · HS +1   |   10 điểm",
+            "own": false
+          },
+          {
+            "title": "24. Ajax",
+            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 16 · BB 15 · HS +1   |   10 điểm",
+            "own": false
+          }
+        ]
+      },
+      {
+        "title": "Ngoài nhóm đi tiếp",
+        "rows": [
+          {
+            "title": "25. Real Sociedad",
+            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 9 · BB 11 · HS -2   |   10 điểm",
+            "own": false
+          },
+          {
+            "title": "26. Leipzig",
+            "detail": "8 trận · 2 thắng · 2 hòa · 4 thua   |   BT 12 · BB 17 · HS -5   |   8 điểm",
+            "own": false
+          },
+          {
+            "title": "27. Rangers",
+            "detail": "8 trận · 1 thắng · 4 hòa · 3 thua   |   BT 10 · BB 12 · HS -2   |   7 điểm",
+            "own": false
+          },
+          {
+            "title": "28. Benfica",
+            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 13 · BB 17 · HS -4   |   7 điểm",
+            "own": false
+          },
+          {
+            "title": "29. Real Betis",
+            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 13 · BB 18 · HS -5   |   7 điểm",
+            "own": false
+          },
+          {
+            "title": "30. Atalanta",
+            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 8 · BB 17 · HS -9   |   7 điểm",
+            "own": false
+          },
+          {
+            "title": "31. AZ Alkmaar",
+            "detail": "8 trận · 1 thắng · 3 hòa · 4 thua   |   BT 8 · BB 14 · HS -6   |   6 điểm",
+            "own": false
+          },
+          {
+            "title": "32. Fenerbahçe",
+            "detail": "8 trận · 1 thắng · 2 hòa · 5 thua   |   BT 8 · BB 16 · HS -8   |   5 điểm",
+            "own": false
+          },
+          {
+            "title": "33. PSV",
+            "detail": "8 trận · 1 thắng · 1 hòa · 6 thua   |   BT 9 · BB 22 · HS -13   |   4 điểm",
+            "own": false
+          },
+          {
+            "title": "34. Braga",
+            "detail": "8 trận · 1 thắng · 0 hòa · 7 thua   |   BT 8 · BB 20 · HS -12   |   3 điểm",
+            "own": false
+          },
+          {
+            "title": "35. Chelsea",
+            "detail": "8 trận · 0 thắng · 1 hòa · 7 thua   |   BT 8 · BB 20 · HS -12   |   1 điểm",
+            "own": false
+          },
+          {
+            "title": "36. Lille",
+            "detail": "8 trận · 0 thắng · 0 hòa · 8 thua   |   BT 6 · BB 22 · HS -16   |   0 điểm",
+            "own": false
+          }
+        ]
+      }
+    ],
+    "tab": 1,
+    "own_only": true,
+    "primary_action": "new",
+    "instance": "c1d45e4fae2b4c8685072b0e3909cd45",
+    "clubs": [
+      {
+        "id": 127,
+        "name": "Bayern München",
+        "association": "GER",
+        "coefficient": 147.5,
+        "pot": 1
+      },
+      {
+        "id": 109,
+        "name": "Real Madrid",
+        "association": "ESP",
+        "coefficient": 144.5,
+        "pot": 1
+      },
+      {
+        "id": 114,
+        "name": "Paris",
+        "association": "FRA",
+        "coefficient": 132.0,
+        "pot": 1
+      },
+      {
+        "id": 103,
+        "name": "Liverpool",
+        "association": "ENG",
+        "coefficient": 130.0,
+        "pot": 1
+      },
+      {
+        "id": 119,
+        "name": "Inter",
+        "association": "ITA",
+        "coefficient": 127.0,
+        "pot": 1
+      },
+      {
+        "id": 173,
+        "name": "Man City",
+        "association": "ENG",
+        "coefficient": 125.5,
+        "pot": 1
+      },
+      {
+        "id": 101,
+        "name": "Arsenal",
+        "association": "ENG",
+        "coefficient": 119.0,
+        "pot": 1
+      },
+      {
+        "id": 108,
+        "name": "Barcelona",
+        "association": "ESP",
+        "coefficient": 113.25,
+        "pot": 1
+      },
+      {
+        "id": 172,
+        "name": "Atleti",
+        "association": "ESP",
+        "coefficient": 104.75,
+        "pot": 1
+      },
+      {
+        "id": 126,
+        "name": "B. Dortmund",
+        "association": "GER",
+        "coefficient": 100.75,
+        "pot": 2
+      },
+      {
+        "id": 102,
+        "name": "Chelsea",
+        "association": "ENG",
+        "coefficient": 99.25,
+        "pot": 2
+      },
+      {
+        "id": 125,
+        "name": "Roma",
+        "association": "ITA",
+        "coefficient": 97.75,
+        "pot": 2
+      },
+      {
+        "id": 191,
+        "name": "Benfica",
+        "association": "POR",
+        "coefficient": 90.0,
+        "pot": 2
+      },
+      {
+        "id": 193,
+        "name": "Sporting CP",
+        "association": "POR",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 234,
+        "name": "Atalanta",
+        "association": "ITA",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 107,
+        "name": "Aston Villa",
+        "association": "ENG",
+        "coefficient": 83.0,
+        "pot": 2
+      },
+      {
+        "id": 192,
+        "name": "Porto",
+        "association": "POR",
+        "coefficient": 80.75,
+        "pot": 2
+      },
+      {
+        "id": 100,
+        "name": "Man Utd",
+        "association": "ENG",
+        "coefficient": 76.5,
+        "pot": 2
+      },
+      {
+        "id": 124,
+        "name": "Fiorentina",
+        "association": "ITA",
+        "coefficient": 76.25,
+        "pot": 3
+      },
+      {
+        "id": 269,
+        "name": "Club Brugge",
+        "association": "BEL",
+        "coefficient": 75.25,
+        "pot": 3
+      },
+      {
+        "id": 194,
+        "name": "Real Betis",
+        "association": "ESP",
+        "coefficient": 74.5,
+        "pot": 3
+      },
+      {
+        "id": 120,
+        "name": "Juventus",
+        "association": "ITA",
+        "coefficient": 72.25,
+        "pot": 3
+      },
+      {
+        "id": 118,
+        "name": "PSV",
+        "association": "NED",
+        "coefficient": 71.25,
+        "pot": 3
+      },
+      {
+        "id": 117,
+        "name": "Feyenoord",
+        "association": "NED",
+        "coefficient": 71.0,
+        "pot": 3
+      },
+      {
+        "id": 213,
+        "name": "Lille",
+        "association": "FRA",
+        "coefficient": 68.75,
+        "pot": 3
+      },
+      {
+        "id": 121,
+        "name": "Milan",
+        "association": "ITA",
+        "coefficient": 66.0,
+        "pot": 3
+      },
+      {
+        "id": 181,
+        "name": "Lyon",
+        "association": "FRA",
+        "coefficient": 65.75,
+        "pot": 3
+      },
+      {
+        "id": 1974,
+        "name": "Braga",
+        "association": "POR",
+        "coefficient": 63.75,
+        "pot": 4
+      },
+      {
+        "id": 242,
+        "name": "AZ Alkmaar",
+        "association": "NED",
+        "coefficient": 62.875,
+        "pot": 4
+      },
+      {
+        "id": 5010,
+        "name": "Leipzig",
+        "association": "GER",
+        "coefficient": 61.0,
+        "pot": 4
+      },
+      {
+        "id": 132,
+        "name": "Rangers",
+        "association": "SCO",
+        "coefficient": 59.25,
+        "pot": 4
+      },
+      {
+        "id": 267,
+        "name": "Villarreal",
+        "association": "ESP",
+        "coefficient": 59.0,
+        "pot": 4
+      },
+      {
+        "id": 116,
+        "name": "Ajax",
+        "association": "NED",
+        "coefficient": 58.25,
+        "pot": 4
+      },
+      {
+        "id": 197,
+        "name": "Fenerbahçe",
+        "association": "TUR",
+        "coefficient": 57.75,
+        "pot": 4
+      },
+      {
+        "id": 196,
+        "name": "Real Sociedad",
+        "association": "ESP",
+        "coefficient": 57.0,
+        "pot": 4
+      },
+      {
+        "id": 112,
+        "name": "Monaco",
+        "association": "FRA",
+        "coefficient": 56.0,
+        "pot": 4
+      }
+    ],
+    "own": 100,
+    "native_ui": true
+  },
+  "2": {
+    "title": "Champions League",
+    "subtitle": "Kết thúc",
+    "sections": [
+      {
+        "title": "Vòng phân hạng · Lượt 1",
+        "rows": [
+          {
+            "title": "Man Utd 4–0 Atleti",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 2",
+        "rows": [
+          {
+            "title": "PSV 0–4 Man Utd",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 3",
+        "rows": [
+          {
+            "title": "B. Dortmund 0–4 Man Utd",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 4",
+        "rows": [
+          {
+            "title": "Man Utd 4–0 Porto",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 5",
+        "rows": [
+          {
+            "title": "Man Utd 4–0 Fiorentina",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 6",
+        "rows": [
+          {
+            "title": "Inter 0–4 Man Utd",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 7",
+        "rows": [
+          {
+            "title": "Braga 0–4 Man Utd",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng phân hạng · Lượt 8",
+        "rows": [
+          {
+            "title": "Man Utd 4–0 Villarreal",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Vòng 16 đội",
+        "rows": [
+          {
+            "title": "Sporting CP 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "own": true
+          },
+          {
+            "title": "Man Utd 4–0 Sporting CP",
+            "detail": "Lượt 2 · Đã kết thúc · Tổng 8–0",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Tứ kết",
+        "rows": [
+          {
+            "title": "Atleti 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "own": true
+          },
+          {
+            "title": "Man Utd 4–0 Atleti",
+            "detail": "Lượt 2 · Đã kết thúc · Tổng 8–0",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Bán kết",
+        "rows": [
+          {
+            "title": "Paris 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "own": true
+          },
+          {
+            "title": "Man Utd 4–0 Paris",
+            "detail": "Lượt 2 · Đã kết thúc · Tổng 8–0",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Chung kết",
+        "rows": [
+          {
+            "title": "Roma 0–4 Man Utd",
+            "detail": "Đã kết thúc",
+            "own": true
+          }
+        ]
+      }
+    ],
+    "tab": 2,
+    "own_only": true,
+    "primary_action": "new",
+    "instance": "c1d45e4fae2b4c8685072b0e3909cd45",
+    "clubs": [
+      {
+        "id": 127,
+        "name": "Bayern München",
+        "association": "GER",
+        "coefficient": 147.5,
+        "pot": 1
+      },
+      {
+        "id": 109,
+        "name": "Real Madrid",
+        "association": "ESP",
+        "coefficient": 144.5,
+        "pot": 1
+      },
+      {
+        "id": 114,
+        "name": "Paris",
+        "association": "FRA",
+        "coefficient": 132.0,
+        "pot": 1
+      },
+      {
+        "id": 103,
+        "name": "Liverpool",
+        "association": "ENG",
+        "coefficient": 130.0,
+        "pot": 1
+      },
+      {
+        "id": 119,
+        "name": "Inter",
+        "association": "ITA",
+        "coefficient": 127.0,
+        "pot": 1
+      },
+      {
+        "id": 173,
+        "name": "Man City",
+        "association": "ENG",
+        "coefficient": 125.5,
+        "pot": 1
+      },
+      {
+        "id": 101,
+        "name": "Arsenal",
+        "association": "ENG",
+        "coefficient": 119.0,
+        "pot": 1
+      },
+      {
+        "id": 108,
+        "name": "Barcelona",
+        "association": "ESP",
+        "coefficient": 113.25,
+        "pot": 1
+      },
+      {
+        "id": 172,
+        "name": "Atleti",
+        "association": "ESP",
+        "coefficient": 104.75,
+        "pot": 1
+      },
+      {
+        "id": 126,
+        "name": "B. Dortmund",
+        "association": "GER",
+        "coefficient": 100.75,
+        "pot": 2
+      },
+      {
+        "id": 102,
+        "name": "Chelsea",
+        "association": "ENG",
+        "coefficient": 99.25,
+        "pot": 2
+      },
+      {
+        "id": 125,
+        "name": "Roma",
+        "association": "ITA",
+        "coefficient": 97.75,
+        "pot": 2
+      },
+      {
+        "id": 191,
+        "name": "Benfica",
+        "association": "POR",
+        "coefficient": 90.0,
+        "pot": 2
+      },
+      {
+        "id": 193,
+        "name": "Sporting CP",
+        "association": "POR",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 234,
+        "name": "Atalanta",
+        "association": "ITA",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 107,
+        "name": "Aston Villa",
+        "association": "ENG",
+        "coefficient": 83.0,
+        "pot": 2
+      },
+      {
+        "id": 192,
+        "name": "Porto",
+        "association": "POR",
+        "coefficient": 80.75,
+        "pot": 2
+      },
+      {
+        "id": 100,
+        "name": "Man Utd",
+        "association": "ENG",
+        "coefficient": 76.5,
+        "pot": 2
+      },
+      {
+        "id": 124,
+        "name": "Fiorentina",
+        "association": "ITA",
+        "coefficient": 76.25,
+        "pot": 3
+      },
+      {
+        "id": 269,
+        "name": "Club Brugge",
+        "association": "BEL",
+        "coefficient": 75.25,
+        "pot": 3
+      },
+      {
+        "id": 194,
+        "name": "Real Betis",
+        "association": "ESP",
+        "coefficient": 74.5,
+        "pot": 3
+      },
+      {
+        "id": 120,
+        "name": "Juventus",
+        "association": "ITA",
+        "coefficient": 72.25,
+        "pot": 3
+      },
+      {
+        "id": 118,
+        "name": "PSV",
+        "association": "NED",
+        "coefficient": 71.25,
+        "pot": 3
+      },
+      {
+        "id": 117,
+        "name": "Feyenoord",
+        "association": "NED",
+        "coefficient": 71.0,
+        "pot": 3
+      },
+      {
+        "id": 213,
+        "name": "Lille",
+        "association": "FRA",
+        "coefficient": 68.75,
+        "pot": 3
+      },
+      {
+        "id": 121,
+        "name": "Milan",
+        "association": "ITA",
+        "coefficient": 66.0,
+        "pot": 3
+      },
+      {
+        "id": 181,
+        "name": "Lyon",
+        "association": "FRA",
+        "coefficient": 65.75,
+        "pot": 3
+      },
+      {
+        "id": 1974,
+        "name": "Braga",
+        "association": "POR",
+        "coefficient": 63.75,
+        "pot": 4
+      },
+      {
+        "id": 242,
+        "name": "AZ Alkmaar",
+        "association": "NED",
+        "coefficient": 62.875,
+        "pot": 4
+      },
+      {
+        "id": 5010,
+        "name": "Leipzig",
+        "association": "GER",
+        "coefficient": 61.0,
+        "pot": 4
+      },
+      {
+        "id": 132,
+        "name": "Rangers",
+        "association": "SCO",
+        "coefficient": 59.25,
+        "pot": 4
+      },
+      {
+        "id": 267,
+        "name": "Villarreal",
+        "association": "ESP",
+        "coefficient": 59.0,
+        "pot": 4
+      },
+      {
+        "id": 116,
+        "name": "Ajax",
+        "association": "NED",
+        "coefficient": 58.25,
+        "pot": 4
+      },
+      {
+        "id": 197,
+        "name": "Fenerbahçe",
+        "association": "TUR",
+        "coefficient": 57.75,
+        "pot": 4
+      },
+      {
+        "id": 196,
+        "name": "Real Sociedad",
+        "association": "ESP",
+        "coefficient": 57.0,
+        "pot": 4
+      },
+      {
+        "id": 112,
+        "name": "Monaco",
+        "association": "FRA",
+        "coefficient": 56.0,
+        "pot": 4
+      }
+    ],
+    "own": 100,
+    "native_ui": true
+  },
+  "3": {
+    "title": "Champions League",
+    "subtitle": "Kết thúc",
+    "sections": [
+      {
+        "title": "Play-off",
+        "rows": [
+          {
+            "title": "Monaco — Liverpool",
+            "detail": "Tổng hai lượt: 4–3 · Đi tiếp: Monaco",
+            "own": false
+          },
+          {
+            "title": "Ajax — Villarreal",
+            "detail": "Tổng hai lượt: 1–6 · Đi tiếp: Villarreal",
+            "own": false
+          },
+          {
+            "title": "Juventus — Paris",
+            "detail": "Tổng hai lượt: 3–3 · Đi tiếp: Paris (luân lưu)",
+            "own": false
+          },
+          {
+            "title": "Milan — Porto",
+            "detail": "Tổng hai lượt: 3–1 · Đi tiếp: Milan",
+            "own": false
+          },
+          {
+            "title": "Arsenal — Feyenoord",
+            "detail": "Tổng hai lượt: 5–4 · Đi tiếp: Arsenal",
+            "own": false
+          },
+          {
+            "title": "B. Dortmund — Fiorentina",
+            "detail": "Tổng hai lượt: 3–4 · Đi tiếp: Fiorentina",
+            "own": false
+          },
+          {
+            "title": "Roma — Inter",
+            "detail": "Tổng hai lượt: 4–0 · Đi tiếp: Roma",
+            "own": false
+          },
+          {
+            "title": "Lyon — Sporting CP",
+            "detail": "Tổng hai lượt: 2–5 · Đi tiếp: Sporting CP",
+            "own": false
+          }
+        ]
+      },
+      {
+        "title": "Vòng 16 đội",
+        "rows": [
+          {
+            "title": "Roma — Real Madrid",
+            "detail": "Tổng hai lượt: 3–2 · Đi tiếp: Roma",
+            "own": false
+          },
+          {
+            "title": "Villarreal — Bayern München",
+            "detail": "Tổng hai lượt: 4–5 · Đi tiếp: Bayern München",
+            "own": false
+          },
+          {
+            "title": "Fiorentina — Club Brugge",
+            "detail": "Tổng hai lượt: 2–4 · Đi tiếp: Club Brugge",
+            "own": false
+          },
+          {
+            "title": "Milan — Barcelona",
+            "detail": "Tổng hai lượt: 1–3 · Đi tiếp: Barcelona",
+            "own": false
+          },
+          {
+            "title": "Sporting CP — Man Utd",
+            "detail": "Tổng hai lượt: 0–8 · Đi tiếp: Man Utd",
+            "own": true
+          },
+          {
+            "title": "Monaco — Atleti",
+            "detail": "Tổng hai lượt: 2–5 · Đi tiếp: Atleti",
+            "own": false
+          },
+          {
+            "title": "Arsenal — Man City",
+            "detail": "Tổng hai lượt: 3–4 · Đi tiếp: Man City",
+            "own": false
+          },
+          {
+            "title": "Paris — Aston Villa",
+            "detail": "Tổng hai lượt: 5–1 · Đi tiếp: Paris",
+            "own": false
+          }
+        ]
+      },
+      {
+        "title": "Tứ kết",
+        "rows": [
+          {
+            "title": "Bayern München — Roma",
+            "detail": "Tổng hai lượt: 5–6 · Đi tiếp: Roma",
+            "own": false
+          },
+          {
+            "title": "Barcelona — Club Brugge",
+            "detail": "Tổng hai lượt: 3–5 · Đi tiếp: Club Brugge",
+            "own": false
+          },
+          {
+            "title": "Atleti — Man Utd",
+            "detail": "Tổng hai lượt: 0–8 · Đi tiếp: Man Utd",
+            "own": true
+          },
+          {
+            "title": "Paris — Man City",
+            "detail": "Tổng hai lượt: 5–1 · Đi tiếp: Paris",
+            "own": false
+          }
+        ]
+      },
+      {
+        "title": "Bán kết",
+        "rows": [
+          {
+            "title": "Club Brugge — Roma",
+            "detail": "Tổng hai lượt: 0–2 · Đi tiếp: Roma",
+            "own": false
+          },
+          {
+            "title": "Paris — Man Utd",
+            "detail": "Tổng hai lượt: 0–8 · Đi tiếp: Man Utd",
+            "own": true
+          }
+        ]
+      },
+      {
+        "title": "Chung kết",
+        "rows": [
+          {
+            "title": "Roma — Man Utd",
+            "detail": "Tỷ số: 0–4 · Đi tiếp: Man Utd",
+            "own": true
+          }
+        ]
+      }
+    ],
+    "tab": 3,
+    "own_only": true,
+    "primary_action": "new",
+    "instance": "c1d45e4fae2b4c8685072b0e3909cd45",
+    "clubs": [
+      {
+        "id": 127,
+        "name": "Bayern München",
+        "association": "GER",
+        "coefficient": 147.5,
+        "pot": 1
+      },
+      {
+        "id": 109,
+        "name": "Real Madrid",
+        "association": "ESP",
+        "coefficient": 144.5,
+        "pot": 1
+      },
+      {
+        "id": 114,
+        "name": "Paris",
+        "association": "FRA",
+        "coefficient": 132.0,
+        "pot": 1
+      },
+      {
+        "id": 103,
+        "name": "Liverpool",
+        "association": "ENG",
+        "coefficient": 130.0,
+        "pot": 1
+      },
+      {
+        "id": 119,
+        "name": "Inter",
+        "association": "ITA",
+        "coefficient": 127.0,
+        "pot": 1
+      },
+      {
+        "id": 173,
+        "name": "Man City",
+        "association": "ENG",
+        "coefficient": 125.5,
+        "pot": 1
+      },
+      {
+        "id": 101,
+        "name": "Arsenal",
+        "association": "ENG",
+        "coefficient": 119.0,
+        "pot": 1
+      },
+      {
+        "id": 108,
+        "name": "Barcelona",
+        "association": "ESP",
+        "coefficient": 113.25,
+        "pot": 1
+      },
+      {
+        "id": 172,
+        "name": "Atleti",
+        "association": "ESP",
+        "coefficient": 104.75,
+        "pot": 1
+      },
+      {
+        "id": 126,
+        "name": "B. Dortmund",
+        "association": "GER",
+        "coefficient": 100.75,
+        "pot": 2
+      },
+      {
+        "id": 102,
+        "name": "Chelsea",
+        "association": "ENG",
+        "coefficient": 99.25,
+        "pot": 2
+      },
+      {
+        "id": 125,
+        "name": "Roma",
+        "association": "ITA",
+        "coefficient": 97.75,
+        "pot": 2
+      },
+      {
+        "id": 191,
+        "name": "Benfica",
+        "association": "POR",
+        "coefficient": 90.0,
+        "pot": 2
+      },
+      {
+        "id": 193,
+        "name": "Sporting CP",
+        "association": "POR",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 234,
+        "name": "Atalanta",
+        "association": "ITA",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 107,
+        "name": "Aston Villa",
+        "association": "ENG",
+        "coefficient": 83.0,
+        "pot": 2
+      },
+      {
+        "id": 192,
+        "name": "Porto",
+        "association": "POR",
+        "coefficient": 80.75,
+        "pot": 2
+      },
+      {
+        "id": 100,
+        "name": "Man Utd",
+        "association": "ENG",
+        "coefficient": 76.5,
+        "pot": 2
+      },
+      {
+        "id": 124,
+        "name": "Fiorentina",
+        "association": "ITA",
+        "coefficient": 76.25,
+        "pot": 3
+      },
+      {
+        "id": 269,
+        "name": "Club Brugge",
+        "association": "BEL",
+        "coefficient": 75.25,
+        "pot": 3
+      },
+      {
+        "id": 194,
+        "name": "Real Betis",
+        "association": "ESP",
+        "coefficient": 74.5,
+        "pot": 3
+      },
+      {
+        "id": 120,
+        "name": "Juventus",
+        "association": "ITA",
+        "coefficient": 72.25,
+        "pot": 3
+      },
+      {
+        "id": 118,
+        "name": "PSV",
+        "association": "NED",
+        "coefficient": 71.25,
+        "pot": 3
+      },
+      {
+        "id": 117,
+        "name": "Feyenoord",
+        "association": "NED",
+        "coefficient": 71.0,
+        "pot": 3
+      },
+      {
+        "id": 213,
+        "name": "Lille",
+        "association": "FRA",
+        "coefficient": 68.75,
+        "pot": 3
+      },
+      {
+        "id": 121,
+        "name": "Milan",
+        "association": "ITA",
+        "coefficient": 66.0,
+        "pot": 3
+      },
+      {
+        "id": 181,
+        "name": "Lyon",
+        "association": "FRA",
+        "coefficient": 65.75,
+        "pot": 3
+      },
+      {
+        "id": 1974,
+        "name": "Braga",
+        "association": "POR",
+        "coefficient": 63.75,
+        "pot": 4
+      },
+      {
+        "id": 242,
+        "name": "AZ Alkmaar",
+        "association": "NED",
+        "coefficient": 62.875,
+        "pot": 4
+      },
+      {
+        "id": 5010,
+        "name": "Leipzig",
+        "association": "GER",
+        "coefficient": 61.0,
+        "pot": 4
+      },
+      {
+        "id": 132,
+        "name": "Rangers",
+        "association": "SCO",
+        "coefficient": 59.25,
+        "pot": 4
+      },
+      {
+        "id": 267,
+        "name": "Villarreal",
+        "association": "ESP",
+        "coefficient": 59.0,
+        "pot": 4
+      },
+      {
+        "id": 116,
+        "name": "Ajax",
+        "association": "NED",
+        "coefficient": 58.25,
+        "pot": 4
+      },
+      {
+        "id": 197,
+        "name": "Fenerbahçe",
+        "association": "TUR",
+        "coefficient": 57.75,
+        "pot": 4
+      },
+      {
+        "id": 196,
+        "name": "Real Sociedad",
+        "association": "ESP",
+        "coefficient": 57.0,
+        "pot": 4
+      },
+      {
+        "id": 112,
+        "name": "Monaco",
+        "association": "FRA",
+        "coefficient": 56.0,
+        "pot": 4
+      }
+    ],
+    "own": 100,
+    "native_ui": true
+  },
+  "4": {
+    "title": "Champions League",
+    "subtitle": "Kết thúc",
+    "sections": [
+      {
+        "title": "Danh hiệu & phần thưởng",
+        "rows": [
+          {
+            "title": "Man Utd · Vô địch Champions League",
+            "detail": "Nhận thưởng vô địch: tối đa 1.000.000 GP",
+            "trophy": true,
+            "claim": "c1d45e4fae2b4c8685072b0e3909cd45"
+          }
+        ]
+      }
+    ],
+    "tab": 4,
+    "own_only": true,
+    "primary_action": "new",
+    "instance": "c1d45e4fae2b4c8685072b0e3909cd45",
+    "clubs": [
+      {
+        "id": 127,
+        "name": "Bayern München",
+        "association": "GER",
+        "coefficient": 147.5,
+        "pot": 1
+      },
+      {
+        "id": 109,
+        "name": "Real Madrid",
+        "association": "ESP",
+        "coefficient": 144.5,
+        "pot": 1
+      },
+      {
+        "id": 114,
+        "name": "Paris",
+        "association": "FRA",
+        "coefficient": 132.0,
+        "pot": 1
+      },
+      {
+        "id": 103,
+        "name": "Liverpool",
+        "association": "ENG",
+        "coefficient": 130.0,
+        "pot": 1
+      },
+      {
+        "id": 119,
+        "name": "Inter",
+        "association": "ITA",
+        "coefficient": 127.0,
+        "pot": 1
+      },
+      {
+        "id": 173,
+        "name": "Man City",
+        "association": "ENG",
+        "coefficient": 125.5,
+        "pot": 1
+      },
+      {
+        "id": 101,
+        "name": "Arsenal",
+        "association": "ENG",
+        "coefficient": 119.0,
+        "pot": 1
+      },
+      {
+        "id": 108,
+        "name": "Barcelona",
+        "association": "ESP",
+        "coefficient": 113.25,
+        "pot": 1
+      },
+      {
+        "id": 172,
+        "name": "Atleti",
+        "association": "ESP",
+        "coefficient": 104.75,
+        "pot": 1
+      },
+      {
+        "id": 126,
+        "name": "B. Dortmund",
+        "association": "GER",
+        "coefficient": 100.75,
+        "pot": 2
+      },
+      {
+        "id": 102,
+        "name": "Chelsea",
+        "association": "ENG",
+        "coefficient": 99.25,
+        "pot": 2
+      },
+      {
+        "id": 125,
+        "name": "Roma",
+        "association": "ITA",
+        "coefficient": 97.75,
+        "pot": 2
+      },
+      {
+        "id": 191,
+        "name": "Benfica",
+        "association": "POR",
+        "coefficient": 90.0,
+        "pot": 2
+      },
+      {
+        "id": 193,
+        "name": "Sporting CP",
+        "association": "POR",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 234,
+        "name": "Atalanta",
+        "association": "ITA",
+        "coefficient": 84.0,
+        "pot": 2
+      },
+      {
+        "id": 107,
+        "name": "Aston Villa",
+        "association": "ENG",
+        "coefficient": 83.0,
+        "pot": 2
+      },
+      {
+        "id": 192,
+        "name": "Porto",
+        "association": "POR",
+        "coefficient": 80.75,
+        "pot": 2
+      },
+      {
+        "id": 100,
+        "name": "Man Utd",
+        "association": "ENG",
+        "coefficient": 76.5,
+        "pot": 2
+      },
+      {
+        "id": 124,
+        "name": "Fiorentina",
+        "association": "ITA",
+        "coefficient": 76.25,
+        "pot": 3
+      },
+      {
+        "id": 269,
+        "name": "Club Brugge",
+        "association": "BEL",
+        "coefficient": 75.25,
+        "pot": 3
+      },
+      {
+        "id": 194,
+        "name": "Real Betis",
+        "association": "ESP",
+        "coefficient": 74.5,
+        "pot": 3
+      },
+      {
+        "id": 120,
+        "name": "Juventus",
+        "association": "ITA",
+        "coefficient": 72.25,
+        "pot": 3
+      },
+      {
+        "id": 118,
+        "name": "PSV",
+        "association": "NED",
+        "coefficient": 71.25,
+        "pot": 3
+      },
+      {
+        "id": 117,
+        "name": "Feyenoord",
+        "association": "NED",
+        "coefficient": 71.0,
+        "pot": 3
+      },
+      {
+        "id": 213,
+        "name": "Lille",
+        "association": "FRA",
+        "coefficient": 68.75,
+        "pot": 3
+      },
+      {
+        "id": 121,
+        "name": "Milan",
+        "association": "ITA",
+        "coefficient": 66.0,
+        "pot": 3
+      },
+      {
+        "id": 181,
+        "name": "Lyon",
+        "association": "FRA",
+        "coefficient": 65.75,
+        "pot": 3
+      },
+      {
+        "id": 1974,
+        "name": "Braga",
+        "association": "POR",
+        "coefficient": 63.75,
+        "pot": 4
+      },
+      {
+        "id": 242,
+        "name": "AZ Alkmaar",
+        "association": "NED",
+        "coefficient": 62.875,
+        "pot": 4
+      },
+      {
+        "id": 5010,
+        "name": "Leipzig",
+        "association": "GER",
+        "coefficient": 61.0,
+        "pot": 4
+      },
+      {
+        "id": 132,
+        "name": "Rangers",
+        "association": "SCO",
+        "coefficient": 59.25,
+        "pot": 4
+      },
+      {
+        "id": 267,
+        "name": "Villarreal",
+        "association": "ESP",
+        "coefficient": 59.0,
+        "pot": 4
+      },
+      {
+        "id": 116,
+        "name": "Ajax",
+        "association": "NED",
+        "coefficient": 58.25,
+        "pot": 4
+      },
+      {
+        "id": 197,
+        "name": "Fenerbahçe",
+        "association": "TUR",
+        "coefficient": 57.75,
+        "pot": 4
+      },
+      {
+        "id": 196,
+        "name": "Real Sociedad",
+        "association": "ESP",
+        "coefficient": 57.0,
+        "pot": 4
+      },
+      {
+        "id": 112,
+        "name": "Monaco",
+        "association": "FRA",
+        "coefficient": 56.0,
+        "pot": 4
+      }
+    ],
+    "own": 100,
+    "native_ui": true
+  }
+}

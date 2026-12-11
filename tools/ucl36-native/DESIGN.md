@@ -1,0 +1,3 @@
+# Native screen design
+
+UIKit, landscape iPhone and iPad. Use UINavigationController, UISegmentedControl for five peer sections, inset grouped UITableView, native pickers and confirmation alerts. Semantic iOS colors, system blue tint, SF Symbols trophy icon. Dynamic Type body and footnote text, safe-area constraints, minimum 44-point controls, multiline table cells. Standings show all 36 clubs, fixtures default to the user's team with a native all-matches filter. Request errors offer retry; repeated prize claims never pay twice. Verify on Simulator in light and dark appearance before packaging; browser screenshots cannot verify this surface.

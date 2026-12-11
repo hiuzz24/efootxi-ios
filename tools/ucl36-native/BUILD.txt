@@ -1,0 +1,16 @@
+Status: source prepared; not yet compiled or installed.
+
+The five-tab UCL centre is UIKit, not a web page. It opens from the competition overview via a separately signed EfootxiUcl.dylib. Existing ZiruOffline.dylib remains byte-for-byte unchanged. The add-on verifies that adapter's code-section fingerprint before sharing its original Python mutex and backend-I/O thread scope.
+
+Host checks passed: 36 standings rows, 189 fixtures, a complete 15-match user route, exact-once prizes, rejection of unearned titles, fixed-GP policy and currency cap.
+
+Pending: macOS compilation, actual Simulator render review, signed iPhone navigation/gameplay, aggregate extra-time/penalty acceptance and the engine's 3D player trophy-lifting sequence. The native trophy symbol on the honours screen is not that cutscene.
+
+Build on a dedicated branch only:
+- Place this folder at tools/ucl36-native in hiuzz24/efootxi-ios.
+- Add ci/ucl-native-sidecar.yml as .github/workflows/ucl-native-sidecar.yml.
+- Run the UCL native iOS sidecar workflow manually.
+- Download its artifact and review native iPhone/iPad screenshots.
+- Run assemble_ipa.py --artifact <extracted artifact directory> from this local working folder.
+
+The package contains source and synthetic UI fixtures; no player save, credentials or signing keys.
