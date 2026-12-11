@@ -1,0 +1,24 @@
+{
+  "errors": [],
+  "playoff_rank": 15,
+  "playoff_route_matches": 17,
+  "phases": [
+    "league",
+    "league",
+    "league",
+    "league",
+    "league",
+    "league",
+    "league",
+    "playoff",
+    "playoff",
+    "r16",
+    "r16",
+    "quarter",
+    "quarter",
+    "semi",
+    "semi",
+    "final",
+    "complete"
+  ]
+}

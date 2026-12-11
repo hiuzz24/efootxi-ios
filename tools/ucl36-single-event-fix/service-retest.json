@@ -1,0 +1,27 @@
+{
+  "matches_played": 15,
+  "phases": [
+    "league",
+    "league",
+    "league",
+    "league",
+    "league",
+    "league",
+    "league",
+    "r16",
+    "r16",
+    "quarter",
+    "quarter",
+    "semi",
+    "semi",
+    "final",
+    "complete"
+  ],
+  "single_event_all_phases": true,
+  "automatic_stage_transition": true,
+  "clubs_validated_in_previous_run": 36,
+  "owned_cards_unchanged": true,
+  "duplicate_results_idempotent": true,
+  "champion_and_honours_saved": true,
+  "native_iphone_gameplay_tested": false
+}

@@ -1,0 +1,18 @@
+{
+  "observed_signal": "SIGSEGV",
+  "unslid_pc": "0x1046cec0c",
+  "function": "menuutility::UtilityEvCompe::GetEvCompeSimpleGameScheduleDispInfo",
+  "fault": "null schedule array read at +0xe0d",
+  "captured_overview_command": "CMD_GET_EVENT_COMPE_GROUP_STAGE_DRAW",
+  "captured_overview_parent": 1136136,
+  "expected_old_parent": 16336,
+  "old_reply_missing": "team_data_lists",
+  "old_event_count": 27,
+  "fix": [
+    "Accept actual iOS event-ID aliases",
+    "One standard AI event; UIKit owns schedule/tournament UI",
+    "Auto-open UIKit on event entry",
+    "Auto-advance phases, never clear at league-to-knockout boundary"
+  ],
+  "physical_iphone_verified": false
+}

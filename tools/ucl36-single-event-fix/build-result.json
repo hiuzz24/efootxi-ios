@@ -1,0 +1,70 @@
+{
+  "output": "D:\\ipa\\Efootxi-x36-V20_4_1-UCL-SINGLE-EVENT-CRASH-FIX_REQUIRES_RESIGN.ipa",
+  "sha256": "407870813b6e045aa44d8cafda2a7f285589d4de0fc52bbdd86640ba1953259d",
+  "bytes": 1529184485,
+  "preserved": {
+    "Payload/PESmobile.app/PESmobile": "5474f8f66931d83016290def79411099f6e4452844fd4fab604c8d6080bcaa59",
+    "Payload/PESmobile.app/Frameworks/ZiruOffline.dylib": "8950d95beef6a4837f37ffc5d33fcb8e6f2dce915486ba08aa72ca36254b4fcb",
+    "Payload/PESmobile.app/Frameworks/EfootxiUcl.dylib": "96902c7d3c17df26091133812c719e505b1b070416f1b89c6ab3fce276aded1a",
+    "Payload/PESmobile.app/efootxi/panel/index.html": "aec5d52d918dbfc3edc5a9ed9772815bf21dc004dcf7b57a1129d2618764c3ff",
+    "Payload/PESmobile.app/efootxi/panel/efxr2.html": "aec5d52d918dbfc3edc5a9ed9772815bf21dc004dcf7b57a1129d2618764c3ff",
+    "Payload/PESmobile.app/efootxi/gateway-release/work/tools/my_league.py": "11917d22f058f76dc0c1239316a218021e2d9e735f9e68a440239e61dce09f43",
+    "Payload/PESmobile.app/efootxi/gateway-release/work/tools/ai_division.py": "a673db77f1b45b7b4756ec758523ccb8ce0c3c69b0a741c1607efe517f6f7770",
+    "Payload/PESmobile.app/efootxi/gateway-release/work/tools/player_operations.py": "b1583eaf41f02bd3754f44cad9fbfa025a0750c22c9398f3d72e80dee7540519",
+    "Payload/PESmobile.app/efootxi/gateway-release/outputs/efootball/local-club.sqlite3": "59509b0caef37a53767af20f83de1df82c0e6357796b8bf0c0db6f2ae7062219"
+  },
+  "single_event": true,
+  "automatic_stage_transition": true,
+  "service_test": {
+    "matches_played": 15,
+    "phases": [
+      "league",
+      "league",
+      "league",
+      "league",
+      "league",
+      "league",
+      "league",
+      "r16",
+      "r16",
+      "quarter",
+      "quarter",
+      "semi",
+      "semi",
+      "final",
+      "complete"
+    ],
+    "single_event_all_phases": true,
+    "automatic_stage_transition": true,
+    "clubs_validated_in_previous_run": 36,
+    "owned_cards_unchanged": true,
+    "duplicate_results_idempotent": true,
+    "champion_and_honours_saved": true,
+    "native_iphone_gameplay_tested": false
+  },
+  "regression": {
+    "errors": [],
+    "playoff_rank": 15,
+    "playoff_route_matches": 17,
+    "phases": [
+      "league",
+      "league",
+      "league",
+      "league",
+      "league",
+      "league",
+      "league",
+      "playoff",
+      "playoff",
+      "r16",
+      "r16",
+      "quarter",
+      "quarter",
+      "semi",
+      "semi",
+      "final",
+      "complete"
+    ]
+  },
+  "iphone_crash_fix_verified": false
+}
