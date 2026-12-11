@@ -30,6 +30,12 @@
         ]
       }
     ],
+    "side_sections": [
+      {
+        "title": "8 trận của bạn",
+        "rows": []
+      }
+    ],
     "tab": 0,
     "own_only": true,
     "primary_action": "create",
@@ -289,19 +295,25 @@
       }
     ],
     "own": null,
-    "native_ui": true
+    "native_ui": true,
+    "visual_revision": 2
   },
   "0": {
     "title": "Champions League",
-    "subtitle": "Kết thúc",
+    "subtitle": "Vòng phân hạng",
     "sections": [
       {
-        "title": "Kết quả giải",
+        "title": "Trận tiếp theo",
         "rows": [
           {
-            "title": "Man Utd vô địch",
-            "detail": "Á quân: Liverpool",
-            "trophy": true
+            "title": "Sporting CP — Man Utd",
+            "detail": "Vòng phân hạng · Lượt 1",
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "VS"
           }
         ]
       },
@@ -319,10 +331,97 @@
         ]
       }
     ],
+    "side_sections": [
+      {
+        "title": "8 trận của bạn",
+        "rows": [
+          {
+            "title": "Sporting CP VS Man Utd",
+            "detail": "Lượt 1 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "VS"
+          },
+          {
+            "title": "Man Utd VS Milan",
+            "detail": "Lượt 2 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 121,
+            "home_name": "Man Utd",
+            "away_name": "Milan",
+            "score": "VS"
+          },
+          {
+            "title": "Man Utd VS B. Dortmund",
+            "detail": "Lượt 3 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 126,
+            "home_name": "Man Utd",
+            "away_name": "B. Dortmund",
+            "score": "VS"
+          },
+          {
+            "title": "Paris VS Man Utd",
+            "detail": "Lượt 4 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 114,
+            "away_id": 100,
+            "home_name": "Paris",
+            "away_name": "Man Utd",
+            "score": "VS"
+          },
+          {
+            "title": "Juventus VS Man Utd",
+            "detail": "Lượt 5 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 120,
+            "away_id": 100,
+            "home_name": "Juventus",
+            "away_name": "Man Utd",
+            "score": "VS"
+          },
+          {
+            "title": "Man Utd VS Barcelona",
+            "detail": "Lượt 6 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 108,
+            "home_name": "Man Utd",
+            "away_name": "Barcelona",
+            "score": "VS"
+          },
+          {
+            "title": "AZ Alkmaar VS Man Utd",
+            "detail": "Lượt 7 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 242,
+            "away_id": 100,
+            "home_name": "AZ Alkmaar",
+            "away_name": "Man Utd",
+            "score": "VS"
+          },
+          {
+            "title": "Man Utd VS Braga",
+            "detail": "Lượt 8 · Chưa thi đấu",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 1974,
+            "home_name": "Man Utd",
+            "away_name": "Braga",
+            "score": "VS"
+          }
+        ]
+      }
+    ],
     "tab": 0,
     "own_only": true,
-    "primary_action": "new",
-    "instance": "1892dc019ad441a38b8e48640c76343c",
+    "primary_action": "prepare",
+    "instance": "31e9e21c05c444959eb7cb0ed5ab727b",
     "clubs": [
       {
         "id": 127,
@@ -578,7 +677,8 @@
       }
     ],
     "own": 100,
-    "native_ui": true
+    "native_ui": true,
+    "visual_revision": 2
   },
   "1": {
     "title": "Champions League",
@@ -590,42 +690,122 @@
           {
             "title": "1. Man Utd · Bạn",
             "detail": "8 trận · 8 thắng · 0 hòa · 0 thua   |   BT 32 · BB 0 · HS +32   |   24 điểm",
-            "own": true
+            "own": true,
+            "kind": "standing",
+            "team_id": 100,
+            "team_name": "Man Utd",
+            "rank": 1,
+            "played": 8,
+            "won": 8,
+            "drawn": 0,
+            "lost": 0,
+            "gd": 32,
+            "points": 24
           },
           {
-            "title": "2. Liverpool",
-            "detail": "8 trận · 7 thắng · 1 hòa · 0 thua   |   BT 21 · BB 6 · HS +15   |   22 điểm",
-            "own": false
+            "title": "2. Arsenal",
+            "detail": "8 trận · 5 thắng · 3 hòa · 0 thua   |   BT 18 · BB 9 · HS +9   |   18 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 101,
+            "team_name": "Arsenal",
+            "rank": 2,
+            "played": 8,
+            "won": 5,
+            "drawn": 3,
+            "lost": 0,
+            "gd": 9,
+            "points": 18
           },
           {
-            "title": "3. Barcelona",
-            "detail": "8 trận · 6 thắng · 0 hòa · 2 thua   |   BT 16 · BB 11 · HS +5   |   18 điểm",
-            "own": false
+            "title": "3. Club Brugge",
+            "detail": "8 trận · 5 thắng · 2 hòa · 1 thua   |   BT 17 · BB 9 · HS +8   |   17 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 269,
+            "team_name": "Club Brugge",
+            "rank": 3,
+            "played": 8,
+            "won": 5,
+            "drawn": 2,
+            "lost": 1,
+            "gd": 8,
+            "points": 17
           },
           {
             "title": "4. Aston Villa",
-            "detail": "8 trận · 6 thắng · 0 hòa · 2 thua   |   BT 15 · BB 11 · HS +4   |   18 điểm",
-            "own": false
+            "detail": "8 trận · 4 thắng · 4 hòa · 0 thua   |   BT 16 · BB 10 · HS +6   |   16 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 107,
+            "team_name": "Aston Villa",
+            "rank": 4,
+            "played": 8,
+            "won": 4,
+            "drawn": 4,
+            "lost": 0,
+            "gd": 6,
+            "points": 16
           },
           {
-            "title": "5. Paris",
-            "detail": "8 trận · 5 thắng · 2 hòa · 1 thua   |   BT 18 · BB 12 · HS +6   |   17 điểm",
-            "own": false
+            "title": "5. Atleti",
+            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 15 · BB 9 · HS +6   |   16 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 172,
+            "team_name": "Atleti",
+            "rank": 5,
+            "played": 8,
+            "won": 5,
+            "drawn": 1,
+            "lost": 2,
+            "gd": 6,
+            "points": 16
           },
           {
-            "title": "6. Real Betis",
-            "detail": "8 trận · 5 thắng · 2 hòa · 1 thua   |   BT 16 · BB 11 · HS +5   |   17 điểm",
-            "own": false
+            "title": "6. Real Madrid",
+            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 15 · BB 12 · HS +3   |   16 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 109,
+            "team_name": "Real Madrid",
+            "rank": 6,
+            "played": 8,
+            "won": 5,
+            "drawn": 1,
+            "lost": 2,
+            "gd": 3,
+            "points": 16
           },
           {
-            "title": "7. Bayern München",
-            "detail": "8 trận · 5 thắng · 1 hòa · 2 thua   |   BT 17 · BB 9 · HS +8   |   16 điểm",
-            "own": false
+            "title": "7. Barcelona",
+            "detail": "8 trận · 4 thắng · 3 hòa · 1 thua   |   BT 20 · BB 13 · HS +7   |   15 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 108,
+            "team_name": "Barcelona",
+            "rank": 7,
+            "played": 8,
+            "won": 4,
+            "drawn": 3,
+            "lost": 1,
+            "gd": 7,
+            "points": 15
           },
           {
-            "title": "8. Atleti",
-            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 17 · BB 12 · HS +5   |   14 điểm",
-            "own": false
+            "title": "8. Benfica",
+            "detail": "8 trận · 4 thắng · 3 hòa · 1 thua   |   BT 9 · BB 4 · HS +5   |   15 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 191,
+            "team_name": "Benfica",
+            "rank": 8,
+            "played": 8,
+            "won": 4,
+            "drawn": 3,
+            "lost": 1,
+            "gd": 5,
+            "points": 15
           }
         ]
       },
@@ -633,84 +813,244 @@
         "title": "Dự play-off",
         "rows": [
           {
-            "title": "9. Arsenal",
-            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 19 · BB 15 · HS +4   |   14 điểm",
-            "own": false
+            "title": "9. Ajax",
+            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 14 · BB 10 · HS +4   |   13 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 116,
+            "team_name": "Ajax",
+            "rank": 9,
+            "played": 8,
+            "won": 4,
+            "drawn": 1,
+            "lost": 3,
+            "gd": 4,
+            "points": 13
           },
           {
-            "title": "10. Man City",
-            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 19 · BB 16 · HS +3   |   14 điểm",
-            "own": false
+            "title": "10. Liverpool",
+            "detail": "8 trận · 3 thắng · 4 hòa · 1 thua   |   BT 16 · BB 13 · HS +3   |   13 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 103,
+            "team_name": "Liverpool",
+            "rank": 10,
+            "played": 8,
+            "won": 3,
+            "drawn": 4,
+            "lost": 1,
+            "gd": 3,
+            "points": 13
           },
           {
-            "title": "11. B. Dortmund",
-            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 18 · BB 15 · HS +3   |   14 điểm",
-            "own": false
+            "title": "11. Paris",
+            "detail": "8 trận · 3 thắng · 4 hòa · 1 thua   |   BT 12 · BB 9 · HS +3   |   13 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 114,
+            "team_name": "Paris",
+            "rank": 11,
+            "played": 8,
+            "won": 3,
+            "drawn": 4,
+            "lost": 1,
+            "gd": 3,
+            "points": 13
           },
           {
-            "title": "12. Milan",
-            "detail": "8 trận · 4 thắng · 2 hòa · 2 thua   |   BT 16 · BB 17 · HS -1   |   14 điểm",
-            "own": false
+            "title": "12. Man City",
+            "detail": "8 trận · 3 thắng · 3 hòa · 2 thua   |   BT 19 · BB 12 · HS +7   |   12 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 173,
+            "team_name": "Man City",
+            "rank": 12,
+            "played": 8,
+            "won": 3,
+            "drawn": 3,
+            "lost": 2,
+            "gd": 7,
+            "points": 12
           },
           {
-            "title": "13. Roma",
-            "detail": "8 trận · 3 thắng · 4 hòa · 1 thua   |   BT 13 · BB 9 · HS +4   |   13 điểm",
-            "own": false
+            "title": "13. Bayern München",
+            "detail": "8 trận · 3 thắng · 3 hòa · 2 thua   |   BT 15 · BB 15 · HS +0   |   12 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 127,
+            "team_name": "Bayern München",
+            "rank": 13,
+            "played": 8,
+            "won": 3,
+            "drawn": 3,
+            "lost": 2,
+            "gd": 0,
+            "points": 12
           },
           {
-            "title": "14. Juventus",
-            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 13 · BB 10 · HS +3   |   13 điểm",
-            "own": false
+            "title": "14. Braga",
+            "detail": "8 trận · 4 thắng · 0 hòa · 4 thua   |   BT 12 · BB 13 · HS -1   |   12 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 1974,
+            "team_name": "Braga",
+            "rank": 14,
+            "played": 8,
+            "won": 4,
+            "drawn": 0,
+            "lost": 4,
+            "gd": -1,
+            "points": 12
           },
           {
             "title": "15. Inter",
-            "detail": "8 trận · 4 thắng · 1 hòa · 3 thua   |   BT 17 · BB 18 · HS -1   |   13 điểm",
-            "own": false
+            "detail": "8 trận · 2 thắng · 5 hòa · 1 thua   |   BT 12 · BB 9 · HS +3   |   11 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 119,
+            "team_name": "Inter",
+            "rank": 15,
+            "played": 8,
+            "won": 2,
+            "drawn": 5,
+            "lost": 1,
+            "gd": 3,
+            "points": 11
           },
           {
-            "title": "16. Atalanta",
-            "detail": "8 trận · 4 thắng · 0 hòa · 4 thua   |   BT 16 · BB 15 · HS +1   |   12 điểm",
-            "own": false
+            "title": "16. Chelsea",
+            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 10 · BB 11 · HS -1   |   11 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 102,
+            "team_name": "Chelsea",
+            "rank": 16,
+            "played": 8,
+            "won": 3,
+            "drawn": 2,
+            "lost": 3,
+            "gd": -1,
+            "points": 11
           },
           {
-            "title": "17. Leipzig",
-            "detail": "8 trận · 4 thắng · 0 hòa · 4 thua   |   BT 14 · BB 16 · HS -2   |   12 điểm",
-            "own": false
+            "title": "17. Lyon",
+            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 11 · BB 13 · HS -2   |   10 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 181,
+            "team_name": "Lyon",
+            "rank": 17,
+            "played": 8,
+            "won": 3,
+            "drawn": 1,
+            "lost": 4,
+            "gd": -2,
+            "points": 10
           },
           {
-            "title": "18. Chelsea",
-            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 18 · BB 15 · HS +3   |   11 điểm",
-            "own": false
+            "title": "18. B. Dortmund",
+            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 17 · BB 20 · HS -3   |   10 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 126,
+            "team_name": "B. Dortmund",
+            "rank": 18,
+            "played": 8,
+            "won": 3,
+            "drawn": 1,
+            "lost": 4,
+            "gd": -3,
+            "points": 10
           },
           {
-            "title": "19. AZ Alkmaar",
-            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 12 · BB 10 · HS +2   |   11 điểm",
-            "own": false
+            "title": "19. Leipzig",
+            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 7 · BB 15 · HS -8   |   10 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 5010,
+            "team_name": "Leipzig",
+            "rank": 19,
+            "played": 8,
+            "won": 3,
+            "drawn": 1,
+            "lost": 4,
+            "gd": -8,
+            "points": 10
           },
           {
-            "title": "20. Rangers",
-            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 11 · BB 13 · HS -2   |   11 điểm",
-            "own": false
+            "title": "20. Atalanta",
+            "detail": "8 trận · 2 thắng · 3 hòa · 3 thua   |   BT 13 · BB 12 · HS +1   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 234,
+            "team_name": "Atalanta",
+            "rank": 20,
+            "played": 8,
+            "won": 2,
+            "drawn": 3,
+            "lost": 3,
+            "gd": 1,
+            "points": 9
           },
           {
-            "title": "21. Sporting CP",
-            "detail": "8 trận · 3 thắng · 2 hòa · 3 thua   |   BT 16 · BB 19 · HS -3   |   11 điểm",
-            "own": false
+            "title": "21. PSV",
+            "detail": "8 trận · 3 thắng · 0 hòa · 5 thua   |   BT 14 · BB 14 · HS +0   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 118,
+            "team_name": "PSV",
+            "rank": 21,
+            "played": 8,
+            "won": 3,
+            "drawn": 0,
+            "lost": 5,
+            "gd": 0,
+            "points": 9
           },
           {
-            "title": "22. Real Madrid",
-            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 16 · BB 14 · HS +2   |   10 điểm",
-            "own": false
+            "title": "22. Roma",
+            "detail": "8 trận · 2 thắng · 3 hòa · 3 thua   |   BT 11 · BB 11 · HS +0   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 125,
+            "team_name": "Roma",
+            "rank": 22,
+            "played": 8,
+            "won": 2,
+            "drawn": 3,
+            "lost": 3,
+            "gd": 0,
+            "points": 9
           },
           {
-            "title": "23. Club Brugge",
-            "detail": "8 trận · 2 thắng · 4 hòa · 2 thua   |   BT 13 · BB 14 · HS -1   |   10 điểm",
-            "own": false
+            "title": "23. Milan",
+            "detail": "8 trận · 2 thắng · 3 hòa · 3 thua   |   BT 11 · BB 12 · HS -1   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 121,
+            "team_name": "Milan",
+            "rank": 23,
+            "played": 8,
+            "won": 2,
+            "drawn": 3,
+            "lost": 3,
+            "gd": -1,
+            "points": 9
           },
           {
-            "title": "24. Braga",
-            "detail": "8 trận · 3 thắng · 1 hòa · 4 thua   |   BT 10 · BB 16 · HS -6   |   10 điểm",
-            "own": false
+            "title": "24. Fiorentina",
+            "detail": "8 trận · 2 thắng · 3 hòa · 3 thua   |   BT 12 · BB 14 · HS -2   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 124,
+            "team_name": "Fiorentina",
+            "rank": 24,
+            "played": 8,
+            "won": 2,
+            "drawn": 3,
+            "lost": 3,
+            "gd": -2,
+            "points": 9
           }
         ]
       },
@@ -718,64 +1058,271 @@
         "title": "Ngoài nhóm đi tiếp",
         "rows": [
           {
-            "title": "25. Monaco",
-            "detail": "8 trận · 3 thắng · 0 hòa · 5 thua   |   BT 11 · BB 15 · HS -4   |   9 điểm",
-            "own": false
+            "title": "25. Real Sociedad",
+            "detail": "8 trận · 3 thắng · 0 hòa · 5 thua   |   BT 10 · BB 14 · HS -4   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 196,
+            "team_name": "Real Sociedad",
+            "rank": 25,
+            "played": 8,
+            "won": 3,
+            "drawn": 0,
+            "lost": 5,
+            "gd": -4,
+            "points": 9
           },
           {
-            "title": "26. PSV",
-            "detail": "8 trận · 2 thắng · 2 hòa · 4 thua   |   BT 15 · BB 18 · HS -3   |   8 điểm",
-            "own": false
+            "title": "26. AZ Alkmaar",
+            "detail": "8 trận · 2 thắng · 3 hòa · 3 thua   |   BT 9 · BB 13 · HS -4   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 242,
+            "team_name": "AZ Alkmaar",
+            "rank": 26,
+            "played": 8,
+            "won": 2,
+            "drawn": 3,
+            "lost": 3,
+            "gd": -4,
+            "points": 9
           },
           {
-            "title": "27. Lyon",
-            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 7 · BB 12 · HS -5   |   7 điểm",
-            "own": false
+            "title": "27. Real Betis",
+            "detail": "8 trận · 3 thắng · 0 hòa · 5 thua   |   BT 11 · BB 17 · HS -6   |   9 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 194,
+            "team_name": "Real Betis",
+            "rank": 27,
+            "played": 8,
+            "won": 3,
+            "drawn": 0,
+            "lost": 5,
+            "gd": -6,
+            "points": 9
           },
           {
-            "title": "28. Fenerbahçe",
-            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 10 · BB 17 · HS -7   |   7 điểm",
-            "own": false
+            "title": "28. Monaco",
+            "detail": "8 trận · 2 thắng · 2 hòa · 4 thua   |   BT 13 · BB 14 · HS -1   |   8 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 112,
+            "team_name": "Monaco",
+            "rank": 28,
+            "played": 8,
+            "won": 2,
+            "drawn": 2,
+            "lost": 4,
+            "gd": -1,
+            "points": 8
           },
           {
-            "title": "29. Lille",
-            "detail": "8 trận · 1 thắng · 3 hòa · 4 thua   |   BT 13 · BB 18 · HS -5   |   6 điểm",
-            "own": false
+            "title": "29. Fenerbahçe",
+            "detail": "8 trận · 2 thắng · 2 hòa · 4 thua   |   BT 11 · BB 15 · HS -4   |   8 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 197,
+            "team_name": "Fenerbahçe",
+            "rank": 29,
+            "played": 8,
+            "won": 2,
+            "drawn": 2,
+            "lost": 4,
+            "gd": -4,
+            "points": 8
           },
           {
-            "title": "30. Real Sociedad",
-            "detail": "8 trận · 1 thắng · 3 hòa · 4 thua   |   BT 7 · BB 12 · HS -5   |   6 điểm",
-            "own": false
+            "title": "30. Lille",
+            "detail": "8 trận · 2 thắng · 2 hòa · 4 thua   |   BT 7 · BB 14 · HS -7   |   8 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 213,
+            "team_name": "Lille",
+            "rank": 30,
+            "played": 8,
+            "won": 2,
+            "drawn": 2,
+            "lost": 4,
+            "gd": -7,
+            "points": 8
           },
           {
-            "title": "31. Ajax",
-            "detail": "8 trận · 2 thắng · 0 hòa · 6 thua   |   BT 9 · BB 15 · HS -6   |   6 điểm",
-            "own": false
+            "title": "31. Porto",
+            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 6 · BB 11 · HS -5   |   7 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 192,
+            "team_name": "Porto",
+            "rank": 31,
+            "played": 8,
+            "won": 2,
+            "drawn": 1,
+            "lost": 5,
+            "gd": -5,
+            "points": 7
           },
           {
-            "title": "32. Fiorentina",
-            "detail": "8 trận · 2 thắng · 0 hòa · 6 thua   |   BT 8 · BB 17 · HS -9   |   6 điểm",
-            "own": false
+            "title": "32. Villarreal",
+            "detail": "8 trận · 2 thắng · 1 hòa · 5 thua   |   BT 8 · BB 15 · HS -7   |   7 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 267,
+            "team_name": "Villarreal",
+            "rank": 32,
+            "played": 8,
+            "won": 2,
+            "drawn": 1,
+            "lost": 5,
+            "gd": -7,
+            "points": 7
           },
           {
-            "title": "33. Benfica",
-            "detail": "8 trận · 1 thắng · 1 hòa · 6 thua   |   BT 10 · BB 19 · HS -9   |   4 điểm",
-            "own": false
+            "title": "33. Juventus",
+            "detail": "8 trận · 2 thắng · 0 hòa · 6 thua   |   BT 9 · BB 19 · HS -10   |   6 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 120,
+            "team_name": "Juventus",
+            "rank": 33,
+            "played": 8,
+            "won": 2,
+            "drawn": 0,
+            "lost": 6,
+            "gd": -10,
+            "points": 6
           },
           {
-            "title": "34. Porto",
-            "detail": "8 trận · 1 thắng · 1 hòa · 6 thua   |   BT 8 · BB 19 · HS -11   |   4 điểm",
-            "own": false
+            "title": "34. Sporting CP",
+            "detail": "8 trận · 1 thắng · 3 hòa · 4 thua   |   BT 9 · BB 20 · HS -11   |   6 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 193,
+            "team_name": "Sporting CP",
+            "rank": 34,
+            "played": 8,
+            "won": 1,
+            "drawn": 3,
+            "lost": 4,
+            "gd": -11,
+            "points": 6
           },
           {
-            "title": "35. Feyenoord",
-            "detail": "8 trận · 0 thắng · 2 hòa · 6 thua   |   BT 5 · BB 17 · HS -12   |   2 điểm",
-            "own": false
+            "title": "35. Rangers",
+            "detail": "8 trận · 1 thắng · 2 hòa · 5 thua   |   BT 5 · BB 14 · HS -9   |   5 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 132,
+            "team_name": "Rangers",
+            "rank": 35,
+            "played": 8,
+            "won": 1,
+            "drawn": 2,
+            "lost": 5,
+            "gd": -9,
+            "points": 5
           },
           {
-            "title": "36. Villarreal",
-            "detail": "8 trận · 0 thắng · 2 hòa · 6 thua   |   BT 6 · BB 19 · HS -13   |   2 điểm",
-            "own": false
+            "title": "36. Feyenoord",
+            "detail": "8 trận · 1 thắng · 2 hòa · 5 thua   |   BT 6 · BB 17 · HS -11   |   5 điểm",
+            "own": false,
+            "kind": "standing",
+            "team_id": 117,
+            "team_name": "Feyenoord",
+            "rank": 36,
+            "played": 8,
+            "won": 1,
+            "drawn": 2,
+            "lost": 5,
+            "gd": -11,
+            "points": 5
+          }
+        ]
+      }
+    ],
+    "side_sections": [
+      {
+        "title": "8 trận của bạn",
+        "rows": [
+          {
+            "title": "Sporting CP 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Milan",
+            "detail": "Lượt 2 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 121,
+            "home_name": "Man Utd",
+            "away_name": "Milan",
+            "score": "4–0"
+          },
+          {
+            "title": "Man Utd 4–0 B. Dortmund",
+            "detail": "Lượt 3 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 126,
+            "home_name": "Man Utd",
+            "away_name": "B. Dortmund",
+            "score": "4–0"
+          },
+          {
+            "title": "Paris 0–4 Man Utd",
+            "detail": "Lượt 4 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 114,
+            "away_id": 100,
+            "home_name": "Paris",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Juventus 0–4 Man Utd",
+            "detail": "Lượt 5 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 120,
+            "away_id": 100,
+            "home_name": "Juventus",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Barcelona",
+            "detail": "Lượt 6 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 108,
+            "home_name": "Man Utd",
+            "away_name": "Barcelona",
+            "score": "4–0"
+          },
+          {
+            "title": "AZ Alkmaar 0–4 Man Utd",
+            "detail": "Lượt 7 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 242,
+            "away_id": 100,
+            "home_name": "AZ Alkmaar",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Braga",
+            "detail": "Lượt 8 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 1974,
+            "home_name": "Man Utd",
+            "away_name": "Braga",
+            "score": "4–0"
           }
         ]
       }
@@ -783,7 +1330,7 @@
     "tab": 1,
     "own_only": true,
     "primary_action": "new",
-    "instance": "1892dc019ad441a38b8e48640c76343c",
+    "instance": "31e9e21c05c444959eb7cb0ed5ab727b",
     "clubs": [
       {
         "id": 127,
@@ -1039,7 +1586,8 @@
       }
     ],
     "own": 100,
-    "native_ui": true
+    "native_ui": true,
+    "visual_revision": 2
   },
   "2": {
     "title": "Champions League",
@@ -1049,9 +1597,15 @@
         "title": "Vòng phân hạng · Lượt 1",
         "rows": [
           {
-            "title": "Paris 0–4 Man Utd",
+            "title": "Sporting CP 0–4 Man Utd",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "0–4"
           }
         ]
       },
@@ -1059,9 +1613,15 @@
         "title": "Vòng phân hạng · Lượt 2",
         "rows": [
           {
-            "title": "Man Utd 4–0 Villarreal",
+            "title": "Man Utd 4–0 Milan",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 121,
+            "home_name": "Man Utd",
+            "away_name": "Milan",
+            "score": "4–0"
           }
         ]
       },
@@ -1069,9 +1629,15 @@
         "title": "Vòng phân hạng · Lượt 3",
         "rows": [
           {
-            "title": "Sporting CP 0–4 Man Utd",
+            "title": "Man Utd 4–0 B. Dortmund",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 126,
+            "home_name": "Man Utd",
+            "away_name": "B. Dortmund",
+            "score": "4–0"
           }
         ]
       },
@@ -1079,9 +1645,15 @@
         "title": "Vòng phân hạng · Lượt 4",
         "rows": [
           {
-            "title": "Man Utd 4–0 Feyenoord",
+            "title": "Paris 0–4 Man Utd",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 114,
+            "away_id": 100,
+            "home_name": "Paris",
+            "away_name": "Man Utd",
+            "score": "0–4"
           }
         ]
       },
@@ -1089,9 +1661,15 @@
         "title": "Vòng phân hạng · Lượt 5",
         "rows": [
           {
-            "title": "Man Utd 4–0 Inter",
+            "title": "Juventus 0–4 Man Utd",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 120,
+            "away_id": 100,
+            "home_name": "Juventus",
+            "away_name": "Man Utd",
+            "score": "0–4"
           }
         ]
       },
@@ -1099,9 +1677,15 @@
         "title": "Vòng phân hạng · Lượt 6",
         "rows": [
           {
-            "title": "Fiorentina 0–4 Man Utd",
+            "title": "Man Utd 4–0 Barcelona",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 108,
+            "home_name": "Man Utd",
+            "away_name": "Barcelona",
+            "score": "4–0"
           }
         ]
       },
@@ -1109,9 +1693,15 @@
         "title": "Vòng phân hạng · Lượt 7",
         "rows": [
           {
-            "title": "Man Utd 4–0 Porto",
+            "title": "AZ Alkmaar 0–4 Man Utd",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 242,
+            "away_id": 100,
+            "home_name": "AZ Alkmaar",
+            "away_name": "Man Utd",
+            "score": "0–4"
           }
         ]
       },
@@ -1119,9 +1709,15 @@
         "title": "Vòng phân hạng · Lượt 8",
         "rows": [
           {
-            "title": "Leipzig 0–4 Man Utd",
+            "title": "Man Utd 4–0 Braga",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 1974,
+            "home_name": "Man Utd",
+            "away_name": "Braga",
+            "score": "4–0"
           }
         ]
       },
@@ -1129,14 +1725,26 @@
         "title": "Vòng 16 đội",
         "rows": [
           {
-            "title": "Chelsea 0–4 Man Utd",
+            "title": "Lyon 0–4 Man Utd",
             "detail": "Lượt 1 · Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 181,
+            "away_id": 100,
+            "home_name": "Lyon",
+            "away_name": "Man Utd",
+            "score": "0–4"
           },
           {
-            "title": "Man Utd 4–0 Chelsea",
+            "title": "Man Utd 4–0 Lyon",
             "detail": "Lượt 2 · Đã kết thúc · Tổng 8–0",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 181,
+            "home_name": "Man Utd",
+            "away_name": "Lyon",
+            "score": "4–0"
           }
         ]
       },
@@ -1144,14 +1752,26 @@
         "title": "Tứ kết",
         "rows": [
           {
-            "title": "Bayern München 0–4 Man Utd",
+            "title": "Liverpool 0–4 Man Utd",
             "detail": "Lượt 1 · Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 103,
+            "away_id": 100,
+            "home_name": "Liverpool",
+            "away_name": "Man Utd",
+            "score": "0–4"
           },
           {
-            "title": "Man Utd 4–0 Bayern München",
+            "title": "Man Utd 4–0 Liverpool",
             "detail": "Lượt 2 · Đã kết thúc · Tổng 8–0",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 103,
+            "home_name": "Man Utd",
+            "away_name": "Liverpool",
+            "score": "4–0"
           }
         ]
       },
@@ -1159,14 +1779,26 @@
         "title": "Bán kết",
         "rows": [
           {
-            "title": "Paris 0–4 Man Utd",
+            "title": "Man City 0–4 Man Utd",
             "detail": "Lượt 1 · Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 173,
+            "away_id": 100,
+            "home_name": "Man City",
+            "away_name": "Man Utd",
+            "score": "0–4"
           },
           {
-            "title": "Man Utd 4–0 Paris",
+            "title": "Man Utd 4–0 Man City",
             "detail": "Lượt 2 · Đã kết thúc · Tổng 8–0",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 173,
+            "home_name": "Man Utd",
+            "away_name": "Man City",
+            "score": "4–0"
           }
         ]
       },
@@ -1174,9 +1806,102 @@
         "title": "Chung kết",
         "rows": [
           {
-            "title": "Man Utd 4–0 Liverpool",
+            "title": "Man Utd 4–0 Bayern München",
             "detail": "Đã kết thúc",
-            "own": true
+            "own": true,
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 127,
+            "home_name": "Man Utd",
+            "away_name": "Bayern München",
+            "score": "4–0"
+          }
+        ]
+      }
+    ],
+    "side_sections": [
+      {
+        "title": "8 trận của bạn",
+        "rows": [
+          {
+            "title": "Sporting CP 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Milan",
+            "detail": "Lượt 2 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 121,
+            "home_name": "Man Utd",
+            "away_name": "Milan",
+            "score": "4–0"
+          },
+          {
+            "title": "Man Utd 4–0 B. Dortmund",
+            "detail": "Lượt 3 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 126,
+            "home_name": "Man Utd",
+            "away_name": "B. Dortmund",
+            "score": "4–0"
+          },
+          {
+            "title": "Paris 0–4 Man Utd",
+            "detail": "Lượt 4 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 114,
+            "away_id": 100,
+            "home_name": "Paris",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Juventus 0–4 Man Utd",
+            "detail": "Lượt 5 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 120,
+            "away_id": 100,
+            "home_name": "Juventus",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Barcelona",
+            "detail": "Lượt 6 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 108,
+            "home_name": "Man Utd",
+            "away_name": "Barcelona",
+            "score": "4–0"
+          },
+          {
+            "title": "AZ Alkmaar 0–4 Man Utd",
+            "detail": "Lượt 7 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 242,
+            "away_id": 100,
+            "home_name": "AZ Alkmaar",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Braga",
+            "detail": "Lượt 8 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 1974,
+            "home_name": "Man Utd",
+            "away_name": "Braga",
+            "score": "4–0"
           }
         ]
       }
@@ -1184,7 +1909,7 @@
     "tab": 2,
     "own_only": true,
     "primary_action": "new",
-    "instance": "1892dc019ad441a38b8e48640c76343c",
+    "instance": "31e9e21c05c444959eb7cb0ed5ab727b",
     "clubs": [
       {
         "id": 127,
@@ -1440,7 +2165,8 @@
       }
     ],
     "own": 100,
-    "native_ui": true
+    "native_ui": true,
+    "visual_revision": 2
   },
   "3": {
     "title": "Champions League",
@@ -1450,44 +2176,92 @@
         "title": "Play-off",
         "rows": [
           {
-            "title": "Braga — Arsenal",
-            "detail": "Tổng hai lượt: 5–5 · Đi tiếp: Braga (luân lưu)",
-            "own": false
+            "title": "Fiorentina — Ajax",
+            "detail": "Tổng hai lượt: 3–2 · Đi tiếp: Fiorentina",
+            "own": false,
+            "kind": "tie",
+            "home_id": 124,
+            "away_id": 116,
+            "home_name": "Fiorentina",
+            "away_name": "Ajax",
+            "score": "3–2"
           },
           {
-            "title": "Club Brugge — Man City",
-            "detail": "Tổng hai lượt: 4–3 · Đi tiếp: Club Brugge",
-            "own": false
+            "title": "Milan — Liverpool",
+            "detail": "Tổng hai lượt: 0–5 · Đi tiếp: Liverpool",
+            "own": false,
+            "kind": "tie",
+            "home_id": 121,
+            "away_id": 103,
+            "home_name": "Milan",
+            "away_name": "Liverpool",
+            "score": "0–5"
           },
           {
-            "title": "Sporting CP — B. Dortmund",
-            "detail": "Tổng hai lượt: 4–1 · Đi tiếp: Sporting CP",
-            "own": false
+            "title": "Roma — Paris",
+            "detail": "Tổng hai lượt: 6–0 · Đi tiếp: Roma",
+            "own": false,
+            "kind": "tie",
+            "home_id": 125,
+            "away_id": 114,
+            "home_name": "Roma",
+            "away_name": "Paris",
+            "score": "6–0"
           },
           {
-            "title": "Real Madrid — Milan",
-            "detail": "Tổng hai lượt: 7–6 · Đi tiếp: Real Madrid",
-            "own": false
+            "title": "PSV — Man City",
+            "detail": "Tổng hai lượt: 5–7 · Đi tiếp: Man City",
+            "own": false,
+            "kind": "tie",
+            "home_id": 118,
+            "away_id": 173,
+            "home_name": "PSV",
+            "away_name": "Man City",
+            "score": "5–7"
           },
           {
-            "title": "Rangers — Roma",
-            "detail": "Tổng hai lượt: 3–6 · Đi tiếp: Roma",
-            "own": false
+            "title": "Atalanta — Bayern München",
+            "detail": "Tổng hai lượt: 5–6 · Đi tiếp: Bayern München",
+            "own": false,
+            "kind": "tie",
+            "home_id": 234,
+            "away_id": 127,
+            "home_name": "Atalanta",
+            "away_name": "Bayern München",
+            "score": "5–6"
           },
           {
-            "title": "AZ Alkmaar — Juventus",
-            "detail": "Tổng hai lượt: 4–6 · Đi tiếp: Juventus",
-            "own": false
+            "title": "Leipzig — Braga",
+            "detail": "Tổng hai lượt: 2–3 · Đi tiếp: Braga",
+            "own": false,
+            "kind": "tie",
+            "home_id": 5010,
+            "away_id": 1974,
+            "home_name": "Leipzig",
+            "away_name": "Braga",
+            "score": "2–3"
           },
           {
-            "title": "Leipzig — Inter",
-            "detail": "Tổng hai lượt: 1–4 · Đi tiếp: Inter",
-            "own": false
+            "title": "Lyon — Inter",
+            "detail": "Tổng hai lượt: 4–2 · Đi tiếp: Lyon",
+            "own": false,
+            "kind": "tie",
+            "home_id": 181,
+            "away_id": 119,
+            "home_name": "Lyon",
+            "away_name": "Inter",
+            "score": "4–2"
           },
           {
-            "title": "Chelsea — Atalanta",
-            "detail": "Tổng hai lượt: 4–2 · Đi tiếp: Chelsea",
-            "own": false
+            "title": "B. Dortmund — Chelsea",
+            "detail": "Tổng hai lượt: 4–5 · Đi tiếp: Chelsea",
+            "own": false,
+            "kind": "tie",
+            "home_id": 126,
+            "away_id": 102,
+            "home_name": "B. Dortmund",
+            "away_name": "Chelsea",
+            "score": "4–5"
           }
         ]
       },
@@ -1495,44 +2269,92 @@
         "title": "Vòng 16 đội",
         "rows": [
           {
-            "title": "Chelsea — Man Utd",
+            "title": "Lyon — Man Utd",
             "detail": "Tổng hai lượt: 0–8 · Đi tiếp: Man Utd",
-            "own": true
+            "own": true,
+            "kind": "tie",
+            "home_id": 181,
+            "away_id": 100,
+            "home_name": "Lyon",
+            "away_name": "Man Utd",
+            "score": "0–8"
           },
           {
-            "title": "Braga — Bayern München",
-            "detail": "Tổng hai lượt: 2–6 · Đi tiếp: Bayern München",
-            "own": false
+            "title": "Liverpool — Barcelona",
+            "detail": "Tổng hai lượt: 2–0 · Đi tiếp: Liverpool",
+            "own": false,
+            "kind": "tie",
+            "home_id": 103,
+            "away_id": 108,
+            "home_name": "Liverpool",
+            "away_name": "Barcelona",
+            "score": "2–0"
           },
           {
-            "title": "Roma — Aston Villa",
-            "detail": "Tổng hai lượt: 1–3 · Đi tiếp: Aston Villa",
-            "own": false
+            "title": "Braga — Aston Villa",
+            "detail": "Tổng hai lượt: 5–2 · Đi tiếp: Braga",
+            "own": false,
+            "kind": "tie",
+            "home_id": 1974,
+            "away_id": 107,
+            "home_name": "Braga",
+            "away_name": "Aston Villa",
+            "score": "5–2"
           },
           {
-            "title": "Real Madrid — Paris",
-            "detail": "Tổng hai lượt: 2–2 · Đi tiếp: Paris (luân lưu)",
-            "own": false
+            "title": "Man City — Atleti",
+            "detail": "Tổng hai lượt: 6–4 · Đi tiếp: Man City",
+            "own": false,
+            "kind": "tie",
+            "home_id": 173,
+            "away_id": 172,
+            "home_name": "Man City",
+            "away_name": "Atleti",
+            "score": "6–4"
           },
           {
-            "title": "Inter — Liverpool",
-            "detail": "Tổng hai lượt: 3–4 · Đi tiếp: Liverpool",
-            "own": false
+            "title": "Chelsea — Arsenal",
+            "detail": "Tổng hai lượt: 3–6 · Đi tiếp: Arsenal",
+            "own": false,
+            "kind": "tie",
+            "home_id": 102,
+            "away_id": 101,
+            "home_name": "Chelsea",
+            "away_name": "Arsenal",
+            "score": "3–6"
           },
           {
-            "title": "Club Brugge — Atleti",
-            "detail": "Tổng hai lượt: 2–4 · Đi tiếp: Atleti",
-            "own": false
+            "title": "Fiorentina — Benfica",
+            "detail": "Tổng hai lượt: 2–5 · Đi tiếp: Benfica",
+            "own": false,
+            "kind": "tie",
+            "home_id": 124,
+            "away_id": 191,
+            "home_name": "Fiorentina",
+            "away_name": "Benfica",
+            "score": "2–5"
           },
           {
-            "title": "Juventus — Barcelona",
-            "detail": "Tổng hai lượt: 3–5 · Đi tiếp: Barcelona",
-            "own": false
+            "title": "Bayern München — Club Brugge",
+            "detail": "Tổng hai lượt: 5–1 · Đi tiếp: Bayern München",
+            "own": false,
+            "kind": "tie",
+            "home_id": 127,
+            "away_id": 269,
+            "home_name": "Bayern München",
+            "away_name": "Club Brugge",
+            "score": "5–1"
           },
           {
-            "title": "Sporting CP — Real Betis",
-            "detail": "Tổng hai lượt: 4–3 · Đi tiếp: Sporting CP",
-            "own": false
+            "title": "Roma — Real Madrid",
+            "detail": "Tổng hai lượt: 3–4 · Đi tiếp: Real Madrid",
+            "own": false,
+            "kind": "tie",
+            "home_id": 125,
+            "away_id": 109,
+            "home_name": "Roma",
+            "away_name": "Real Madrid",
+            "score": "3–4"
           }
         ]
       },
@@ -1540,24 +2362,48 @@
         "title": "Tứ kết",
         "rows": [
           {
-            "title": "Bayern München — Man Utd",
+            "title": "Liverpool — Man Utd",
             "detail": "Tổng hai lượt: 0–8 · Đi tiếp: Man Utd",
-            "own": true
+            "own": true,
+            "kind": "tie",
+            "home_id": 103,
+            "away_id": 100,
+            "home_name": "Liverpool",
+            "away_name": "Man Utd",
+            "score": "0–8"
           },
           {
-            "title": "Paris — Aston Villa",
-            "detail": "Tổng hai lượt: 4–1 · Đi tiếp: Paris",
-            "own": false
+            "title": "Man City — Braga",
+            "detail": "Tổng hai lượt: 6–1 · Đi tiếp: Man City",
+            "own": false,
+            "kind": "tie",
+            "home_id": 173,
+            "away_id": 1974,
+            "home_name": "Man City",
+            "away_name": "Braga",
+            "score": "6–1"
           },
           {
-            "title": "Atleti — Liverpool",
-            "detail": "Tổng hai lượt: 4–4 · Đi tiếp: Liverpool (luân lưu)",
-            "own": false
+            "title": "Benfica — Arsenal",
+            "detail": "Tổng hai lượt: 1–3 · Đi tiếp: Arsenal",
+            "own": false,
+            "kind": "tie",
+            "home_id": 191,
+            "away_id": 101,
+            "home_name": "Benfica",
+            "away_name": "Arsenal",
+            "score": "1–3"
           },
           {
-            "title": "Sporting CP — Barcelona",
-            "detail": "Tổng hai lượt: 4–2 · Đi tiếp: Sporting CP",
-            "own": false
+            "title": "Real Madrid — Bayern München",
+            "detail": "Tổng hai lượt: 0–4 · Đi tiếp: Bayern München",
+            "own": false,
+            "kind": "tie",
+            "home_id": 109,
+            "away_id": 127,
+            "home_name": "Real Madrid",
+            "away_name": "Bayern München",
+            "score": "0–4"
           }
         ]
       },
@@ -1565,14 +2411,26 @@
         "title": "Bán kết",
         "rows": [
           {
-            "title": "Paris — Man Utd",
+            "title": "Man City — Man Utd",
             "detail": "Tổng hai lượt: 0–8 · Đi tiếp: Man Utd",
-            "own": true
+            "own": true,
+            "kind": "tie",
+            "home_id": 173,
+            "away_id": 100,
+            "home_name": "Man City",
+            "away_name": "Man Utd",
+            "score": "0–8"
           },
           {
-            "title": "Sporting CP — Liverpool",
-            "detail": "Tổng hai lượt: 4–4 · Đi tiếp: Liverpool (luân lưu)",
-            "own": false
+            "title": "Bayern München — Arsenal",
+            "detail": "Tổng hai lượt: 3–2 · Đi tiếp: Bayern München",
+            "own": false,
+            "kind": "tie",
+            "home_id": 127,
+            "away_id": 101,
+            "home_name": "Bayern München",
+            "away_name": "Arsenal",
+            "score": "3–2"
           }
         ]
       },
@@ -1580,9 +2438,102 @@
         "title": "Chung kết",
         "rows": [
           {
-            "title": "Man Utd — Liverpool",
+            "title": "Man Utd — Bayern München",
             "detail": "Tỷ số: 4–0 · Đi tiếp: Man Utd",
-            "own": true
+            "own": true,
+            "kind": "tie",
+            "home_id": 100,
+            "away_id": 127,
+            "home_name": "Man Utd",
+            "away_name": "Bayern München",
+            "score": "4–0"
+          }
+        ]
+      }
+    ],
+    "side_sections": [
+      {
+        "title": "8 trận của bạn",
+        "rows": [
+          {
+            "title": "Sporting CP 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Milan",
+            "detail": "Lượt 2 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 121,
+            "home_name": "Man Utd",
+            "away_name": "Milan",
+            "score": "4–0"
+          },
+          {
+            "title": "Man Utd 4–0 B. Dortmund",
+            "detail": "Lượt 3 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 126,
+            "home_name": "Man Utd",
+            "away_name": "B. Dortmund",
+            "score": "4–0"
+          },
+          {
+            "title": "Paris 0–4 Man Utd",
+            "detail": "Lượt 4 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 114,
+            "away_id": 100,
+            "home_name": "Paris",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Juventus 0–4 Man Utd",
+            "detail": "Lượt 5 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 120,
+            "away_id": 100,
+            "home_name": "Juventus",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Barcelona",
+            "detail": "Lượt 6 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 108,
+            "home_name": "Man Utd",
+            "away_name": "Barcelona",
+            "score": "4–0"
+          },
+          {
+            "title": "AZ Alkmaar 0–4 Man Utd",
+            "detail": "Lượt 7 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 242,
+            "away_id": 100,
+            "home_name": "AZ Alkmaar",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Braga",
+            "detail": "Lượt 8 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 1974,
+            "home_name": "Man Utd",
+            "away_name": "Braga",
+            "score": "4–0"
           }
         ]
       }
@@ -1590,7 +2541,7 @@
     "tab": 3,
     "own_only": true,
     "primary_action": "new",
-    "instance": "1892dc019ad441a38b8e48640c76343c",
+    "instance": "31e9e21c05c444959eb7cb0ed5ab727b",
     "clubs": [
       {
         "id": 127,
@@ -1846,7 +2797,8 @@
       }
     ],
     "own": 100,
-    "native_ui": true
+    "native_ui": true,
+    "visual_revision": 2
   },
   "4": {
     "title": "Champions League",
@@ -1859,7 +2811,94 @@
             "title": "Man Utd · Vô địch Champions League",
             "detail": "Nhận thưởng vô địch: tối đa 1.000.000 GP",
             "trophy": true,
-            "claim": "1892dc019ad441a38b8e48640c76343c"
+            "claim": "31e9e21c05c444959eb7cb0ed5ab727b"
+          }
+        ]
+      }
+    ],
+    "side_sections": [
+      {
+        "title": "8 trận của bạn",
+        "rows": [
+          {
+            "title": "Sporting CP 0–4 Man Utd",
+            "detail": "Lượt 1 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 193,
+            "away_id": 100,
+            "home_name": "Sporting CP",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Milan",
+            "detail": "Lượt 2 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 121,
+            "home_name": "Man Utd",
+            "away_name": "Milan",
+            "score": "4–0"
+          },
+          {
+            "title": "Man Utd 4–0 B. Dortmund",
+            "detail": "Lượt 3 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 126,
+            "home_name": "Man Utd",
+            "away_name": "B. Dortmund",
+            "score": "4–0"
+          },
+          {
+            "title": "Paris 0–4 Man Utd",
+            "detail": "Lượt 4 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 114,
+            "away_id": 100,
+            "home_name": "Paris",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Juventus 0–4 Man Utd",
+            "detail": "Lượt 5 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 120,
+            "away_id": 100,
+            "home_name": "Juventus",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Barcelona",
+            "detail": "Lượt 6 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 108,
+            "home_name": "Man Utd",
+            "away_name": "Barcelona",
+            "score": "4–0"
+          },
+          {
+            "title": "AZ Alkmaar 0–4 Man Utd",
+            "detail": "Lượt 7 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 242,
+            "away_id": 100,
+            "home_name": "AZ Alkmaar",
+            "away_name": "Man Utd",
+            "score": "0–4"
+          },
+          {
+            "title": "Man Utd 4–0 Braga",
+            "detail": "Lượt 8 · Đã kết thúc",
+            "kind": "match",
+            "home_id": 100,
+            "away_id": 1974,
+            "home_name": "Man Utd",
+            "away_name": "Braga",
+            "score": "4–0"
           }
         ]
       }
@@ -1867,7 +2906,7 @@
     "tab": 4,
     "own_only": true,
     "primary_action": "new",
-    "instance": "1892dc019ad441a38b8e48640c76343c",
+    "instance": "31e9e21c05c444959eb7cb0ed5ab727b",
     "clubs": [
       {
         "id": 127,
@@ -2123,6 +3162,7 @@
       }
     ],
     "own": 100,
-    "native_ui": true
+    "native_ui": true,
+    "visual_revision": 2
   }
 }

@@ -44,7 +44,7 @@ def model(logic,req):
             m=data['next']
             if m:
                 detail=u.STAGES[m['stage']]+(' · Lượt '+str(m['leg']) if m['legs']==2 else ' · Lượt '+str(m['round']) if m['stage']=='league' else '')
-                section('Trận tiếp theo',[_row(name(m['home'])+' — '+name(m['away']),detail)])
+                section('Trận tiếp theo',[_row(name(m['home'])+' — '+name(m['away']),detail,kind='match',home_id=m['home'],away_id=m['away'],home_name=name(m['home']),away_name=name(m['away']),score='VS')])
                 if m['leg']==2:
                     f=next(x for x in s['matches'] if x['id']==m['first']);section('Kết quả lượt đi',[_row(name(f['home'])+' '+ '–'.join(map(str,f['result']['score']))+' '+name(f['away']),'Hòa tổng tỷ số: hiệp phụ rồi luân lưu.')])
             else:section('Vòng tiếp theo',[_row('Bạn được miễn vòng play-off','Bấm Chuẩn bị trận để mô phỏng các trận còn lại và chuyển vòng.')])
@@ -56,7 +56,7 @@ def model(logic,req):
             for r in table[lo-1:hi]:
                 title=f"{r['rank']}. {name(r['team'])}"+(' · Bạn' if r['team']==s['user_team'] else '')
                 detail=f"{r['played']} trận · {r['w']} thắng · {r['d']} hòa · {r['l']} thua   |   BT {r['gf']} · BB {r['ga']} · HS {r['gd']:+}   |   {r['points']} điểm"
-                rows.append(_row(title,detail,own=r['team']==s['user_team']))
+                rows.append(_row(title,detail,own=r['team']==s['user_team'],kind='standing',team_id=r['team'],team_name=name(r['team']),rank=r['rank'],played=r['played'],won=r['w'],drawn=r['d'],lost=r['l'],gd=r['gd'],points=r['points']))
             section(label,rows)
     elif tab==2:
         groups={}
@@ -68,7 +68,7 @@ def model(logic,req):
             if m['legs']==2:detail='Lượt '+str(m['leg'])+' · '+detail
             if r and m['leg']==2:detail+=' · Tổng '+ '–'.join(map(str,r['total']))
             if r and r['penalties']:detail+=' · Luân lưu '+ '–'.join(map(str,r['penalties']))
-            groups.setdefault(key,[]).append(_row(name(m['home'])+score+name(m['away']),detail,own=s['user_team'] in (m['home'],m['away'])))
+            groups.setdefault(key,[]).append(_row(name(m['home'])+score+name(m['away']),detail,own=s['user_team'] in (m['home'],m['away']),kind='match',home_id=m['home'],away_id=m['away'],home_name=name(m['home']),away_name=name(m['away']),score=score.strip() or 'VS'))
         for title,rows in groups.items():section(title,rows)
     elif tab==3:
         for stage in ('playoff','r16','quarter','semi','final'):
@@ -80,7 +80,7 @@ def model(logic,req):
                 if r:
                     score=r['total'][::-1] if second else r['total'];detail=('Tổng hai lượt: ' if second else 'Tỷ số: ')+'–'.join(map(str,score))+' · Đi tiếp: '+name(r['winner'])
                     if r['penalties']:detail+=' (luân lưu)'
-                rows.append(_row(title,detail,own=s['user_team'] in (m['home'],m['away'])))
+                rows.append(_row(title,detail,own=s['user_team'] in (m['home'],m['away']),kind='tie',home_id=m['home'],away_id=m['away'],home_name=name(m['home']),away_name=name(m['away']),score='–'.join(map(str,score)) if r else 'VS'))
             section(u.STAGES[stage],rows or [_row('Chưa bốc thăm','Cặp đấu xuất hiện khi vòng trước có đủ kết quả.')])
     elif tab==4:
         rows=[]
@@ -90,7 +90,13 @@ def model(logic,req):
             if receipt and receipt[1]=='fixed':detail='Đã nhận danh hiệu · GP đang được đặt cố định'
             rows.append(_row(name(team)+' · Vô địch Champions League',detail,trophy=True,claim=instance if not receipt else ''))
         section('Danh hiệu & phần thưởng',rows or [_row('Chưa có danh hiệu','Vô địch giải để lưu cúp và nhận thưởng tại đây.')])
-    return dict(title='Champions League',subtitle=data.get('phase_label','36 đội'),sections=sections,tab=tab,own_only=own_only,primary_action=action,instance=data.get('instance'),clubs=data['clubs'],own=data.get('own'),native_ui=True)
+    side_rows=[]
+    if s:
+        for m in s['matches']:
+            if m['stage']!='league' or s['user_team'] not in (m['home'],m['away']):continue
+            r=m['result'];score='–'.join(map(str,r['score'])) if r else 'VS'
+            side_rows.append(_row(name(m['home'])+' '+score+' '+name(m['away']), 'Lượt '+str(m['round'])+' · '+('Đã kết thúc' if r else 'Chưa thi đấu'),kind='match',home_id=m['home'],away_id=m['away'],home_name=name(m['home']),away_name=name(m['away']),score=score))
+    return dict(title='Champions League',subtitle=data.get('phase_label','36 đội'),sections=sections,side_sections=[dict(title='8 trận của bạn',rows=side_rows)],tab=tab,own_only=own_only,primary_action=action,instance=data.get('instance'),clubs=data['clubs'],own=data.get('own'),native_ui=True,visual_revision=2)
 
 def open_native(logic):
     global _native_sidecar
