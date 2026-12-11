@@ -15,6 +15,7 @@ jobs:
       - name: Download pinned Python iOS SDK
         run: |
           set -eu
+          mkdir -p build
           curl --fail --location --retry 3 https://github.com/beeware/Python-Apple-support/releases/download/3.12-b11/Python-3.12-iOS-support.b11.tar.gz -o build/python-ios.tar.gz
           echo '795d2904fbd36e3c49eccbf456bf09fdc569248395c023220704c2cf8be8b7cd  build/python-ios.tar.gz' | shasum -a 256 -c -
           mkdir -p build/python-ios
@@ -45,6 +46,7 @@ jobs:
           python3 - <<'PY'
           import hashlib,json,pathlib
           root=pathlib.Path('build')
+          root.mkdir(exist_ok=True)
           image=root/'EfootxiUcl.dylib'
           proof=dict(compiled=image.is_file(),sha256=hashlib.sha256(image.read_bytes()).hexdigest() if image.is_file() else None,native_preview_screenshots=len(list((root/'screenshots').glob('*.png'))),preview_uses_synthetic_data=True,iphone_gameplay_verified=False)
           (root/'native-build.json').write_text(json.dumps(proof,indent=2))
