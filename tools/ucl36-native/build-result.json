@@ -1,0 +1,47 @@
+{
+  "output": "D:\\ipa\\Efootxi-x36-V20_4_0-UCL-NATIVE-UI-REWARDS-TEST_REQUIRES_RESIGN.ipa",
+  "sha256": "02066e872057e36b0f647d660d68480735095002b909dd634af27491a58af854",
+  "bytes": 1529184536,
+  "preserved": {
+    "Payload/PESmobile.app/PESmobile": "5474f8f66931d83016290def79411099f6e4452844fd4fab604c8d6080bcaa59",
+    "Payload/PESmobile.app/Frameworks/ZiruOffline.dylib": "8950d95beef6a4837f37ffc5d33fcb8e6f2dce915486ba08aa72ca36254b4fcb",
+    "Payload/PESmobile.app/efootxi/panel/index.html": "aec5d52d918dbfc3edc5a9ed9772815bf21dc004dcf7b57a1129d2618764c3ff",
+    "Payload/PESmobile.app/efootxi/panel/efxr2.html": "aec5d52d918dbfc3edc5a9ed9772815bf21dc004dcf7b57a1129d2618764c3ff",
+    "Payload/PESmobile.app/efootxi/gateway-release/work/tools/my_league.py": "11917d22f058f76dc0c1239316a218021e2d9e735f9e68a440239e61dce09f43",
+    "Payload/PESmobile.app/efootxi/gateway-release/work/tools/ai_division.py": "a673db77f1b45b7b4756ec758523ccb8ce0c3c69b0a741c1607efe517f6f7770",
+    "Payload/PESmobile.app/efootxi/gateway-release/work/tools/player_operations.py": "b1583eaf41f02bd3754f44cad9fbfa025a0750c22c9398f3d72e80dee7540519",
+    "Payload/PESmobile.app/efootxi/gateway-release/outputs/efootball/local-club.sqlite3": "59509b0caef37a53767af20f83de1df82c0e6357796b8bf0c0db6f2ae7062219"
+  },
+  "native_build": {
+    "compiled": true,
+    "sha256": "96902c7d3c17df26091133812c719e505b1b070416f1b89c6ab3fce276aded1a",
+    "native_preview_screenshots": 14,
+    "preview_uses_synthetic_data": true,
+    "iphone_gameplay_verified": false,
+    "native_build_run": 48774134169,
+    "ui_preview_run": 48771990081,
+    "ui_source_match": [
+      {
+        "path": "tools/ucl36-native/ios/EfootxiUcl.inc",
+        "blob": "70788771057a8fa395a241f6881efc51fafbcb15",
+        "same": true
+      },
+      {
+        "path": "tools/ucl36-native/ci/NativeUclPreview.mm",
+        "blob": "86000711d765e983764fd78827bc116339e93c22",
+        "same": true
+      },
+      {
+        "path": "tools/ucl36-native/NativeUclPreview.json",
+        "blob": "dc4f57d880c0d6228580808bbe324e25cba20621",
+        "same": true
+      }
+    ],
+    "simulator_devices_verified": [
+      "iPhone"
+    ],
+    "ipad_preview_verified": false
+  },
+  "iphone_gameplay_verified": false,
+  "trophy_cutscene_integrated": false
+}

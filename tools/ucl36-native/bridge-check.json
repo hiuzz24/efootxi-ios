@@ -1,0 +1,8 @@
+{
+  "host_code_sha_matches": true,
+  "signature_blob_changes_do_not_change_code_fingerprint": true,
+  "host_slots_inside_data": true,
+  "python_sources_compile": true,
+  "preview_plist_valid": true,
+  "native_compiled": false
+}

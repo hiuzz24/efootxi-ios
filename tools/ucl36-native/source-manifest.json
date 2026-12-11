@@ -1,0 +1,98 @@
+{
+  "ios/EfootxiUcl.inc": {
+    "bytes": 14071,
+    "sha256": "fb1cd212ed80747d38ab036f2ede7b43cfa9f87dbae8c0733da9228a4fb170a9"
+  },
+  "ios/EfootxiUclSidecar.mm": {
+    "bytes": 4273,
+    "sha256": "b6da34a208d0fd3dd12148597411468ee38cd894ea2177617264011ed2cd280a"
+  },
+  "ios/UclHostContract.h": {
+    "bytes": 308,
+    "sha256": "4b6b49468979b29d7a430926d52bcd5add2899957a6a0c8d4f92e0e989039a6a"
+  },
+  "python/ucl36_ui.py": {
+    "bytes": 8521,
+    "sha256": "20dec7e142d523e4d5f0800b8c84870d5d30dfbcc5fb4f5ebd09230d4fa51695"
+  },
+  "python/ucl36_entry.py": {
+    "bytes": 9678,
+    "sha256": "b6f0f49bac4ede31bd731751c87cf382dedc086f9ea5f297847b6c6d03d7f177"
+  },
+  "python/efootxi_ios.py": {
+    "bytes": 64363,
+    "sha256": "44bab4dd224386427080daa0f68273c1b33cfa2b304133ebd94fcf722eabb499"
+  },
+  "python/efootxi_panel_ios.py": {
+    "bytes": 86475,
+    "sha256": "f14e9c54edee59608c16da9b95cb88980a2d1c02c8311115f1cd003a9c895185"
+  },
+  "ci/NativeUclPreview.mm": {
+    "bytes": 2433,
+    "sha256": "fa4a6b7ebfc8f7a3539e80ca3ba8c586ebe19c3c5b298f8760028e5df0f4790a"
+  },
+  "ci/Info.plist": {
+    "bytes": 1058,
+    "sha256": "90ae6b9c2ae57f11d6cd0d123a4962b17b5a8dd1f81a4c2363c5d07bb156eccd"
+  },
+  "ci/ucl-native-sidecar.yml": {
+    "bytes": 3379,
+    "sha256": "2f9c5497f9147e1a92206f43af36a46fc15c6ac0af1b95d1b5945467835ecca6"
+  },
+  "NativeUclPreview.json": {
+    "bytes": 51117,
+    "sha256": "1af7bff06bbeb05148fed22c6323debae684bb0d3f516d6f2ca33b3e14cf4ad1"
+  },
+  "assemble_ipa.py": {
+    "bytes": 4116,
+    "sha256": "d2e3b296d53000af03db6eaa3cf32c51c7ed6fec185697f8ac9423ce6c91419d"
+  },
+  "test_native_model.py": {
+    "bytes": 4662,
+    "sha256": "4d93706e40461c4e52d863232cbd012b38b64070821907bcb91646c3e7b86dcd"
+  },
+  "test-result.json": {
+    "bytes": 426,
+    "sha256": "5c4b88aa91cec8f4ac13bd0d3d1ff00b2a0534897430531aff63945021e3126e"
+  },
+  "bridge-check.json": {
+    "bytes": 234,
+    "sha256": "ba0a873cfc833bf9acb2f3793e97277a64011195845be6c8130421d58765c551"
+  },
+  "original-native-bridge.json": {
+    "bytes": 1316,
+    "sha256": "da36d01276c62da402e003c04c41d5c4d4dcd73846119405b606b29392a5bf69"
+  },
+  "native-trophy-symbols.json": {
+    "bytes": 9745,
+    "sha256": "2107a5cb1122f1edc4b55d7dd46974e3218cedcb443eeeffa1a8aeb90002c021"
+  },
+  "native-trophy-conditions.json": {
+    "bytes": 9267,
+    "sha256": "bec710be230d62e1096834b2467f3961f967e544c2bee14ae20b79576a1b60d1"
+  },
+  "BUILD.txt": {
+    "bytes": 1475,
+    "sha256": "750874389cfa157bc05ab156669c6e94661c79e336f19099df89819ba72a5989"
+  },
+  "PRODUCT.md": {
+    "bytes": 443,
+    "sha256": "40308a95525017cd06d6d8511de69397add35c0f7216615da90e3d987da4b43a"
+  },
+  "DESIGN.md": {
+    "bytes": 651,
+    "sha256": "b73d33b911de66f20e6a5611d8bc1757e681475201ec1ef48eb4282ca6768196"
+  },
+  "ci/render_native.py": {
+    "bytes": 1734,
+    "sha256": "6507057b188778a3a20dffeaf4ea74d73d8d71f405cc8e029ff6d803aa42f11c"
+  },
+  "preview-source-match.json": {
+    "bytes": 432,
+    "sha256": "b258b28643795252511fcb5e29fd57e3ccc448a97dbcdf7aee15957f4d13972e"
+  },
+  "build-result.json": {
+    "bytes": 2334,
+    "sha256": "2e4ed56c0a3b5625c2b9d55e9b9bb07e0a96c205b54c6e3122f94eb8db91649e"
+  }
+}

@@ -1,4 +1,4 @@
-import sys,json,zipfile,hashlib,runpy,argparse
+import sys,json,zipfile,hashlib,runpy,argparse,struct
 from pathlib import Path
 sys.dont_write_bytecode=True;sys.stdout.reconfigure(encoding='utf8');W=Path(__file__).resolve().parent
 ap=argparse.ArgumentParser();ap.add_argument('--artifact',required=True,type=Path);args=ap.parse_args();artifact=args.artifact.resolve()
@@ -6,6 +6,8 @@ lib=artifact/'EfootxiUcl.dylib';proof=artifact/'native-build.json'
 if not lib.is_file() or not proof.is_file():raise SystemExit('Missing compiled sidecar or native-build.json; no IPA written.')
 build=json.loads(proof.read_text());data=lib.read_bytes();sha=lambda b:hashlib.sha256(b).hexdigest()
 assert data[:4]==bytes.fromhex('cffaedfe') and b'efootxi_ucl_present_v1' in data
+assert struct.unpack_from('<I',data,4)[0]==0x100000c and struct.unpack_from('<I',data,12)[0]==6
+screens=list((artifact/'screenshots').glob('*.png'));assert len(screens)>=10 and all(p.read_bytes()[:8]==b'\x89PNG\r\n\x1a\n' for p in screens)
 assert sha(data)==build['sha256'] and build.get('compiled') is True and build.get('native_preview_screenshots',0)>=10
 BASE=Path(r'D:\ipa\Efootxi-x36-V20_3_2-UCL-EVENT-ENTRY-REPORT-TEST_REQUIRES_RESIGN.ipa');OUT=Path(r'D:\ipa\Efootxi-x36-V20_4_0-UCL-NATIVE-UI-REWARDS-TEST_REQUIRES_RESIGN.ipa');assert not OUT.exists()
 P='Payload/PESmobile.app/efootxi/';G=P+'gateway-release/';native='Payload/PESmobile.app/Frameworks/EfootxiUcl.dylib'

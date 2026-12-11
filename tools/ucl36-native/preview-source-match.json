@@ -1,0 +1,17 @@
+[
+  {
+    "path": "tools/ucl36-native/ios/EfootxiUcl.inc",
+    "blob": "70788771057a8fa395a241f6881efc51fafbcb15",
+    "same": true
+  },
+  {
+    "path": "tools/ucl36-native/ci/NativeUclPreview.mm",
+    "blob": "86000711d765e983764fd78827bc116339e93c22",
+    "same": true
+  },
+  {
+    "path": "tools/ucl36-native/NativeUclPreview.json",
+    "blob": "dc4f57d880c0d6228580808bbe324e25cba20621",
+    "same": true
+  }
+]

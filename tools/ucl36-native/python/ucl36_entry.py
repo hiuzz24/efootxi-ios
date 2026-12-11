@@ -82,10 +82,12 @@ def route(logic,mid,req):
     if mid=='CMD_GET_EVENT_COMPE_GROUP_STAGE_DRAW':
         import ucl36_ui
         ucl36_ui.open_native(logic)
-        # The stock draw widget consumes team seats; full standings use the in-game report link.
+        # The stock widget receives team seats; the UIKit centre owns the full tables.
         rows=[dict(group_index=n//6+1,team_index=n%6+1,team_id=r['team']) for n,r in enumerate(u.rules.table(s))] if s else [dict(group_index=n//6+1,team_index=n%6+1,team_id=t['id']) for n,t in enumerate(u.clubs())]
         return u._ok(mid,req,team_data_lists=rows)
     if mid=='CMD_GET_EVENT_COMPE_TOURNAMENT_MATCH_LIST':
+        import ucl36_ui
+        ucl36_ui.open_native(logic)
         ms=u.rules.pending(s) if s and s['phase']!='league' else []
         return u._ok(mid,req,compe_unit_id=PARENT,match_count=len(ms),tournament_match_list=[dict(home_team_id=m['home'],away_team_id=m['away']) for m in ms])
     if event in (u.EVENT,KO,str(u.EVENT),str(KO)):

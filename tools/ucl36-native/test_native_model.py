@@ -47,6 +47,7 @@ opened=[];original_cdll=ctypes.CDLL;ctypes.CDLL=lambda path:SimpleNamespace(efoo
 sys.modules['efootxi_ios']=SimpleNamespace(_bundle=W/'mock-bundle/efootxi')
 try:
  r=entry.route(logic,'CMD_GET_EVENT_COMPE_GROUP_STAGE_DRAW',dict(event_compe_id=entry.PARENT));assert len(r['team_data_lists'])==36 and opened==[True]
+ r=entry.route(logic,'CMD_GET_EVENT_COMPE_TOURNAMENT_MATCH_LIST',dict(event_compe_id=entry.PARENT));assert r['result']=='NOERR' and opened==[True,True]
 finally:
  ctypes.CDLL=original_cdll;sys.modules.pop('efootxi_ios',None);fake_path.unlink()
 (W/'NativeUclPreview.json').write_text(json.dumps(models,ensure_ascii=False,indent=2),encoding='utf8')

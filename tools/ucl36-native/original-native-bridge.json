@@ -1,0 +1,66 @@
+{
+  "sha256": "8950d95beef6a4837f37ffc5d33fcb8e6f2dce915486ba08aa72ca36254b4fcb",
+  "bytes": 1531904,
+  "segments": [
+    {
+      "name": "__TEXT",
+      "va": 0,
+      "size": 1261568,
+      "fileoff": 0,
+      "filesize": 1261568
+    },
+    {
+      "name": "__DATA_CONST",
+      "va": 1261568,
+      "size": 32768,
+      "fileoff": 1261568,
+      "filesize": 32768
+    },
+    {
+      "name": "__DATA",
+      "va": 1294336,
+      "size": 32768,
+      "fileoff": 1294336,
+      "filesize": 16384
+    },
+    {
+      "name": "__LINKEDIT",
+      "va": 1327104,
+      "size": 229376,
+      "fileoff": 1310720,
+      "filesize": 221184
+    }
+  ],
+  "symbols": [
+    {
+      "name": "__ZL9gPythonMu",
+      "va": 1304056,
+      "type": 14,
+      "section": 29
+    },
+    {
+      "name": "__ZL10gBackendIO",
+      "va": 1305272,
+      "type": 14,
+      "section": 30
+    },
+    {
+      "name": "__ZL10gBackendIO$tlv$init",
+      "va": 1305297,
+      "type": 14,
+      "section": 31
+    },
+    {
+      "name": "__ZL12gEfootxiRoot",
+      "va": 1305632,
+      "type": 14,
+      "section": 32
+    }
+  ],
+  "text": {
+    "va": 16384,
+    "bytes": 934272,
+    "offset": 16384,
+    "sha256": "c57fc15a5dff927ec0171951464e23c48fb962aabaccae873ca202dc750158ad"
+  }
+}

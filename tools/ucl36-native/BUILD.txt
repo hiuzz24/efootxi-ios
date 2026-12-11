@@ -1,16 +1,15 @@
-Status: source prepared; not yet compiled or installed.
+Built: V20.4.0 test IPA, 2026-12-11.
 
-The five-tab UCL centre is UIKit, not a web page. It opens from the competition overview via a separately signed EfootxiUcl.dylib. Existing ZiruOffline.dylib remains byte-for-byte unchanged. The add-on verifies that adapter's code-section fingerprint before sharing its original Python mutex and backend-I/O thread scope.
+Open: Match > AI Events > Champions League 36 teams > Overview (Tong quan).
+The independent UIKit centre has five tabs: competition, standings, fixtures, knockout ties and honours/rewards. Choose a club, prepare the match, return to the event and start using the normal game match screen.
 
-Host checks passed: 36 standings rows, 189 fixtures, a complete 15-match user route, exact-once prizes, rejection of unearned titles, fixed-GP policy and currency cap.
+The original adapter, old EFX HTML, My League, AI Division, player operations, game executable and seed database are byte-for-byte preserved from V20.3.2. The new sidecar verifies the original adapter code fingerprint and shares its serialized Python/backend-I/O bridge.
 
-Pending: macOS compilation, actual Simulator render review, signed iPhone navigation/gameplay, aggregate extra-time/penalty acceptance and the engine's 3D player trophy-lifting sequence. The native trophy symbol on the honours screen is not that cutscene.
+Verified: ARM64 iOS library compilation and ad-hoc signing, 14 real iPhone Simulator screenshots (same UI source, synthetic fixtures), 36 standings rows, 189 fixtures, 15-match championship path, exact-once GP claims and ZIP manifest/CRC/preserved hashes.
 
-Build on a dedicated branch only:
-- Place this folder at tools/ucl36-native in hiuzz24/efootxi-ios.
-- Add ci/ucl-native-sidecar.yml as .github/workflows/ucl-native-sidecar.yml.
-- Run the UCL native iOS sidecar workflow manually.
-- Download its artifact and review native iPhone/iPad screenshots.
-- Run assemble_ipa.py --artifact <extracted artifact directory> from this local working folder.
+Not verified on a physical iPhone: installation, native event navigation, real match completion, aggregate extra-time/penalties. The engine 3D player trophy-lifting cinematic is not integrated. The honours screen uses a trophy symbol, not a 3D cutscene.
 
-The package contains source and synthetic UI fixtures; no player save, credentials or signing keys.
+Native compilation run: 48774134169. iPhone UIKit preview run: 48771990081. Source equality is recorded in preview-source-match.json. A later Simulator run is separate additional evidence.
+
+Final IPA: D:\ipa\Efootxi-x36-V20_4_0-UCL-NATIVE-UI-REWARDS-TEST_REQUIRES_RESIGN.ipa
+SHA256: 02066e872057e36b0f647d660d68480735095002b909dd634af27491a58af854
