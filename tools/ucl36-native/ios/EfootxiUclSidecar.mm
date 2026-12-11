@@ -60,8 +60,9 @@ static NSString* efootxiPanelCall(NSString* cmd,NSString* req) {
 extern "C" __attribute__((visibility("default"))) int efootxi_ucl_present_v1() {
   if(!uclHostReady())return 0;
   dispatch_async(dispatch_get_main_queue(),^{
-    __unsafe_unretained id* root=(__unsafe_unretained id*)(gHostBase+UCL_HOST_ROOT_RVA);
-    if([*root isKindOfClass:UIViewController.class]){gEfootxiRoot=*root;efootxiPresentUcl();}
+    void* pointer=nullptr;std::memcpy(&pointer,(const void*)(gHostBase+UCL_HOST_ROOT_RVA),sizeof(pointer));
+    id root=(__bridge id)pointer;
+    if([root isKindOfClass:UIViewController.class]){gEfootxiRoot=root;efootxiPresentUcl();}
   });
   return 1;
 }
