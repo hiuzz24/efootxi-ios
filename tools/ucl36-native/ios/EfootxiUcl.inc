@@ -157,13 +157,13 @@ static __weak EfootxiUclVC* gEfootxiUclController;
  UclPin(cover,self.view,0);cover.clipsToBounds=YES;
  UclArena* bg=[UclArena new];bg.gold=YES;bg.userInteractionEnabled=NO;bg.contentMode=UIViewContentModeRedraw;UclPin(bg,cover,0);
  UIImageView* cup=[[UIImageView alloc] initWithImage:UclCup()];cup.contentMode=UIViewContentModeScaleAspectFit;
- [cup.heightAnchor constraintEqualToAnchor:cover.heightAnchor multiplier:.43].active=YES;
+ 
  UILabel* header=UclText(@"CHAMPIONS LEAGUE",13,UclColor(0xffdf8b));header.font=UclHead(18);
  UILabel* name=UclText(row[@"title"],30,UIColor.whiteColor);name.font=[UIFont boldSystemFontOfSize:30];name.numberOfLines=1;name.adjustsFontSizeToFitWidth=YES;
  UILabel* hint=UclText(@"Chạm để tiếp tục",13,UclColor(0xd3e5ff));
  UIStackView* box=UclStack(@[header,cup,name,hint],UILayoutConstraintAxisVertical,5);box.userInteractionEnabled=NO;
  for(UILabel* l in @[header,name,hint])l.textAlignment=NSTextAlignmentCenter;
- box.translatesAutoresizingMaskIntoConstraints=NO;[cover addSubview:box];
+ box.translatesAutoresizingMaskIntoConstraints=NO;[cover addSubview:box];[cup.heightAnchor constraintEqualToAnchor:cover.heightAnchor multiplier:.43].active=YES;
  [NSLayoutConstraint activateConstraints:@[[box.centerXAnchor constraintEqualToAnchor:cover.centerXAnchor],[box.centerYAnchor constraintEqualToAnchor:cover.centerYAnchor],[box.widthAnchor constraintEqualToAnchor:cover.widthAnchor multiplier:.8]]];
  [self.view layoutIfNeeded];
  if(UIAccessibilityIsReduceMotionEnabled())return;
@@ -311,3 +311,4 @@ static void efootxiPresentUcl() {
   [gEfootxiRoot.view.window makeKeyWindow];[gEfootxiRoot presentViewController:nav animated:YES completion:nil];
 }
 #endif
+
