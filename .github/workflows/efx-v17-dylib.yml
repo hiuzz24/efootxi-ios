@@ -5,7 +5,7 @@ permissions:
   contents: read
 jobs:
   native-ui:
-    runs-on: macos-15-intel
+    runs-on: macos-15
     timeout-minutes: 25
     defaults:
       run:
@@ -61,3 +61,4 @@ jobs:
             tools/ucl36-native/build/EfootxiUcl.dylib.sha256
             tools/ucl36-native/build/native-build.json
             tools/ucl36-native/build/screenshots
+
