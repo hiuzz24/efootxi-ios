@@ -7,6 +7,7 @@ static NSString* efootxiPanelCall(NSString* command,NSString* input) {
   NSDictionary* request=[NSJSONSerialization JSONObjectWithData:[input dataUsingEncoding:NSUTF8StringEncoding] options:0 error:nil];
   NSDictionary* data=nil;
   if([command isEqualToString:@"ucl36_native_view"])data=gFixture[[NSUserDefaults.standardUserDefaults boolForKey:@"UclPreviewEmpty"] ? @"empty" : ([request[@"tab"] description] ?: @"0")];
+  if([request[@"tab"] integerValue]==0 && [NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"]==5)data=@{@"instance":@"preview205",@"sections":@[@{@"title":@"Kết quả giải",@"rows":@[@{@"title":@"Barcelona vô địch",@"trophy":@YES}]}]};
   if([command isEqualToString:@"ucl36"])data=@{};
   if([command isEqualToString:@"ucl36_native_claim"])data=@{@"gp":@1000000,@"mode":@"credited"};
   NSDictionary* reply=data ? @{@"ok":@YES,@"data":data} : @{@"ok":@NO,@"error":@"Simulator fixture only"};
@@ -24,7 +25,7 @@ static NSString* efootxiPanelCall(NSString* command,NSString* input) {
   dispatch_async(dispatch_get_main_queue(),^{
     efootxiPresentUcl();
     dispatch_after(dispatch_time(DISPATCH_TIME_NOW,NSEC_PER_SEC),dispatch_get_main_queue(),^{
-      gEfootxiUclController.tabs.selectedSegmentIndex=[NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"];
+      if([NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"]==5)return;gEfootxiUclController.tabs.selectedSegmentIndex=[NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"];
       [gEfootxiUclController refresh];
       if([NSUserDefaults.standardUserDefaults boolForKey:@"UclPreviewPicker"])dispatch_after(dispatch_time(DISPATCH_TIME_NOW,NSEC_PER_SEC/2),dispatch_get_main_queue(),^{[gEfootxiUclController showPicker];});
     });

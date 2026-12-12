@@ -15,9 +15,9 @@ for kind in ('iPhone',):
         run('xcrun','simctl','install',device,'build/NativeUclPreview.app',timeout=90)
         for theme in ('dark',):
             run('xcrun','simctl','ui',device,'appearance',theme)
-            scenarios=[(str(i),i,False,False) for i in range(5)]
+            scenarios=[(str(i),i,False,False) for i in range(6)]
             for tag,tab,empty,picker in scenarios:
                 run('xcrun','simctl','launch','--terminate-running-process',device,'dev.hiuzz.uclpreview','-UclPreviewTab',str(tab),'-UclPreviewEmpty','YES' if empty else 'NO','-UclPreviewPicker','YES' if picker else 'NO',timeout=90)
-                time.sleep(4)
+                time.sleep(2.4 if tab==5 else 4)
                 run('xcrun','simctl','io',device,'screenshot',str(SHOTS/f'{kind}-{theme}-{tag}.png'),timeout=45)
     finally:run('xcrun','simctl','shutdown',device,timeout=30,check=False)
