@@ -22,10 +22,29 @@ static NSString* efootxiPanelCall(NSString* command,NSString* input) {
   NSString* path=[NSBundle.mainBundle pathForResource:@"NativeUclPreview" ofType:@"json"];
   gFixture=[NSJSONSerialization JSONObjectWithData:[NSData dataWithContentsOfFile:path] options:0 error:nil];
   self.window=[[UIWindow alloc] initWithFrame:UIScreen.mainScreen.bounds];gEfootxiRoot=[UIViewController new];self.window.rootViewController=gEfootxiRoot;[self.window makeKeyAndVisible];
+  [NSUserDefaults.standardUserDefaults removeObjectForKey:@"efx.ucl.cup.seen"];
   dispatch_async(dispatch_get_main_queue(),^{
     efootxiPresentUcl();
     dispatch_after(dispatch_time(DISPATCH_TIME_NOW,NSEC_PER_SEC),dispatch_get_main_queue(),^{
-      if([NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"]==5)return;gEfootxiUclController.tabs.selectedSegmentIndex=[NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"];
+      if([NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"]==5){
+        dispatch_after(dispatch_time(DISPATCH_TIME_NOW,1*NSEC_PER_SEC),dispatch_get_main_queue(),^{
+          EfootxiUclVC* vc=gEfootxiUclController;
+          UIButton* cover=(UIButton*)[vc.view viewWithTag:852032];
+          if(!cover || cover.bounds.size.width<300)abort();
+          [cover sendActionsForControlEvents:UIControlEventTouchUpInside];
+          if([vc.view viewWithTag:852032])abort();
+          [vc refresh];
+          dispatch_after(dispatch_time(DISPATCH_TIME_NOW,NSEC_PER_SEC),dispatch_get_main_queue(),^{
+            if(vc.working || [vc.view viewWithTag:852032])abort();
+            [vc showCup];if(![vc.view viewWithTag:852032])abort();
+            dispatch_after(dispatch_time(DISPATCH_TIME_NOW,1.6*NSEC_PER_SEC),dispatch_get_main_queue(),^{
+              UIGraphicsImageRenderer* rr=[[UIGraphicsImageRenderer alloc] initWithBounds:vc.view.bounds];
+              UIImage* shot=[rr imageWithActions:^(__unused UIGraphicsImageRendererContext* ctx){[vc.view drawViewHierarchyInRect:vc.view.bounds afterScreenUpdates:YES];}];
+              [UIImagePNGRepresentation(shot) writeToFile:[NSHomeDirectory() stringByAppendingPathComponent:@"Documents/cup.png"] atomically:YES];
+            });
+          });
+        });return;
+      }gEfootxiUclController.tabs.selectedSegmentIndex=[NSUserDefaults.standardUserDefaults integerForKey:@"UclPreviewTab"];
       [gEfootxiUclController refresh];
       if([NSUserDefaults.standardUserDefaults boolForKey:@"UclPreviewPicker"])dispatch_after(dispatch_time(DISPATCH_TIME_NOW,NSEC_PER_SEC/2),dispatch_get_main_queue(),^{[gEfootxiUclController showPicker];});
     });

@@ -15,9 +15,19 @@ for kind in ('iPhone',):
         run('xcrun','simctl','install',device,'build/NativeUclPreview.app',timeout=90)
         for theme in ('dark',):
             run('xcrun','simctl','ui',device,'appearance',theme)
-            scenarios=[(str(i),i,False,False) for i in range(6)]
+            scenarios=[(str(i),i,False,False) for i in [5,0,1,2,3,4]]
             for tag,tab,empty,picker in scenarios:
                 run('xcrun','simctl','launch','--terminate-running-process',device,'dev.hiuzz.uclpreview','-UclPreviewTab',str(tab),'-UclPreviewEmpty','YES' if empty else 'NO','-UclPreviewPicker','YES' if picker else 'NO',timeout=90)
-                time.sleep(2.4 if tab==5 else 4)
+                if tab==5:
+                    folder=pathlib.Path(run('xcrun','simctl','get_app_container',device,'dev.hiuzz.uclpreview','data',capture=True).stdout.strip())
+                    for _ in range(35):
+                        time.sleep(1)
+                        if (folder/'Documents/cup.png').is_file():break
+                    else:
+                        run('xcrun','simctl','spawn',device,'log','show','--last','1m','--predicate','process == "NativeUclPreview" AND (messageType == error OR messageType == fault)',check=False)
+                        raise RuntimeError('Missing trophy replay evidence')
+                    (SHOTS/'iPhone-dark-5.png').write_bytes((folder/'Documents/cup.png').read_bytes())
+                    continue
+                time.sleep(5)
                 run('xcrun','simctl','io',device,'screenshot',str(SHOTS/f'{kind}-{theme}-{tag}.png'),timeout=45)
     finally:run('xcrun','simctl','shutdown',device,timeout=30,check=False)
